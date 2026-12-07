@@ -9,6 +9,15 @@
       "n": 2,
       "story": "Todd Orr, grizzly attacked twice, Montana 2016",
       "uploaded_by": "Akshita"
+    },
+    {
+      "n": 3,
+      "story": "Tornado heading for your car on an Oklahoma highway: overpass or ditch?",
+      "slug": "tornado-highway",
+      "video_id": "7hUfdUifk6c",
+      "uploaded": "2026-12-08T05:23:04+05:30",
+      "uploaded_by": "Claude",
+      "note": "custom thumbnail refused by YouTube (channel needs phone verification); English captions added"
     }
   ],
   "queue": [
@@ -53,33 +62,5 @@
       "story": "Snowed in on a Wyoming highway in a blizzard: walk for help or stay with the car? (Ready.gov)"
     }
   ],
-  "pending": [
-    {
-      "n": 3,
-      "date": "2026-12-07",
-      "type": "I",
-      "story": "Tornado heading for your car on an Oklahoma highway: overpass or ditch?",
-      "slug": "tornado-highway",
-      "status": "approved",
-      "title": "Tornado Hits Your Car: Overpass or Ditch? 🌪️ #shorts",
-      "description": "A tornado is heading straight for your car on an Oklahoma highway. Hide under the overpass, or lie flat in the ditch?\nWould YOU choose A or B? Comment below 👇\n#tornado #whatwouldyoudo #survival #tornadosafety #oklahoma #shorts",
-      "tags": [
-        "tornado",
-        "what to do in a tornado",
-        "tornado while driving",
-        "tornado safety",
-        "tornado overpass",
-        "survival",
-        "what would you do",
-        "oklahoma tornado"
-      ],
-      "category_id": "24",
-      "files": {
-        "mp4": "videos/2026-12-07-tornado-highway.mp4",
-        "jpg": "videos/2026-12-07-tornado-highway.jpg",
-        "srt": "videos/2026-12-07-tornado-highway_en.srt"
-      },
-      "upload_after": "2026-12-08T05:30:00+05:30"
-    }
-  ]
+  "pending": []
 }
