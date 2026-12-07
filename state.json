@@ -1,0 +1,33 @@
+{
+  "done": [
+    {"n": 1, "story": "Juliane Koepcke (plane, Amazon)", "uploaded_by": "Akshita"},
+    {"n": 2, "story": "Todd Orr, grizzly attacked twice, Montana 2016", "uploaded_by": "Akshita"}
+  ],
+  "queue": [
+    {"type": "R", "story": "Matt Suter, 19, carried about 1,300 feet by a tornado and survived, Fordland, Missouri, 2006"},
+    {"type": "I", "story": "Your car plunges into a Florida canal: open the door or the window? (seatbelt, window, out)"},
+    {"type": "R", "story": "Angela Hernandez, car went off a cliff on Big Sur's Highway 1 and she survived a week, California, 2018"},
+    {"type": "I", "story": "Caught in a rip current at a Florida beach: swim to shore or swim parallel? (NOAA)"},
+    {"type": "R", "story": "Amanda Eller, lost 17 days in the Maui forest, Hawaii, 2019"},
+    {"type": "I", "story": "A mountain lion stares at you on a Colorado trail: run or stand tall? (NPS)"},
+    {"type": "R", "story": "Dylan McWilliams: bear bite in Colorado, rattlesnake bite in Utah, shark bite in Hawaii, survived all three"},
+    {"type": "I", "story": "Flash flood water across a Texas road: drive through or turn around? (NWS Turn Around Don't Drown)"},
+    {"type": "R", "story": "Anna Conrad, buried 5 days by an avalanche at Alpine Meadows, California, 1982"},
+    {"type": "I", "story": "Snowed in on a Wyoming highway in a blizzard: walk for help or stay with the car? (Ready.gov)"}
+  ],
+  "pending": [
+    {
+      "n": 3,
+      "date": "2026-12-07",
+      "type": "I",
+      "story": "Tornado heading for your car on an Oklahoma highway: overpass or ditch?",
+      "slug": "tornado-highway",
+      "status": "review",
+      "title": "Tornado Hits Your Car: Overpass or Ditch? 🌪️ #shorts",
+      "description": "A tornado is heading straight for your car on an Oklahoma highway. Hide under the overpass, or lie flat in the ditch?\nWould YOU choose A or B? Comment below 👇\n#tornado #whatwouldyoudo #survival #tornadosafety #oklahoma #shorts",
+      "tags": ["tornado", "what to do in a tornado", "tornado while driving", "tornado safety", "tornado overpass", "survival", "what would you do", "oklahoma tornado"],
+      "category_id": "24",
+      "files": {"mp4": "videos/2026-12-07-tornado-highway.mp4", "jpg": "videos/2026-12-07-tornado-highway.jpg", "srt": "videos/2026-12-07-tornado-highway_en.srt"}
+    }
+  ]
+}
