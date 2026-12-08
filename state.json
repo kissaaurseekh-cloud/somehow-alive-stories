@@ -22,10 +22,6 @@
   ],
   "queue": [
     {
-      "type": "R",
-      "story": "Matt Suter, 19, carried about 1,300 feet by a tornado and survived, Fordland, Missouri, 2006"
-    },
-    {
       "type": "I",
       "story": "Your car plunges into a Florida canal: open the door or the window? (seatbelt, window, out)"
     },
@@ -62,5 +58,32 @@
       "story": "Snowed in on a Wyoming highway in a blizzard: walk for help or stay with the car? (Ready.gov)"
     }
   ],
-  "pending": []
+  "pending": [
+    {
+      "n": 4,
+      "status": "review",
+      "created": "2026-12-08",
+      "type": "R",
+      "story": "Matt Suter, 19, carried 1,307 feet by a tornado and survived, Fordland, Missouri, 2006",
+      "slug": "tornado-thrown",
+      "title": "Tornado Threw Him 1,307 Feet… And He Survived 🌪️😱 #shorts",
+      "description": "A tornado tore apart 19-year-old Matt Suter's trailer in Missouri and threw him 1,307 feet, a world record. True story.\nWould YOU choose A or B? Comment below 👇\n#survival #truestory #tornado #missouri #whatwouldyoudo #shorts",
+      "tags": [
+        "tornado survival",
+        "tornado true story",
+        "thrown by tornado",
+        "survived tornado",
+        "matt suter",
+        "mobile home tornado",
+        "what to do in a tornado",
+        "survival story"
+      ],
+      "files": {
+        "mp4": "videos/2026-12-08-tornado-thrown.mp4",
+        "jpg": "videos/2026-12-08-tornado-thrown.jpg",
+        "srt": "videos/2026-12-08-tornado-thrown_en.srt"
+      },
+      "render_dir": "~/faceless-shorts/tornado-thrown/renders"
+    }
+  ]
 }
