@@ -26,10 +26,6 @@
       "story": "Your car plunges into a Florida canal: open the door or the window? (seatbelt, window, out)"
     },
     {
-      "type": "R",
-      "story": "Angela Hernandez, car went off a cliff on Big Sur's Highway 1 and she survived a week, California, 2018"
-    },
-    {
       "type": "I",
       "story": "Caught in a rip current at a Florida beach: swim to shore or swim parallel? (NOAA)"
     },
@@ -56,6 +52,10 @@
     {
       "type": "I",
       "story": "Snowed in on a Wyoming highway in a blizzard: walk for help or stay with the car? (Ready.gov)"
+    },
+    {
+      "type": "R",
+      "story": "(rejected 8 Dec: tornado already done) Matt Suter, thrown 1,307 ft by a tornado, Missouri 2006. Use only if Akshita asks"
     }
   ],
   "pending": [
@@ -64,26 +64,26 @@
       "status": "review",
       "created": "2026-12-08",
       "type": "R",
-      "story": "Matt Suter, 19, carried 1,307 feet by a tornado and survived, Fordland, Missouri, 2006",
-      "slug": "tornado-thrown",
-      "title": "Tornado Threw Him 1,307 Feet… And He Survived 🌪️😱 #shorts",
-      "description": "A tornado tore apart 19-year-old Matt Suter's trailer in Missouri and threw him 1,307 feet, a world record. True story.\nWould YOU choose A or B? Comment below 👇\n#survival #truestory #tornado #missouri #whatwouldyoudo #shorts",
+      "story": "Angela Hernandez, 23, car went off a Big Sur cliff on Highway 1 into the ocean, survived 7 days, California, 2018",
+      "slug": "big-sur-cliff",
+      "title": "Her Car Flew Off a Cliff Into the Ocean… She Survived 7 Days 🚗🌊 #shorts",
+      "description": "Angela Hernandez's car flew off a Big Sur cliff into the ocean, and she survived 7 days on the beach below. True story.\nWould YOU choose A or B? Comment below 👇\n#survival #truestory #carcrash #california #bigsur #shorts",
       "tags": [
-        "tornado survival",
-        "tornado true story",
-        "thrown by tornado",
-        "survived tornado",
-        "matt suter",
-        "mobile home tornado",
-        "what to do in a tornado",
+        "car off cliff",
+        "survived car crash",
+        "sinking car escape",
+        "how to escape a sinking car",
+        "big sur crash",
+        "angela hernandez",
+        "true survival story",
         "survival story"
       ],
       "files": {
-        "mp4": "videos/2026-12-08-tornado-thrown.mp4",
-        "jpg": "videos/2026-12-08-tornado-thrown.jpg",
-        "srt": "videos/2026-12-08-tornado-thrown_en.srt"
+        "mp4": "videos/2026-12-08-big-sur-cliff.mp4",
+        "jpg": "videos/2026-12-08-big-sur-cliff.jpg",
+        "srt": "videos/2026-12-08-big-sur-cliff_en.srt"
       },
-      "render_dir": "~/faceless-shorts/tornado-thrown/renders"
+      "render_dir": "~/faceless-shorts/big-sur-cliff/renders"
     }
   ]
 }
