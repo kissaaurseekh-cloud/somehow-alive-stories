@@ -61,7 +61,7 @@
   "pending": [
     {
       "n": 4,
-      "status": "review",
+      "status": "approved",
       "created": "2026-12-08",
       "type": "R",
       "story": "Angela Hernandez, 23, car went off a Big Sur cliff on Highway 1 into the ocean, survived 7 days, California, 2018",
@@ -83,7 +83,9 @@
         "jpg": "videos/2026-12-08-big-sur-cliff.jpg",
         "srt": "videos/2026-12-08-big-sur-cliff_en.srt"
       },
-      "render_dir": "~/faceless-shorts/big-sur-cliff/renders"
+      "render_dir": "~/faceless-shorts/big-sur-cliff/renders",
+      "approved": "2026-12-08",
+      "upload_after": "2026-12-09T05:30:00+05:30"
     }
   ]
 }
