@@ -27,6 +27,17 @@
       "uploaded": "2026-12-09T10:27:12+05:30",
       "uploaded_by": "Claude",
       "note": "uploaded late after explicit OK; custom thumbnail refused (phone verification needed); English captions added"
+    },
+    {
+      "n": 5,
+      "story": "Mountain lion stares at you on a Colorado trail: run or stand tall? (NPS / CPW)",
+      "slug": "mountain-lion",
+      "video_id": "pax6y9EeG04",
+      "uploaded": "2026-12-10T05:22:53+05:30",
+      "uploaded_by": "Claude",
+      "approval_words": "Upload it",
+      "thumbnail_set": true,
+      "captions_set": true
     }
   ],
   "queue": [
@@ -63,37 +74,5 @@
       "story": "(rejected 10 Dec: too close to Short #4, car into water) Your car plunges into a Florida canal: open the door or the window? (seatbelt, window, out). Use only if Akshita asks"
     }
   ],
-  "pending": [
-    {
-      "n": 5,
-      "type": "I",
-      "story": "A mountain lion stares at you on a Colorado trail: run or stand tall? (NPS)",
-      "slug": "mountain-lion",
-      "status": "approved",
-      "sent_for_review": "2026-12-10",
-      "title": "Mountain Lion Staring at You: Run or Stand Tall? 🦁⛰️ #shorts",
-      "description": "A mountain lion locks eyes with you on a Colorado hiking trail: do you turn and run, or stand tall?\nWould YOU choose A or B? Comment below 👇\n#survival #whatwouldyoudo #mountainlion #colorado #hikingsafety #shorts",
-      "tags": [
-        "mountain lion encounter",
-        "what to do if you see a mountain lion",
-        "cougar attack",
-        "mountain lion attack",
-        "hiking safety",
-        "survival tips",
-        "what would you do",
-        "colorado"
-      ],
-      "category_id": "24",
-      "files": {
-        "mp4": "videos/2026-12-10-mountain-lion.mp4",
-        "jpg": "videos/2026-12-10-mountain-lion.jpg",
-        "srt": "videos/2026-12-10-mountain-lion_en.srt"
-      },
-      "local_renders": "/root/faceless-shorts/mountain-lion/renders/",
-      "note": "replaces car-canal, which Akshita rejected as the same story as the last upload",
-      "approval_words": "Upload it",
-      "approved_at": "2026-12-10T03:24+05:30",
-      "upload_after": "2026-12-10T05:30:00+05:30"
-    }
-  ]
+  "pending": []
 }
