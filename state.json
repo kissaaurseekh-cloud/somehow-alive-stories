@@ -18,6 +18,15 @@
       "uploaded": "2026-12-08T05:23:04+05:30",
       "uploaded_by": "Claude",
       "note": "custom thumbnail refused by YouTube (channel needs phone verification); English captions added"
+    },
+    {
+      "n": 4,
+      "story": "Angela Hernandez, 23, car went off a Big Sur cliff on Highway 1 into the ocean, survived 7 days, California, 2018",
+      "slug": "big-sur-cliff",
+      "video_id": "87TP1TfPn80",
+      "uploaded": "2026-12-09T10:27:12+05:30",
+      "uploaded_by": "Claude",
+      "note": "uploaded late after explicit OK; custom thumbnail refused (phone verification needed); English captions added"
     }
   ],
   "queue": [
@@ -58,35 +67,5 @@
       "story": "(rejected 8 Dec: tornado already done) Matt Suter, thrown 1,307 ft by a tornado, Missouri 2006. Use only if Akshita asks"
     }
   ],
-  "pending": [
-    {
-      "n": 4,
-      "status": "approved",
-      "created": "2026-12-08",
-      "type": "R",
-      "story": "Angela Hernandez, 23, car went off a Big Sur cliff on Highway 1 into the ocean, survived 7 days, California, 2018",
-      "slug": "big-sur-cliff",
-      "title": "Her Car Flew Off a Cliff Into the Ocean… She Survived 🚗🌊 #shorts",
-      "description": "Angela Hernandez's car flew off a Big Sur cliff into the ocean, and she survived 7 days on the beach below. True story.\nWould YOU choose A or B? Comment below 👇\n#survival #truestory #carcrash #california #bigsur #shorts",
-      "tags": [
-        "car off cliff",
-        "survived car crash",
-        "sinking car escape",
-        "how to escape a sinking car",
-        "big sur crash",
-        "angela hernandez",
-        "true survival story",
-        "survival story"
-      ],
-      "files": {
-        "mp4": "videos/2026-12-08-big-sur-cliff.mp4",
-        "jpg": "videos/2026-12-08-big-sur-cliff.jpg",
-        "srt": "videos/2026-12-08-big-sur-cliff_en.srt"
-      },
-      "render_dir": "~/faceless-shorts/big-sur-cliff/renders",
-      "approved": "2026-12-08",
-      "upload_after": "2026-12-09T05:30:00+05:30",
-      "note": "2026-12-09 05:22 IST upload blocked by a safety check (approval \"Okay\" was ambiguous); waiting for an explicit upload confirmation from Akshita"
-    }
-  ]
+  "pending": []
 }
