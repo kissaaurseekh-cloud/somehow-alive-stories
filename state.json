@@ -39,10 +39,6 @@
       "story": "Amanda Eller, lost 17 days in the Maui forest, Hawaii, 2019"
     },
     {
-      "type": "I",
-      "story": "A mountain lion stares at you on a Colorado trail: run or stand tall? (NPS)"
-    },
-    {
       "type": "R",
       "story": "Dylan McWilliams: bear bite in Colorado, rattlesnake bite in Utah, shark bite in Hawaii, survived all three"
     },
@@ -61,36 +57,40 @@
     {
       "type": "R",
       "story": "(rejected 8 Dec: tornado already done) Matt Suter, thrown 1,307 ft by a tornado, Missouri 2006. Use only if Akshita asks"
+    },
+    {
+      "type": "I",
+      "story": "(rejected 10 Dec: too close to Short #4, car into water) Your car plunges into a Florida canal: open the door or the window? (seatbelt, window, out). Use only if Akshita asks"
     }
   ],
   "pending": [
     {
       "n": 5,
       "type": "I",
-      "story": "Your car plunges into a Florida canal: open the door or the window? (seatbelt, window, out)",
-      "slug": "car-canal",
+      "story": "A mountain lion stares at you on a Colorado trail: run or stand tall? (NPS)",
+      "slug": "mountain-lion",
       "status": "review",
-      "sent_for_review": "2026-12-09",
-      "title": "Your Car Sinks in a Canal: Door or Window? 🚗🌊 #shorts",
-      "description": "Your car flies into a Florida canal and you have about one minute to get out: do you open the door or roll down the window?\nWould YOU choose A or B? Comment below 👇\n#survival #whatwouldyoudo #carinwater #florida #survivaltips #shorts",
+      "sent_for_review": "2026-12-10",
+      "title": "Mountain Lion Staring at You: Run or Stand Tall? 🦁⛰️ #shorts",
+      "description": "A mountain lion locks eyes with you on a Colorado hiking trail: do you turn and run, or stand tall?\nWould YOU choose A or B? Comment below 👇\n#survival #whatwouldyoudo #mountainlion #colorado #hikingsafety #shorts",
       "tags": [
-        "what to do if your car goes into water",
-        "sinking car escape",
-        "car in water survival",
-        "how to escape a sinking car",
+        "mountain lion encounter",
+        "what to do if you see a mountain lion",
+        "cougar attack",
+        "mountain lion attack",
+        "hiking safety",
         "survival tips",
         "what would you do",
-        "florida canal",
-        "alligator"
+        "colorado"
       ],
       "category_id": "24",
       "files": {
-        "mp4": "videos/2026-12-09-car-canal.mp4",
-        "jpg": "videos/2026-12-09-car-canal.jpg",
-        "srt": "videos/2026-12-09-car-canal_en.srt"
+        "mp4": "videos/2026-12-10-mountain-lion.mp4",
+        "jpg": "videos/2026-12-10-mountain-lion.jpg",
+        "srt": "videos/2026-12-10-mountain-lion_en.srt"
       },
-      "local_renders": "/root/faceless-shorts/car-canal/renders/",
-      "comments_replied_2026-12-09": 1
+      "local_renders": "/root/faceless-shorts/mountain-lion/renders/",
+      "note": "replaces car-canal, which Akshita rejected as the same story as the last upload"
     }
   ]
 }
