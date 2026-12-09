@@ -69,7 +69,7 @@
       "type": "I",
       "story": "A mountain lion stares at you on a Colorado trail: run or stand tall? (NPS)",
       "slug": "mountain-lion",
-      "status": "review",
+      "status": "approved",
       "sent_for_review": "2026-12-10",
       "title": "Mountain Lion Staring at You: Run or Stand Tall? 🦁⛰️ #shorts",
       "description": "A mountain lion locks eyes with you on a Colorado hiking trail: do you turn and run, or stand tall?\nWould YOU choose A or B? Comment below 👇\n#survival #whatwouldyoudo #mountainlion #colorado #hikingsafety #shorts",
@@ -90,7 +90,10 @@
         "srt": "videos/2026-12-10-mountain-lion_en.srt"
       },
       "local_renders": "/root/faceless-shorts/mountain-lion/renders/",
-      "note": "replaces car-canal, which Akshita rejected as the same story as the last upload"
+      "note": "replaces car-canal, which Akshita rejected as the same story as the last upload",
+      "approval_words": "Upload it",
+      "approved_at": "2026-12-10T03:24+05:30",
+      "upload_after": "2026-12-10T05:30:00+05:30"
     }
   ]
 }
