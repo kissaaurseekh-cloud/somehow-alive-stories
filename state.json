@@ -32,10 +32,6 @@
   "queue": [
     {
       "type": "I",
-      "story": "Your car plunges into a Florida canal: open the door or the window? (seatbelt, window, out)"
-    },
-    {
-      "type": "I",
       "story": "Caught in a rip current at a Florida beach: swim to shore or swim parallel? (NOAA)"
     },
     {
@@ -67,5 +63,34 @@
       "story": "(rejected 8 Dec: tornado already done) Matt Suter, thrown 1,307 ft by a tornado, Missouri 2006. Use only if Akshita asks"
     }
   ],
-  "pending": []
+  "pending": [
+    {
+      "n": 5,
+      "type": "I",
+      "story": "Your car plunges into a Florida canal: open the door or the window? (seatbelt, window, out)",
+      "slug": "car-canal",
+      "status": "review",
+      "sent_for_review": "2026-12-09",
+      "title": "Your Car Sinks in a Canal: Door or Window? 🚗🌊 #shorts",
+      "description": "Your car flies into a Florida canal and you have about one minute to get out: do you open the door or roll down the window?\nWould YOU choose A or B? Comment below 👇\n#survival #whatwouldyoudo #carinwater #florida #survivaltips #shorts",
+      "tags": [
+        "what to do if your car goes into water",
+        "sinking car escape",
+        "car in water survival",
+        "how to escape a sinking car",
+        "survival tips",
+        "what would you do",
+        "florida canal",
+        "alligator"
+      ],
+      "category_id": "24",
+      "files": {
+        "mp4": "videos/2026-12-09-car-canal.mp4",
+        "jpg": "videos/2026-12-09-car-canal.jpg",
+        "srt": "videos/2026-12-09-car-canal_en.srt"
+      },
+      "local_renders": "/root/faceless-shorts/car-canal/renders/",
+      "comments_replied_2026-12-09": 1
+    }
+  ]
 }
