@@ -75,7 +75,7 @@
       "n": 6,
       "date": "2026-12-10",
       "slug": "maui-lost",
-      "status": "review",
+      "status": "approved",
       "story": "Amanda Eller, lost 17 days in the Maui forest, Hawaii, 2019",
       "title": "Lost 17 Days in a Hawaii Jungle 🌴 Would You Keep Walking? #shorts",
       "description": "She fell asleep on a Maui hike, woke up lost, and survived 17 days in the jungle on guava and stream water.\nWould YOU choose A or B? Comment below 👇\n#survival #truestory #lost #hiking #hawaii #shorts",
@@ -94,7 +94,9 @@
         "mp4": "videos/2026-12-10-maui-lost.mp4",
         "jpg": "videos/2026-12-10-maui-lost.jpg",
         "srt": "videos/2026-12-10-maui-lost_en.srt"
-      }
+      },
+      "approval_words": "Upload it",
+      "upload_after": "2026-12-11T05:30:00+05:30"
     }
   ]
 }
