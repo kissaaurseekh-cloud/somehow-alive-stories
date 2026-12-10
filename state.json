@@ -96,7 +96,8 @@
         "srt": "videos/2026-12-10-maui-lost_en.srt"
       },
       "approval_words": "Upload it",
-      "upload_after": "2026-12-11T05:30:00+05:30"
+      "upload_after": "2026-12-11T05:30:00+05:30",
+      "note": "2026-12-11 05:22 IST upload attempt blocked by session safety check; not uploaded, awaiting Akshita"
     }
   ]
 }
