@@ -86,22 +86,18 @@
       "story": "Your car breaks through the ice on a frozen Minnesota lake: open the door or the window? (DNR ice safety)"
     },
     {
-      "type": "R",
-      "story": "A real US tornado survivor who lived (e.g. 2011 Joplin, Missouri); fact-check before use"
-    },
-    {
       "type": "I",
       "story": "Lightning storm catches you above the tree line on a Colorado peak: run for the summit shelter or get down low? (NWS)"
-    },
-    {
-      "type": "R",
-      "story": "(rejected 8 Dec: tornado already done) Matt Suter, thrown 1,307 ft by a tornado, Missouri 2006. Use only if Akshita asks"
-    },
-    {
-      "type": "I",
-      "story": "(rejected 10 Dec: too close to Short #4, car into water) Your car plunges into a Florida canal: open the door or the window? (seatbelt, window, out). Use only if Akshita asks"
     }
   ],
   "pending": [],
-  "views_note": "11 Dec 2026 (views): tornado highway 1118 > car off Big Sur cliff 590 > mountain lion 397 > plane fall 302 > lost in Maui jungle 117 (1 day old). Weather disasters and car crashes perform best."
+  "views_note": "11 Dec 2026 (views): tornado highway 1118 > car off Big Sur cliff 590 > mountain lion 397 > plane fall 302 > lost in Maui jungle 117 (1 day old). Weather disasters and car crashes perform best. Rule from 11 Dec: a new danger every day, never a repeat; pick the most trending niche US survival topic.",
+  "dangers_done": [
+    "plane crash",
+    "grizzly bear",
+    "tornado",
+    "car off a cliff",
+    "mountain lion",
+    "lost hiker in the jungle"
+  ]
 }
