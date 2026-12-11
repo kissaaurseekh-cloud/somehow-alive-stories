@@ -23,5 +23,6 @@ After an upload is confirmed, `git rm` MP4s older than the 5 newest. Push with
 - Never upload anything Akshita hasn't approved.
 - Her approval phrase (since 11 Dec 2026) is "Upload it" (earlier "Upload it!" also counts). A plain "OK"/"Okay" is not approval; ask her to reply "Upload it".
   The review message ends with that request and contains no other question.
+- Upload only in the same turn as her "Upload it" reply (never from a reminder or unattended run): private + publish_at = next 05:30 IST, so YouTube publishes it.
 - Every YouTube call uses the Somehow Alive Zapier connection
   (connection_id `02896c4a-cb04-8384-a205-723558ff5f39`), never the default (Kissa Aur Seekh) one.
