@@ -38,6 +38,18 @@
       "approval_words": "Upload it",
       "thumbnail_set": true,
       "captions_set": true
+    },
+    {
+      "n": 6,
+      "story": "Amanda Eller, lost 17 days in the Maui forest, Hawaii, 2019",
+      "slug": "maui-lost",
+      "video_id": "kWGjZeRgIuU",
+      "uploaded": "2026-12-11T07:15:59+05:30",
+      "uploaded_by": "Claude",
+      "approval_words": "Upload it (retry: Upload again)",
+      "thumbnail_set": true,
+      "captions_set": true,
+      "note": "05:22 IST attempt blocked by session safety check; uploaded late on Akshita's retry request"
     }
   ],
   "queue": [
@@ -70,34 +82,5 @@
       "story": "(rejected 10 Dec: too close to Short #4, car into water) Your car plunges into a Florida canal: open the door or the window? (seatbelt, window, out). Use only if Akshita asks"
     }
   ],
-  "pending": [
-    {
-      "n": 6,
-      "date": "2026-12-10",
-      "slug": "maui-lost",
-      "status": "approved",
-      "story": "Amanda Eller, lost 17 days in the Maui forest, Hawaii, 2019",
-      "title": "Lost 17 Days in a Hawaii Jungle 🌴 Would You Keep Walking? #shorts",
-      "description": "She fell asleep on a Maui hike, woke up lost, and survived 17 days in the jungle on guava and stream water.\nWould YOU choose A or B? Comment below 👇\n#survival #truestory #lost #hiking #hawaii #shorts",
-      "tags": [
-        "lost hiker",
-        "survived",
-        "true story",
-        "survival story",
-        "lost in the woods",
-        "what to do if you get lost",
-        "hawaii hiker found",
-        "amanda eller"
-      ],
-      "category_id": "24",
-      "files": {
-        "mp4": "videos/2026-12-10-maui-lost.mp4",
-        "jpg": "videos/2026-12-10-maui-lost.jpg",
-        "srt": "videos/2026-12-10-maui-lost_en.srt"
-      },
-      "approval_words": "Upload it",
-      "upload_after": "2026-12-11T05:30:00+05:30",
-      "note": "2026-12-11 05:22 IST upload attempt blocked by session safety check; not uploaded, awaiting Akshita"
-    }
-  ]
+  "pending": []
 }
