@@ -55,10 +55,6 @@
   "queue": [
     {
       "type": "I",
-      "story": "Snowed in on a Wyoming highway in a blizzard: walk for help or stay with the car? (Ready.gov)"
-    },
-    {
-      "type": "I",
       "story": "Flash flood water across a Texas road: drive through or turn around? (NWS Turn Around Don't Drown)"
     },
     {
@@ -90,7 +86,36 @@
       "story": "Lightning storm catches you above the tree line on a Colorado peak: run for the summit shelter or get down low? (NWS)"
     }
   ],
-  "pending": [],
+  "pending": [
+    {
+      "n": 7,
+      "status": "review",
+      "date": "2026-12-11",
+      "type": "I",
+      "story": "Snowed in on I-80 in a Wyoming blizzard: walk to the gas station or stay with the car? (NWS)",
+      "slug": "blizzard-car",
+      "danger": "stranded in a car in a blizzard",
+      "why_trending": "Winter storm warnings for WA, OR and MT this week, up to 2 ft of snow and 45 mph gusts (UNILAD, 9 Dec 2026); Colorado State Patrol 'Winter Ready' stay-in-your-vehicle campaign (NewsBreak)",
+      "title": "Stuck in Your Car in a Blizzard: Walk or Stay? ❄️🚗 #shorts",
+      "description": "A whiteout buries your car on I-80 in Wyoming, and a gas station is a mile back. Would YOU choose A or B? Comment below 👇\n#survival #whatwouldyoudo #blizzard #winterstorm #wyoming #shorts",
+      "tags": [
+        "blizzard survival",
+        "stuck in car in snowstorm",
+        "what to do if stranded in snow",
+        "winter storm",
+        "car stuck in snow",
+        "whiteout",
+        "winter driving safety",
+        "what would you do"
+      ],
+      "files": {
+        "mp4": "videos/2026-12-11-blizzard-car.mp4",
+        "jpg": "videos/2026-12-11-blizzard-car.jpg",
+        "srt": "videos/2026-12-11-blizzard-car_en.srt"
+      },
+      "comments_replied_today": 0
+    }
+  ],
   "views_note": "11 Dec 2026 (views): tornado highway 1118 > car off Big Sur cliff 590 > mountain lion 397 > plane fall 302 > lost in Maui jungle 117 (1 day old). Weather disasters and car crashes perform best. Rule from 11 Dec: a new danger every day, never a repeat; pick the most trending niche US survival topic.",
   "dangers_done": [
     "plane crash",
