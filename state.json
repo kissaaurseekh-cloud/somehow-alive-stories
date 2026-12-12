@@ -50,6 +50,18 @@
       "thumbnail_set": true,
       "captions_set": true,
       "note": "05:22 IST attempt blocked by session safety check; uploaded late on Akshita's retry request"
+    },
+    {
+      "n": 7,
+      "story": "Snowed in on I-80 in a Wyoming blizzard: walk to the gas station or stay with the car? (NWS)",
+      "slug": "blizzard-car",
+      "video_id": "dkwc8fscuOE",
+      "uploaded": "2026-12-12T00:45:55+05:30",
+      "published": "2026-12-12T05:30:00+05:30",
+      "uploaded_by": "Claude",
+      "approval_words": "Upload it",
+      "thumbnail_set": true,
+      "captions_set": true
     }
   ],
   "queue": [
@@ -64,10 +76,6 @@
     {
       "type": "I",
       "story": "Caught in a rip current at a Florida beach: swim to shore or swim parallel? (NOAA)"
-    },
-    {
-      "type": "R",
-      "story": "Anna Conrad, buried 5 days by an avalanche at Alpine Meadows, California, 1982"
     },
     {
       "type": "I",
@@ -88,39 +96,32 @@
   ],
   "pending": [
     {
-      "n": 7,
-      "status": "scheduled",
-      "date": "2026-12-11",
+      "n": 8,
+      "status": "review",
+      "date": "2026-12-12",
       "type": "I",
-      "story": "Snowed in on I-80 in a Wyoming blizzard: walk to the gas station or stay with the car? (NWS)",
-      "slug": "blizzard-car",
-      "danger": "stranded in a car in a blizzard",
-      "why_trending": "Winter storm warnings for WA, OR and MT this week, up to 2 ft of snow and 45 mph gusts (UNILAD, 9 Dec 2026); Colorado State Patrol 'Winter Ready' stay-in-your-vehicle campaign (NewsBreak)",
-      "title": "Stuck in Your Car in a Blizzard: Walk or Stay? ❄️🚗 #shorts",
-      "description": "A whiteout buries your car on I-80 in Wyoming, and a gas station is a mile back. Would YOU choose A or B? Comment below 👇\n#survival #whatwouldyoudo #blizzard #winterstorm #wyoming #shorts",
+      "story": "Avalanche roaring at you while skiing in Washington's Cascades: race it downhill or cut to the side? (avalanche safety: get off the slab sideways, swim, hand up, air pocket; beacon, probe, shovel)",
+      "slug": "avalanche",
+      "danger": "avalanche",
+      "why_trending": "NWS winter storm warnings brought up to 2 ft of snow to the Washington Cascades (Stevens Pass) 10-11 Dec 2026 as ski season opens (UNILAD, 9 Dec 2026); avalanche danger level 4 in the Alps this week (the-ski-guru.com, 11 Dec 2026)",
+      "title": "Avalanche Coming at You: What Would You Do? 🏔️😱 #shorts",
+      "description": "An avalanche roars down a Washington mountain straight at you: race it downhill, or cut to the side?\nWould YOU choose A or B? Comment below 👇\n#avalanche #whatwouldyoudo #survival #skiing #washington #shorts",
       "tags": [
-        "blizzard survival",
-        "stuck in car in snowstorm",
-        "what to do if stranded in snow",
-        "winter storm",
-        "car stuck in snow",
-        "whiteout",
-        "winter driving safety",
+        "avalanche",
+        "avalanche survival",
+        "what to do if caught in an avalanche",
+        "avalanche safety",
+        "survived avalanche",
+        "backcountry skiing",
+        "ski avalanche",
         "what would you do"
       ],
       "files": {
-        "mp4": "videos/2026-12-11-blizzard-car.mp4",
-        "jpg": "videos/2026-12-11-blizzard-car.jpg",
-        "srt": "videos/2026-12-11-blizzard-car_en.srt"
+        "mp4": "videos/2026-12-12-avalanche.mp4",
+        "jpg": "videos/2026-12-12-avalanche.jpg",
+        "srt": "videos/2026-12-12-avalanche_en.srt"
       },
-      "comments_replied_today": 0,
-      "approval_words": "Upload it",
-      "video_id": "dkwc8fscuOE",
-      "publish_at": "2026-12-12T05:30:00+05:30",
-      "uploaded": "2026-12-12T00:45:55+05:30",
-      "uploaded_by": "Claude",
-      "thumbnail_set": true,
-      "captions_set": true
+      "comments_replied_today": 0
     }
   ],
   "views_note": "11 Dec 2026 (views): tornado highway 1118 > car off Big Sur cliff 590 > mountain lion 397 > plane fall 302 > lost in Maui jungle 117 (1 day old). Weather disasters and car crashes perform best. Rule from 11 Dec: a new danger every day, never a repeat; pick the most trending niche US survival topic.",
@@ -130,6 +131,7 @@
     "tornado",
     "car off a cliff",
     "mountain lion",
-    "lost hiker in the jungle"
+    "lost hiker in the jungle",
+    "stranded in a car in a blizzard"
   ]
 }
