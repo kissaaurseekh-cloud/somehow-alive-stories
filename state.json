@@ -62,13 +62,21 @@
       "approval_words": "Upload it",
       "thumbnail_set": true,
       "captions_set": true
+    },
+    {
+      "n": 8,
+      "story": "Avalanche roaring at you while skiing in Washington's Cascades: race it downhill or cut to the side?",
+      "slug": "avalanche",
+      "video_id": "H0TmGud4yms",
+      "uploaded": "2026-12-13T03:52:06+05:30",
+      "published": "2026-12-13T05:30:00+05:30",
+      "uploaded_by": "Claude",
+      "approval_words": "Upload it",
+      "thumbnail_set": true,
+      "captions_set": true
     }
   ],
   "queue": [
-    {
-      "type": "I",
-      "story": "Flash flood water across a Texas road: drive through or turn around? (NWS Turn Around Don't Drown)"
-    },
     {
       "type": "R",
       "story": "Dylan McWilliams: bear bite in Colorado, rattlesnake bite in Utah, shark bite in Hawaii, survived all three"
@@ -92,43 +100,48 @@
     {
       "type": "I",
       "story": "Lightning storm catches you above the tree line on a Colorado peak: run for the summit shelter or get down low? (NWS)"
+    },
+    {
+      "type": "I",
+      "story": "Rattlesnake bites you on an Arizona hiking trail: cut and suck the venom, or stay calm and get to a hospital? (CDC / NPS)"
+    },
+    {
+      "type": "I",
+      "story": "An alligator lunges from a Florida golf course pond: run in a zigzag or run straight? (Florida FWC)"
+    },
+    {
+      "type": "I",
+      "story": "Lost in Death Valley heat, 120°F, car broken down: walk for help or stay with the car? (NPS)"
     }
   ],
   "pending": [
     {
-      "n": 8,
-      "status": "scheduled",
-      "date": "2026-12-12",
+      "n": 9,
+      "status": "review",
+      "date": "2026-12-13",
       "type": "I",
-      "story": "Avalanche roaring at you while skiing in Washington's Cascades: race it downhill or cut to the side? (avalanche safety: get off the slab sideways, swim, hand up, air pocket; beacon, probe, shovel)",
-      "slug": "avalanche",
-      "danger": "avalanche",
-      "why_trending": "NWS winter storm warnings brought up to 2 ft of snow to the Washington Cascades (Stevens Pass) 10-11 Dec 2026 as ski season opens (UNILAD, 9 Dec 2026); avalanche danger level 4 in the Alps this week (the-ski-guru.com, 11 Dec 2026)",
-      "title": "Avalanche Coming at You: What Would You Do? 🏔️😱 #shorts",
-      "description": "An avalanche roars down a Washington mountain straight at you: race it downhill, or cut to the side?\nWould YOU choose A or B? Comment below 👇\n#avalanche #whatwouldyoudo #survival #skiing #washington #shorts",
+      "story": "Floodwater rushing over a Florida road in front of your car: drive through or turn around? (NWS Turn Around Don't Drown; trapped: call 911, window on the downstream side, get on the roof)",
+      "slug": "flash-flood",
+      "danger": "flash flood (car in floodwater)",
+      "why_trending": "NWS flood warnings and 2-7 in of rain across Florida and the Gulf Coast 12-15 Dec 2026, St. Johns River at major flood stage (watchers.news, 12 Dec 2026; NWS Jacksonville flood warning, 12 Dec 2026)",
+      "title": "Flash Flood Over the Road: What Would You Do? 🌊🚗 #shorts",
+      "description": "Brown floodwater is rushing across a Florida road right in front of your car: drive through, or turn around?\nWould YOU choose A or B? Comment below 👇\n#flashflood #whatwouldyoudo #survival #florida #turnarounddontdrown #shorts",
       "tags": [
-        "avalanche",
-        "avalanche survival",
-        "what to do if caught in an avalanche",
-        "avalanche safety",
-        "survived avalanche",
-        "backcountry skiing",
-        "ski avalanche",
+        "flash flood",
+        "car in flood water",
+        "what to do if your car is in a flood",
+        "turn around dont drown",
+        "flood survival",
+        "florida flooding",
+        "driving through flood water",
         "what would you do"
       ],
       "files": {
-        "mp4": "videos/2026-12-12-avalanche.mp4",
-        "jpg": "videos/2026-12-12-avalanche.jpg",
-        "srt": "videos/2026-12-12-avalanche_en.srt"
+        "mp4": "videos/2026-12-13-flash-flood.mp4",
+        "jpg": "videos/2026-12-13-flash-flood.jpg",
+        "srt": "videos/2026-12-13-flash-flood_en.srt"
       },
-      "comments_replied_today": 0,
-      "approval_words": "Upload it",
-      "video_id": "H0TmGud4yms",
-      "publish_at": "2026-12-13T05:30:00+05:30",
-      "uploaded": "2026-12-13T03:52:06+05:30",
-      "uploaded_by": "Claude",
-      "thumbnail_set": true,
-      "captions_set": true
+      "comments_replied_today": 0
     }
   ],
   "views_note": "11 Dec 2026 (views): tornado highway 1118 > car off Big Sur cliff 590 > mountain lion 397 > plane fall 302 > lost in Maui jungle 117 (1 day old). Weather disasters and car crashes perform best. Rule from 11 Dec: a new danger every day, never a repeat; pick the most trending niche US survival topic.",
@@ -139,6 +152,8 @@
     "car off a cliff",
     "mountain lion",
     "lost hiker in the jungle",
-    "stranded in a car in a blizzard"
+    "stranded in a car in a blizzard",
+    "avalanche",
+    "flash flood (car in floodwater)"
   ]
 }
