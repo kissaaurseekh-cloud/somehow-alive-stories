@@ -1,0 +1,63 @@
+1
+00:00:00,300 --> 00:00:03,096
+A train is coming, and your car is stuck on the tracks!
+
+2
+00:00:03,346 --> 00:00:06,116
+You're driving through a small town in Virginia,
+
+3
+00:00:06,126 --> 00:00:09,072
+when your car stalls right on the railroad crossing.
+
+4
+00:00:09,322 --> 00:00:12,356
+The gates come down, the lights flash, and you hear the horn.
+
+5
+00:00:12,606 --> 00:00:15,133
+A freight train needs more than a mile to stop.
+
+6
+00:00:15,483 --> 00:00:19,018
+So, do you try to start it and drive away, or get out of the car?
+
+7
+00:00:22,168 --> 00:00:24,818
+If you chose A, you turn the key again and again,
+
+8
+00:00:24,828 --> 00:00:28,171
+but the engine won't start, and you've lost precious seconds.
+
+9
+00:00:28,521 --> 00:00:31,402
+But if you chose B, you jump out of the car, fast,
+
+10
+00:00:31,412 --> 00:00:34,610
+and run toward the train, off to the side, at an angle.
+
+11
+00:00:34,860 --> 00:00:38,796
+The train smashes your car, but the pieces fly forward, away from you.
+
+12
+00:00:39,146 --> 00:00:41,224
+Then you find the blue sign at the crossing,
+
+13
+00:00:41,234 --> 00:00:43,770
+and call the number on it, or nine one one.
+
+14
+00:00:44,020 --> 00:00:44,866
+And you live!
+
+15
+00:00:45,316 --> 00:00:50,866
+Rail safety experts say: don't waste time restarting it. Get out, and run toward the train.
+
+16
+00:00:51,116 --> 00:00:53,810
+So, would you have tried to drive away, or gotten out?
