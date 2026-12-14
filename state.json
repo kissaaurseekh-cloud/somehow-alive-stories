@@ -74,6 +74,18 @@
       "approval_words": "Upload it",
       "thumbnail_set": true,
       "captions_set": true
+    },
+    {
+      "n": 9,
+      "story": "Floodwater rushing over a Florida road in front of your car: drive through or turn around? (NWS Turn Around Don't Drown; trapped: call 911, window on the downstream side, get on the roof)",
+      "slug": "flash-flood",
+      "video_id": "eg4tzMxA6VM",
+      "uploaded": "2026-12-13T23:42:00+05:30",
+      "published": "2026-12-14T05:30:00+05:30",
+      "uploaded_by": "Claude",
+      "approval_words": "Upload it",
+      "thumbnail_set": true,
+      "captions_set": true
     }
   ],
   "queue": [
@@ -95,10 +107,6 @@
     },
     {
       "type": "I",
-      "story": "Your car breaks through the ice on a frozen Minnesota lake: open the door or the window? (DNR ice safety)"
-    },
-    {
-      "type": "I",
       "story": "Lightning storm catches you above the tree line on a Colorado peak: run for the summit shelter or get down low? (NWS)"
     },
     {
@@ -116,42 +124,36 @@
   ],
   "pending": [
     {
-      "n": 9,
-      "status": "scheduled",
-      "date": "2026-12-13",
+      "n": 10,
+      "status": "review",
+      "date": "2026-12-14",
       "type": "I",
-      "story": "Floodwater rushing over a Florida road in front of your car: drive through or turn around? (NWS Turn Around Don't Drown; trapped: call 911, window on the downstream side, get on the roof)",
-      "slug": "flash-flood",
-      "danger": "flash flood (car in floodwater)",
-      "why_trending": "NWS flood warnings and 2-7 in of rain across Florida and the Gulf Coast 12-15 Dec 2026, St. Johns River at major flood stage (watchers.news, 12 Dec 2026; NWS Jacksonville flood warning, 12 Dec 2026)",
-      "title": "Flash Flood Over the Road: What Would You Do? 🌊🚗 #shorts",
-      "description": "Brown floodwater is rushing across a Florida road right in front of your car: drive through, or turn around?\nWould YOU choose A or B? Comment below 👇\n#flashflood #whatwouldyoudo #survival #florida #turnarounddontdrown #shorts",
+      "story": "Your car stalls on a railroad crossing in a small Virginia town with a freight train coming: run away from the train or toward it? (Operation Lifesaver: get out, run toward the train at a 45-degree angle, call the number on the blue ENS sign or 911)",
+      "slug": "train-tracks",
+      "danger": "car stuck on railroad tracks (train coming)",
+      "why_trending": "Viral video of a CSX freight train hitting a car stuck on the tracks in Ashland, Virginia, 10 Dec 2026 (WHSV / 29News, 11 Dec 2026); similar viral clips in Alliance and Poland, Dec 2026. Chosen by Akshita's 14 Dec request for an uncommon, counterintuitive, high-view topic",
+      "title": "Car Stuck on Train Tracks: Which Way Do You Run? 🚂😱 #shorts",
+      "description": "Your car stalls on the railroad tracks and a freight train is coming: do you run away from the train, or toward it?\nWould YOU choose A or B? Comment below 👇\n#survival #whatwouldyoudo #train #railroadsafety #virginia #shorts",
       "tags": [
-        "flash flood",
-        "car in flood water",
-        "what to do if your car is in a flood",
-        "turn around dont drown",
-        "flood survival",
-        "florida flooding",
-        "driving through flood water",
+        "stuck on train tracks",
+        "what to do if your car stalls on train tracks",
+        "train hits car",
+        "car stuck on railroad tracks",
+        "train crash",
+        "railroad crossing safety",
+        "survival tips",
         "what would you do"
       ],
       "files": {
-        "mp4": "videos/2026-12-13-flash-flood.mp4",
-        "jpg": "videos/2026-12-13-flash-flood.jpg",
-        "srt": "videos/2026-12-13-flash-flood_en.srt"
+        "mp4": "videos/2026-12-14-train-tracks.mp4",
+        "jpg": "videos/2026-12-14-train-tracks.jpg",
+        "srt": "videos/2026-12-14-train-tracks_en.srt"
       },
       "comments_replied_today": 0,
-      "approval_words": "Upload it",
-      "video_id": "eg4tzMxA6VM",
-      "publish_at": "2026-12-14T05:30:00+05:30",
-      "uploaded": "2026-12-13T23:42:00+05:30",
-      "uploaded_by": "Claude",
-      "thumbnail_set": true,
-      "captions_set": true
+      "note": "Thin-ice Short (Minnesota) was built first today but dropped on Akshita's request for a less common topic"
     }
   ],
-  "views_note": "11 Dec 2026 (views): tornado highway 1118 > car off Big Sur cliff 590 > mountain lion 397 > plane fall 302 > lost in Maui jungle 117 (1 day old). Weather disasters and car crashes perform best. Rule from 11 Dec: a new danger every day, never a repeat; pick the most trending niche US survival topic.",
+  "views_note": "14 Dec 2026 (views): tornado highway 1125 > snowed-in car (carbon monoxide) 997 > Big Sur cliff 598 > mountain lion 405 > Maui lost 150 > avalanche 90 > flash flood 75 (1 day). Akshita 14 Dec: recent views too low; wants uncommon, interesting, counterintuitive topics people want to know, not easy/common ones (not floods). Winners share a surprising twist + often a car.",
   "dangers_done": [
     "plane crash",
     "grizzly bear",
