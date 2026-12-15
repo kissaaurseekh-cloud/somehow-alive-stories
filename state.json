@@ -90,6 +90,31 @@
   ],
   "queue": [
     {
+      "type": "I",
+      "story": "A rattlesnake bites you on an Arizona hiking trail: run back to the car for help, or stay calm, keep still and call 911? (CDC / NPS)",
+      "why_views": "'How to Survive a Snake Bite' (After Mind, Dec 2026): 3.6M views"
+    },
+    {
+      "type": "I",
+      "story": "You fall off a dock into a deep Florida lake and you can't swim: wave your arms and scream, or lean back and float? (Red Cross / NOAA)",
+      "why_views": "'If You Can't Swim and Fall Into Deep Water' (Nov 2026): 3.1M views"
+    },
+    {
+      "type": "I",
+      "story": "A black bear walks into your Smoky Mountains campsite: play dead, or fight back? (NPS: black bear = fight back)",
+      "why_views": "'How to Survive a Bear Attack' (Nov 2026): 2.7M views"
+    },
+    {
+      "type": "I",
+      "story": "A moose charges you on an Alaska trail: stand your ground, or run and get behind a tree? (Alaska Dept. of Fish and Game)",
+      "why_views": "'If an Elephant Charges You' (Dec 2026): 1.5M views"
+    },
+    {
+      "type": "I",
+      "story": "Your car breaks down in Death Valley at 120°F with no signal: walk for help, or stay with the car? (NPS)",
+      "why_views": "'99% Make This Mistake In The Desert' (Nov 2026): 1.3M views, 1.3k comments"
+    },
+    {
       "type": "R",
       "story": "Dylan McWilliams: bear bite in Colorado, rattlesnake bite in Utah, shark bite in Hawaii, survived all three"
     },
@@ -111,15 +136,7 @@
     },
     {
       "type": "I",
-      "story": "Rattlesnake bites you on an Arizona hiking trail: cut and suck the venom, or stay calm and get to a hospital? (CDC / NPS)"
-    },
-    {
-      "type": "I",
       "story": "An alligator lunges from a Florida golf course pond: run in a zigzag or run straight? (Florida FWC)"
-    },
-    {
-      "type": "I",
-      "story": "Lost in Death Valley heat, 120°F, car broken down: walk for help or stay with the car? (NPS)"
     }
   ],
   "pending": [
@@ -160,7 +177,7 @@
       "captions_set": true
     }
   ],
-  "views_note": "14 Dec 2026 (views): tornado highway 1125 > snowed-in car (carbon monoxide) 997 > Big Sur cliff 598 > mountain lion 405 > Maui lost 150 > avalanche 90 > flash flood 75 (1 day). Akshita 14 Dec: recent views too low; wants uncommon, interesting, counterintuitive topics people want to know, not easy/common ones (not floods). Winners share a surprising twist + often a car.",
+  "views_note": "15 Dec 2026: Akshita says recent Shorts got low views; pick topics with the most PROVEN views, not news trends. Her channel: tornado 1127, blizzard CO 998, Big Sur 598, mountain lion 405, Juliane 302, flash flood 194, Maui 150, train tracks 146 (day 1), avalanche 95. YouTube check (US survival Shorts, last 45 days, by views): nuclear flash 7.7M, fall from plane 4.0M, snake bite 3.6M, can't swim/deep water 3.1M, bear attack 2.7M, elephant charge 1.5M, desert breakdown 1.3M, heart attack alone 1.1M, tornado highway 0.8M; weather guides flop (flash flood house 83k, earthquake 66k). Winners: the instinctive move is wrong, danger to your own body, animals. Queue re-ranked by this.",
   "dangers_done": [
     "plane crash",
     "grizzly bear",
