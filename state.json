@@ -86,6 +86,18 @@
       "approval_words": "Upload it",
       "thumbnail_set": true,
       "captions_set": true
+    },
+    {
+      "n": 10,
+      "story": "Your car stalls on a railroad crossing in a small Virginia town with a freight train coming: try to start it and drive away, or get out of the car? (Operation Lifesaver: don't waste seconds restarting; get out, run toward the train at a 45-degree angle, call the number on the blue ENS sign or 911)",
+      "slug": "train-tracks",
+      "video_id": "LvR2DrSaACg",
+      "uploaded": "2026-12-15T03:03:54+05:30",
+      "published": "2026-12-15T05:30:00+05:30",
+      "uploaded_by": "Claude",
+      "approval_words": "Upload it",
+      "thumbnail_set": true,
+      "captions_set": true
     }
   ],
   "queue": [
@@ -141,40 +153,32 @@
   ],
   "pending": [
     {
-      "n": 10,
-      "status": "scheduled",
-      "date": "2026-12-14",
+      "n": 11,
+      "status": "review",
+      "date": "2026-12-15",
       "type": "I",
-      "story": "Your car stalls on a railroad crossing in a small Virginia town with a freight train coming: try to start it and drive away, or get out of the car? (Operation Lifesaver: don't waste seconds restarting; get out, run toward the train at a 45-degree angle, call the number on the blue ENS sign or 911)",
-      "slug": "train-tracks",
-      "danger": "car stuck on railroad tracks (train coming)",
-      "why_trending": "Viral video of a CSX freight train hitting a car stuck on the tracks in Ashland, Virginia, 10 Dec 2026 (WHSV / 29News, 11 Dec 2026); similar viral clips in Alliance and Poland, Dec 2026. Chosen by Akshita's 14 Dec request for an uncommon, counterintuitive, high-view topic",
-      "title": "Car Stuck on Train Tracks: Drive Away or Get Out? 🚂😱 #shorts",
-      "description": "Your car stalls on the railroad tracks and a freight train is coming: do you try to drive away, or get out of the car?\nWould YOU choose A or B? Comment below 👇\n#survival #whatwouldyoudo #train #railroadsafety #virginia #shorts",
+      "story": "A shark is circling you off a Florida beach: swim for the beach as fast as you can, or stay calm and face it? (Florida Museum ISAF: avoid splashing, keep eye contact, slowly move away and exit the water; if it tries to bite, hit the eyes and gills / push the snout)",
+      "slug": "shark-circling",
+      "danger": "shark circling you while swimming",
+      "why_views": "View check 15 Dec 2026 (US survival Shorts, last 45 days): 'If a Shark Circles You' (SixEqualsThree) 9.37M views; 'How to Survive a Circling Shark' (After Mind) 1.93M views",
+      "title": "A Shark Is Circling You: Swim for Shore or Face It? 🦈😱 #shorts",
+      "description": "A shark starts circling you off a Florida beach: do you swim for the beach as fast as you can, or stay calm and face it?\nWould YOU choose A or B? Comment below 👇\n#survival #whatwouldyoudo #shark #sharkattack #florida #shorts",
       "tags": [
-        "stuck on train tracks",
-        "what to do if your car stalls on train tracks",
-        "train hits car",
-        "car stuck on railroad tracks",
-        "train crash",
-        "railroad crossing safety",
+        "shark attack",
+        "what to do if a shark circles you",
+        "how to survive a shark attack",
+        "shark encounter",
+        "shark circling",
         "survival tips",
-        "what would you do"
+        "what would you do",
+        "florida shark"
       ],
       "files": {
-        "mp4": "videos/2026-12-14-train-tracks.mp4",
-        "jpg": "videos/2026-12-14-train-tracks.jpg",
-        "srt": "videos/2026-12-14-train-tracks_en.srt"
+        "mp4": "videos/2026-12-15-shark-circling.mp4",
+        "jpg": "videos/2026-12-15-shark-circling.jpg",
+        "srt": "videos/2026-12-15-shark-circling_en.srt"
       },
-      "comments_replied_today": 0,
-      "note": "Thin-ice Short (Minnesota) was built first today but dropped on Akshita's request for a less common topic; v2 (14 Dec): choice changed on Akshita's request to A = get out of the car / B = try to start it and drive away; v3: A = try to drive away, B = get out (Akshita's order)",
-      "approval_words": "Upload it",
-      "video_id": "LvR2DrSaACg",
-      "publish_at": "2026-12-15T05:30:00+05:30",
-      "uploaded": "2026-12-15T03:03:54+05:30",
-      "uploaded_by": "Claude",
-      "thumbnail_set": true,
-      "captions_set": true
+      "comments_replied_today": 0
     }
   ],
   "views_note": "15 Dec 2026: Akshita says recent Shorts got low views; pick topics with the most PROVEN views, not news trends. Her channel: tornado 1127, blizzard CO 998, Big Sur 598, mountain lion 405, Juliane 302, flash flood 194, Maui 150, train tracks 146 (day 1), avalanche 95. YouTube check (US survival Shorts, last 45 days, by views): nuclear flash 7.7M, fall from plane 4.0M, snake bite 3.6M, can't swim/deep water 3.1M, bear attack 2.7M, elephant charge 1.5M, desert breakdown 1.3M, heart attack alone 1.1M, tornado highway 0.8M; weather guides flop (flash flood house 83k, earthquake 66k). Winners: the instinctive move is wrong, danger to your own body, animals. Queue re-ranked by this.",
@@ -187,6 +191,7 @@
     "lost hiker in the jungle",
     "stranded in a car in a blizzard",
     "avalanche",
-    "flash flood (car in floodwater)"
+    "flash flood (car in floodwater)",
+    "car stuck on railroad tracks (train coming)"
   ]
 }
