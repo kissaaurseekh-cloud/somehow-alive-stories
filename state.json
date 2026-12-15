@@ -154,7 +154,7 @@
   "pending": [
     {
       "n": 11,
-      "status": "review",
+      "status": "scheduled",
       "date": "2026-12-15",
       "type": "I",
       "story": "A shark is circling you off a Florida beach: swim for the beach as fast as you can, or stay calm and face it? (Florida Museum ISAF: avoid splashing, keep eye contact, slowly move away and exit the water; if it tries to bite, hit the eyes and gills / push the snout)",
@@ -178,7 +178,14 @@
         "jpg": "videos/2026-12-15-shark-circling.jpg",
         "srt": "videos/2026-12-15-shark-circling_en.srt"
       },
-      "comments_replied_today": 0
+      "comments_replied_today": 0,
+      "approval_words": "Upload it",
+      "video_id": "25VfdvzhJ_c",
+      "publish_at": "2026-12-16T05:30:00+05:30",
+      "uploaded": "2026-12-15T20:52:58+05:30",
+      "uploaded_by": "Claude",
+      "thumbnail_set": true,
+      "captions_set": true
     }
   ],
   "views_note": "15 Dec 2026: Akshita says recent Shorts got low views; pick topics with the most PROVEN views, not news trends. Her channel: tornado 1127, blizzard CO 998, Big Sur 598, mountain lion 405, Juliane 302, flash flood 194, Maui 150, train tracks 146 (day 1), avalanche 95. YouTube check (US survival Shorts, last 45 days, by views): nuclear flash 7.7M, fall from plane 4.0M, snake bite 3.6M, can't swim/deep water 3.1M, bear attack 2.7M, elephant charge 1.5M, desert breakdown 1.3M, heart attack alone 1.1M, tornado highway 0.8M; weather guides flop (flash flood house 83k, earthquake 66k). Winners: the instinctive move is wrong, danger to your own body, animals. Queue re-ranked by this.",
