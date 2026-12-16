@@ -26,3 +26,13 @@ After an upload is confirmed, `git rm` MP4s older than the 5 newest. Push with
 - Upload only in the same turn as her "Upload it" reply (never from a reminder or unattended run): private + publish_at = next 05:30 IST, so YouTube publishes it.
 - Every YouTube call uses the Somehow Alive Zapier connection
   (connection_id `02896c4a-cb04-8384-a205-723558ff5f39`), never the default (Kissa Aur Seekh) one.
+
+## Video look: Akshita's decision of 16 Dec 2026 (overrides step 5a of the task prompt until the prompt is updated)
+Reason: 95% of views come from the Shorts feed, where most people watch muted.
+- Burned-in captions are ON again. Do NOT add `NO_BURNED_CAPTIONS`. Keep the skill's word-synced captions,
+  moved into the Shorts safe zone: in `src/core/kit.js` set `CAPLOOK` `y: 1250` and `maxW: 820`.
+  `caps` must be exact: 1-3 words per chunk, exactly one *gold word per chunk.
+- No black first frame: in `src/main.js` make only the end fade, `const fade = clamp((T.dur - t) / 0.35);`.
+  Frame 0 shows the danger at full brightness.
+- Still add `await document.fonts.load('800 92px Inter');` after the first font load in `src/main.js`.
+- QA also checks that captions are readable and never cover a card or the key action.
