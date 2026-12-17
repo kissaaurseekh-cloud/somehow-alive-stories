@@ -1,0 +1,43 @@
+1
+00:00:00,300 --> 00:00:02,123
+A rattlesnake just bit your ankle!
+
+2
+00:00:02,373 --> 00:00:05,272
+You're hiking alone in Arizona, miles from your car.
+
+3
+00:00:05,522 --> 00:00:09,336
+So, do you run for your car, or stay calm and call nine one one?
+
+4
+00:00:12,486 --> 00:00:15,771
+If you chose A, your racing heart spreads the venom faster.
+
+5
+00:00:16,021 --> 00:00:17,304
+You get dizzy and fall.
+
+6
+00:00:17,754 --> 00:00:20,680
+But if you chose B, you back away, sit down and call.
+
+7
+00:00:20,930 --> 00:00:22,787
+Take off your watch before it swells.
+
+8
+00:00:23,037 --> 00:00:25,616
+A rescue helicopter flies you to the hospital.
+
+9
+00:00:25,966 --> 00:00:26,812
+And you live!
+
+10
+00:00:27,262 --> 00:00:29,671
+Snake bite? Don't run, call nine one one.
+
+11
+00:00:30,021 --> 00:00:31,589
+So, would you have run for the car?
