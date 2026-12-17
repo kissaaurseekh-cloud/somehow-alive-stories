@@ -27,12 +27,12 @@ After an upload is confirmed, `git rm` MP4s older than the 5 newest. Push with
 - Every YouTube call uses the Somehow Alive Zapier connection
   (connection_id `02896c4a-cb04-8384-a205-723558ff5f39`), never the default (Kissa Aur Seekh) one.
 
-## Video look: Akshita's decision of 16 Dec 2026 (overrides step 5a of the task prompt until the prompt is updated)
-Reason: 95% of views come from the Shorts feed, where most people watch muted.
-- Burned-in captions are ON again. Do NOT add `NO_BURNED_CAPTIONS`. Keep the skill's word-synced captions,
-  moved into the Shorts safe zone: in `src/core/kit.js` set `CAPLOOK` `y: 1250` and `maxW: 820`.
-  `caps` must be exact: 1-3 words per chunk, exactly one *gold word per chunk.
-- No black first frame: in `src/main.js` make only the end fade, `const fade = clamp((T.dur - t) / 0.35);`.
-  Frame 0 shows the danger at full brightness.
-- Still add `await document.fonts.load('800 92px Inter');` after the first font load in `src/main.js`.
-- QA also checks that captions are readable and never cover a card or the key action.
+## Video look (Akshita, 16 Dec 2026; now in the task prompt, step 5a)
+- Burned-in captions ON, in the Shorts safe zone: `CAPLOOK` `y: 1250`, `maxW: 820`; 1-3 words per chunk, exactly one *gold word.
+- No black first frame (end fade only). Frame 0 shows the danger at full brightness.
+
+## Pacing + variety (Akshita, 17 Dec 2026; in the task prompt, steps 2e and 4)
+Reason: retention data showed viewers stay through the hook, then most swipe away 5-11 s in, during the setup.
+- Hook, ONE setup line, then the A/B choice starting by about 6 s (check data/lines.json: by 7 s at the latest).
+- Total 30-40 s including the 3.3 s countdown, never over 42 s.
+- Never two Shorts in a row with the same scene type (record "scene" in state.json; 5 of Shorts #7-#12 were car stories).
