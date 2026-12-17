@@ -143,6 +143,13 @@
   "queue": [
     {
       "type": "I",
+      "scene": "car/water",
+      "story": "Your car slides off an icy road into a Wisconsin lake and starts sinking: wait and call 911, or seatbelt off, window down and get out now? (seatbelt, window, children, out; don't call 911 first)",
+      "why_views": "View check 17 Dec 2026: 'How to escape a sinking car!' 31.3M; 'What To Do If Your Car Sinks?' (Zack D. Films) 22.7M; 'How would you get out of a sinking car?' 12.3M",
+      "from": "Akshita's trending list (16 Dec 2026)"
+    },
+    {
+      "type": "I",
       "story": "A rattlesnake bites you on an Arizona hiking trail: run back to the car for help, or stay calm, keep still and call 911? (CDC / NPS)",
       "why_views": "'How to Survive a Snake Bite' (After Mind, Dec 2026): 3.6M views"
     },
@@ -167,6 +174,13 @@
       "why_views": "'99% Make This Mistake In The Desert' (Nov 2026): 1.3M views, 1.3k comments"
     },
     {
+      "type": "I",
+      "scene": "ice/water",
+      "story": "The ice cracks under you on a frozen Minnesota pond: climb straight out the far side, or turn back the way you came and kick flat onto the ice, then roll away? (Minnesota DNR; 1-10-1 rule)",
+      "why_views": "View check 17 Dec 2026: 'What To Do If You Fall Through Ice?' 489k; 'What to do if you fall through ice!' 207k",
+      "from": "Akshita's trending list (16 Dec 2026)"
+    },
+    {
       "type": "R",
       "story": "Dylan McWilliams: bear bite in Colorado, rattlesnake bite in Utah, shark bite in Hawaii, survived all three"
     },
@@ -189,6 +203,97 @@
     {
       "type": "I",
       "story": "An alligator lunges from a Florida golf course pond: run in a zigzag or run straight? (Florida FWC)"
+    },
+    {
+      "type": "I",
+      "scene": "home",
+      "story": "Your Christmas tree bursts into flames at night: try to put it out, or get everyone out, close the door and call 911 from outside? (Red Cross) Post before Dec 25.",
+      "why_views": "not yet checked (news-trend pick)",
+      "from": "Akshita's trending list (16 Dec 2026)"
+    },
+    {
+      "type": "I",
+      "scene": "mountain",
+      "story": "Your phone dies on a snowy Colorado 14er and you're lost at dusk: keep hiking down in the dark, or stop and get out of the wind? (inspired by the Mount Elbert hiker, Dec 2026)",
+      "why_views": "not yet checked (news-trend pick)",
+      "from": "Akshita's trending list (16 Dec 2026)"
+    },
+    {
+      "type": "I",
+      "scene": "car",
+      "story": "The highway closes and your GPS sends you down an unplowed Oregon forest road, then you get stuck: walk for help, or stay with the car? (Ukiah, Dec 13, 2026; AAA holiday travel)",
+      "why_views": "not yet checked (news-trend pick)",
+      "from": "Akshita's trending list (16 Dec 2026)"
+    },
+    {
+      "type": "I",
+      "scene": "beach",
+      "story": "A sneaker wave knocks you off your feet on an Oregon beach: swim hard straight back to shore, or float and wave for help? (NWS sneaker wave warnings)",
+      "why_views": "not yet checked (news-trend pick)",
+      "from": "Akshita's trending list (16 Dec 2026)"
+    },
+    {
+      "type": "I",
+      "scene": "mountain",
+      "story": "You fall headfirst into a tree well skiing in Utah: thrash to climb out, or protect your airway and stay calm? (tree well safety)",
+      "why_views": "not yet checked (news-trend pick)",
+      "from": "Akshita's trending list (16 Dec 2026)"
+    },
+    {
+      "type": "I",
+      "scene": "car",
+      "story": "Your car hits black ice on a Vermont interstate and spins: slam the brakes, or ease off the gas and steer gently?",
+      "why_views": "not yet checked (news-trend pick)",
+      "from": "Akshita's trending list (16 Dec 2026)"
+    },
+    {
+      "type": "I",
+      "scene": "home",
+      "story": "The power is out at 15 below in Chicago and the furnace dies: heat with the oven, or close off one small room and layer up? (Arctic blast, early Jan)",
+      "why_views": "not yet checked (news-trend pick)",
+      "from": "Akshita's trending list (16 Dec 2026)"
+    },
+    {
+      "type": "I",
+      "scene": "wildlife",
+      "story": "A bison blocks the icy boardwalk at Old Faithful: step off the boardwalk to go around, or back away and wait? (NPS)",
+      "why_views": "not yet checked (news-trend pick)",
+      "from": "Akshita's trending list (16 Dec 2026)"
+    },
+    {
+      "type": "I",
+      "scene": "mountain",
+      "story": "You lose your snowmobile group in a Yellowstone whiteout: drive on to find them, or stop with your sled and wait? (NPS)",
+      "why_views": "not yet checked (news-trend pick)",
+      "from": "Akshita's trending list (16 Dec 2026)"
+    },
+    {
+      "type": "I",
+      "scene": "ice/water",
+      "story": "The ice you're fishing on breaks off and drifts out on Lake Erie: jump the gap, or call 911 and stay on the thickest ice? (Jan)",
+      "why_views": "not yet checked (news-trend pick)",
+      "from": "Akshita's trending list (16 Dec 2026)"
+    },
+    {
+      "type": "I",
+      "scene": "home",
+      "story": "Smoke alarm at night and your bedroom doorknob is hot: open it and run, or keep it shut and use the window?",
+      "why_views": "not yet checked (news-trend pick)",
+      "from": "Akshita's trending list (16 Dec 2026)"
+    },
+    {
+      "type": "I",
+      "scene": "home",
+      "story": "Snowed in at an old Montana cabin with mouse droppings everywhere: sweep them up, or soak with bleach first? (hantavirus)",
+      "why_views": "not yet checked (news-trend pick)",
+      "from": "Akshita's trending list (16 Dec 2026)"
+    },
+    {
+      "type": "I",
+      "scene": "home",
+      "story": "A mudslide rumbles behind your California house in a huge storm: stay downstairs, or go upstairs away from the hill / evacuate?",
+      "why_views": "not yet checked (news-trend pick)",
+      "from": "Akshita's trending list (16 Dec 2026)"
     }
   ],
   "pending": [
