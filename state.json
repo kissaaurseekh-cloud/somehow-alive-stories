@@ -335,7 +335,7 @@
   "pending": [
     {
       "n": 13,
-      "status": "review",
+      "status": "scheduled",
       "date": "2026-12-17",
       "type": "I",
       "story": "A rattlesnake bites your ankle on an Arizona trail, miles from your car: run for the car, or stay calm and call 911? (CDC NIOSH / University of Utah Health: stay calm, movement speeds the venom; back away, sit down, call 911, don't drive yourself; remove watch/rings before swelling; never cut, suck or tourniquet)",
@@ -363,7 +363,14 @@
       "duration_s": 33.2,
       "choice_starts_s": 5.5,
       "comments_replied_today": 0,
-      "look": "captions burned in (y 1250), no black first frame"
+      "look": "captions burned in (y 1250), no black first frame",
+      "approval_words": "Upload it",
+      "video_id": "uV0Fgvxs854",
+      "publish_at": "2026-12-18T05:30:00+05:30",
+      "uploaded": "2026-12-17T22:41:16+05:30",
+      "uploaded_by": "Claude",
+      "thumbnail_set": true,
+      "captions_set": true
     }
   ],
   "views_note": "15 Dec 2026: Akshita says recent Shorts got low views; pick topics with the most PROVEN views, not news trends. Her channel: tornado 1127, blizzard CO 998, Big Sur 598, mountain lion 405, Juliane 302, flash flood 194, Maui 150, train tracks 146 (day 1), avalanche 95. YouTube check (US survival Shorts, last 45 days, by views): nuclear flash 7.7M, fall from plane 4.0M, snake bite 3.6M, can't swim/deep water 3.1M, bear attack 2.7M, elephant charge 1.5M, desert breakdown 1.3M, heart attack alone 1.1M, tornado highway 0.8M; weather guides flop (flash flood house 83k, earthquake 66k). Winners: the instinctive move is wrong, danger to your own body, animals. Queue re-ranked by this.",
