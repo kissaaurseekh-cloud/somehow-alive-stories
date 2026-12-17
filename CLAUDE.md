@@ -36,3 +36,8 @@ Reason: retention data showed viewers stay through the hook, then most swipe awa
 - Hook, ONE setup line, then the A/B choice starting by about 6 s (check data/lines.json: by 7 s at the latest).
 - Total 30-40 s including the 3.3 s countdown, never over 42 s.
 - Never two Shorts in a row with the same scene type (record "scene" in state.json; 5 of Shorts #7-#12 were car stories).
+
+## Pinned topics (Akshita, 17 Dec 2026)
+- A queue item with `"make_on": "<YYYY-MM-DD>"` is her pick for that day's run: make it that day, even if another topic has more proven views
+  (it still counts as today's scene for the variety rule). Then remove `make_on` when it moves to pending.
+- Christmas tree fire (home scene) is pinned to the 19 Dec run, so it goes live 20 Dec 05:30 IST (19 Dec 7 PM Eastern), before Christmas.

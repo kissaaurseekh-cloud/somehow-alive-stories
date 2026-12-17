@@ -150,6 +150,15 @@
     },
     {
       "type": "I",
+      "scene": "home",
+      "story": "Your Christmas tree bursts into flames at night: try to put it out, or get everyone out, close the door and call 911 from outside? (Red Cross) Post before Dec 25.",
+      "why_views": "Seasonal pick (Christmas week; Red Cross: home fires rise ~20% over the holidays); comparable Shorts not found in the 17 Dec view check",
+      "from": "Akshita's trending list (16 Dec 2026)",
+      "make_on": "2026-12-19",
+      "pinned_by": "Akshita, 17 Dec 2026: make before Christmas even though views are unproven"
+    },
+    {
+      "type": "I",
       "story": "A rattlesnake bites you on an Arizona hiking trail: run back to the car for help, or stay calm, keep still and call 911? (CDC / NPS)",
       "why_views": "'How to Survive a Snake Bite' (After Mind, Dec 2026): 3.6M views"
     },
@@ -203,13 +212,6 @@
     {
       "type": "I",
       "story": "An alligator lunges from a Florida golf course pond: run in a zigzag or run straight? (Florida FWC)"
-    },
-    {
-      "type": "I",
-      "scene": "home",
-      "story": "Your Christmas tree bursts into flames at night: try to put it out, or get everyone out, close the door and call 911 from outside? (Red Cross) Post before Dec 25.",
-      "why_views": "not yet checked (news-trend pick)",
-      "from": "Akshita's trending list (16 Dec 2026)"
     },
     {
       "type": "I",
