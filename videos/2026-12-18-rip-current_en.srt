@@ -1,0 +1,43 @@
+1
+00:00:00,300 --> 00:00:02,410
+A rip current is dragging you out to sea.
+
+2
+00:00:02,660 --> 00:00:04,428
+You were swimming at a Florida beach.
+
+3
+00:00:04,678 --> 00:00:08,743
+So, do you swim straight back to shore, or swim sideways, along the beach?
+
+4
+00:00:11,893 --> 00:00:13,930
+If you chose A, you fight it head-on,
+
+5
+00:00:13,930 --> 00:00:17,162
+but rips can outrun an Olympic swimmer. You wear out.
+
+6
+00:00:17,612 --> 00:00:20,572
+But if you chose B, you swim sideways and escape it,
+
+7
+00:00:20,632 --> 00:00:22,322
+then angle back to the beach.
+
+8
+00:00:22,572 --> 00:00:23,911
+A lifeguard helps you in.
+
+9
+00:00:24,161 --> 00:00:25,007
+And you live!
+
+10
+00:00:25,457 --> 00:00:29,132
+Never fight a rip. Swim sideways, or float, and wave for help.
+
+11
+00:00:29,382 --> 00:00:31,208
+So, would you have swum straight for shore?
