@@ -177,6 +177,47 @@
       "scene": "car",
       "published": "2026-12-17T05:30:00+05:30",
       "views_at_check": "33 views (17 Dec 2026, 20:40 IST)"
+    },
+    {
+      "n": 13,
+      "status": "done",
+      "date": "2026-12-17",
+      "type": "I",
+      "story": "A rattlesnake bites your ankle on an Arizona trail, miles from your car: run for the car, or stay calm and call 911? (CDC NIOSH / University of Utah Health: stay calm, movement speeds the venom; back away, sit down, call 911, don't drive yourself; remove watch/rings before swelling; never cut, suck or tourniquet)",
+      "slug": "rattlesnake-bite",
+      "danger": "rattlesnake bite",
+      "scene": "trail/wildlife",
+      "why_views": "View check 17 Dec 2026 (US survival Shorts, last 45 days): 'How to Survive a Snake Bite' (After Mind) 3.68M views; 'How To Survive A Snake Bite' (Nitish Rajput Shorts) 2.69M views",
+      "title": "A Rattlesnake Bit You: Run for Help or Stay Still? 🐍😱 #shorts",
+      "description": "A rattlesnake bites your ankle on an Arizona trail, miles from your car: do you run for the car, or stay calm and call 911?\nWould YOU choose A or B? Comment below 👇\n#survival #whatwouldyoudo #rattlesnake #snakebite #arizona #shorts",
+      "tags": [
+        "rattlesnake bite",
+        "what to do if a snake bites you",
+        "snake bite first aid",
+        "how to survive a snake bite",
+        "rattlesnake",
+        "hiking safety",
+        "what would you do",
+        "arizona hiking"
+      ],
+      "files": {
+        "mp4": "videos/2026-12-17-rattlesnake-bite.mp4",
+        "jpg": "videos/2026-12-17-rattlesnake-bite.jpg",
+        "srt": "videos/2026-12-17-rattlesnake-bite_en.srt"
+      },
+      "duration_s": 33.2,
+      "choice_starts_s": 5.5,
+      "comments_replied_today": 0,
+      "look": "captions burned in (y 1250), no black first frame",
+      "approval_words": "Upload it",
+      "video_id": "uV0Fgvxs854",
+      "publish_at": "2026-12-18T05:30:00+05:30",
+      "uploaded": "2026-12-17T22:41:16+05:30",
+      "uploaded_by": "Claude",
+      "thumbnail_set": true,
+      "captions_set": true,
+      "published": "2026-12-18T05:30:00+05:30",
+      "views_at_check": "1,030 views (18 Dec 2026, 20:40 IST)"
     }
   ],
   "queue": [
@@ -226,10 +267,6 @@
     {
       "type": "R",
       "story": "Dylan McWilliams: bear bite in Colorado, rattlesnake bite in Utah, shark bite in Hawaii, survived all three"
-    },
-    {
-      "type": "I",
-      "story": "Caught in a rip current at a Florida beach: swim to shore or swim parallel? (NOAA)"
     },
     {
       "type": "I",
@@ -334,43 +371,37 @@
   ],
   "pending": [
     {
-      "n": 13,
-      "status": "scheduled",
-      "date": "2026-12-17",
+      "n": 14,
+      "status": "review",
+      "date": "2026-12-18",
       "type": "I",
-      "story": "A rattlesnake bites your ankle on an Arizona trail, miles from your car: run for the car, or stay calm and call 911? (CDC NIOSH / University of Utah Health: stay calm, movement speeds the venom; back away, sit down, call 911, don't drive yourself; remove watch/rings before swelling; never cut, suck or tourniquet)",
-      "slug": "rattlesnake-bite",
-      "danger": "rattlesnake bite",
-      "scene": "trail/wildlife",
-      "why_views": "View check 17 Dec 2026 (US survival Shorts, last 45 days): 'How to Survive a Snake Bite' (After Mind) 3.68M views; 'How To Survive A Snake Bite' (Nitish Rajput Shorts) 2.69M views",
-      "title": "A Rattlesnake Bit You: Run for Help or Stay Still? 🐍😱 #shorts",
-      "description": "A rattlesnake bites your ankle on an Arizona trail, miles from your car: do you run for the car, or stay calm and call 911?\nWould YOU choose A or B? Comment below 👇\n#survival #whatwouldyoudo #rattlesnake #snakebite #arizona #shorts",
+      "story": "A rip current drags you out to sea at a Florida beach: swim straight back to shore, or swim sideways along the beach? (NWS / NOAA: relax, don't fight it; swim parallel to shore until out of the pull, then at an angle away from it toward shore; if you can't, float, face the shore and wave for help)",
+      "slug": "rip-current",
+      "danger": "rip current",
+      "scene": "beach/water",
+      "why_views": "View check 18 Dec 2026 (US survival Shorts, last 45 days): 'If a Wave Drags You Under' (SixEqualsThree) 6.1M views; 'If You Can't Swim and Fall Into Deep Water' (SixEqualsThree) 3.16M views",
+      "title": "Caught in a Rip Current: Swim to Shore or Sideways? 🌊😱 #shorts",
+      "description": "A rip current drags you out to sea at a Florida beach: do you swim straight back to shore, or swim sideways along the beach?\nWould YOU choose A or B? Comment below 👇\n#survival #whatwouldyoudo #ripcurrent #beachsafety #florida #shorts",
       "tags": [
-        "rattlesnake bite",
-        "what to do if a snake bites you",
-        "snake bite first aid",
-        "how to survive a snake bite",
-        "rattlesnake",
-        "hiking safety",
+        "rip current",
+        "what to do if caught in a rip current",
+        "how to escape a rip current",
+        "rip current survival",
+        "beach safety",
+        "survival tips",
         "what would you do",
-        "arizona hiking"
+        "florida beach"
       ],
       "files": {
-        "mp4": "videos/2026-12-17-rattlesnake-bite.mp4",
-        "jpg": "videos/2026-12-17-rattlesnake-bite.jpg",
-        "srt": "videos/2026-12-17-rattlesnake-bite_en.srt"
+        "mp4": "videos/2026-12-18-rip-current.mp4",
+        "jpg": "videos/2026-12-18-rip-current.jpg",
+        "srt": "videos/2026-12-18-rip-current_en.srt"
       },
-      "duration_s": 33.2,
-      "choice_starts_s": 5.5,
+      "duration_s": 32.9,
+      "choice_starts_s": 4.7,
       "comments_replied_today": 0,
       "look": "captions burned in (y 1250), no black first frame",
-      "approval_words": "Upload it",
-      "video_id": "uV0Fgvxs854",
-      "publish_at": "2026-12-18T05:30:00+05:30",
-      "uploaded": "2026-12-17T22:41:16+05:30",
-      "uploaded_by": "Claude",
-      "thumbnail_set": true,
-      "captions_set": true
+      "note": "scene chosen to differ from #13 (trail/wildlife) and the pinned 19 Dec Christmas tree fire (home)"
     }
   ],
   "views_note": "15 Dec 2026: Akshita says recent Shorts got low views; pick topics with the most PROVEN views, not news trends. Her channel: tornado 1127, blizzard CO 998, Big Sur 598, mountain lion 405, Juliane 302, flash flood 194, Maui 150, train tracks 146 (day 1), avalanche 95. YouTube check (US survival Shorts, last 45 days, by views): nuclear flash 7.7M, fall from plane 4.0M, snake bite 3.6M, can't swim/deep water 3.1M, bear attack 2.7M, elephant charge 1.5M, desert breakdown 1.3M, heart attack alone 1.1M, tornado highway 0.8M; weather guides flop (flash flood house 83k, earthquake 66k). Winners: the instinctive move is wrong, danger to your own body, animals. Queue re-ranked by this.",
@@ -386,6 +417,7 @@
     "flash flood (car in floodwater)",
     "car stuck on railroad tracks (train coming)",
     "shark circling you while swimming",
-    "live power line on your car"
+    "live power line on your car",
+    "rattlesnake bite"
   ]
 }
