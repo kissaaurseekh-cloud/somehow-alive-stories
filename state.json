@@ -217,7 +217,49 @@
       "thumbnail_set": true,
       "captions_set": true,
       "published": "2026-12-18T05:30:00+05:30",
-      "views_at_check": "1,030 views (18 Dec 2026, 20:40 IST)"
+      "views_at_check": "1,030 views (18 Dec 2026, 20:40 IST); 1,087 views (19 Dec 2026, 20:40 IST)"
+    },
+    {
+      "n": 14,
+      "status": "done",
+      "date": "2026-12-18",
+      "type": "I",
+      "story": "A rip current drags you out to sea at a Florida beach: swim straight back to shore, or swim sideways along the beach? (NWS / NOAA: relax, don't fight it; swim parallel to shore until out of the pull, then at an angle away from it toward shore; if you can't, float, face the shore and wave for help)",
+      "slug": "rip-current",
+      "danger": "rip current",
+      "scene": "beach/water",
+      "why_views": "View check 18 Dec 2026 (US survival Shorts, last 45 days): 'If a Wave Drags You Under' (SixEqualsThree) 6.1M views; 'If You Can't Swim and Fall Into Deep Water' (SixEqualsThree) 3.16M views",
+      "title": "Caught in a Rip Current: Swim to Shore or Sideways? 🌊😱 #shorts",
+      "description": "A rip current drags you out to sea at a Florida beach: do you swim straight back to shore, or swim sideways along the beach?\nWould YOU choose A or B? Comment below 👇\n#survival #whatwouldyoudo #ripcurrent #beachsafety #florida #shorts",
+      "tags": [
+        "rip current",
+        "what to do if caught in a rip current",
+        "how to escape a rip current",
+        "rip current survival",
+        "beach safety",
+        "survival tips",
+        "what would you do",
+        "florida beach"
+      ],
+      "files": {
+        "mp4": "videos/2026-12-18-rip-current.mp4",
+        "jpg": "videos/2026-12-18-rip-current.jpg",
+        "srt": "videos/2026-12-18-rip-current_en.srt"
+      },
+      "duration_s": 32.9,
+      "choice_starts_s": 4.7,
+      "comments_replied_today": 0,
+      "look": "captions burned in (y 1250), no black first frame",
+      "note": "scene chosen to differ from #13 (trail/wildlife) and the pinned 19 Dec Christmas tree fire (home)",
+      "approval_words": "Upload it",
+      "video_id": "RkJ7p71Cli0",
+      "publish_at": "2026-12-19T05:30:00+05:30",
+      "uploaded": "2026-12-18T21:06:15+05:30",
+      "uploaded_by": "Claude",
+      "thumbnail_set": true,
+      "captions_set": true,
+      "published": "2026-12-19T05:30:00+05:30",
+      "views_at_check": "42 views (19 Dec 2026, 20:40 IST)"
     }
   ],
   "queue": [
@@ -227,15 +269,6 @@
       "story": "Your car slides off an icy road into a Wisconsin lake and starts sinking: wait and call 911, or seatbelt off, window down and get out now? (seatbelt, window, children, out; don't call 911 first)",
       "why_views": "View check 17 Dec 2026: 'How to escape a sinking car!' 31.3M; 'What To Do If Your Car Sinks?' (Zack D. Films) 22.7M; 'How would you get out of a sinking car?' 12.3M",
       "from": "Akshita's trending list (16 Dec 2026)"
-    },
-    {
-      "type": "I",
-      "scene": "home",
-      "story": "Your Christmas tree bursts into flames at night: try to put it out, or get everyone out, close the door and call 911 from outside? (Red Cross) Post before Dec 25.",
-      "why_views": "Seasonal pick (Christmas week; Red Cross: home fires rise ~20% over the holidays); comparable Shorts not found in the 17 Dec view check",
-      "from": "Akshita's trending list (16 Dec 2026)",
-      "make_on": "2026-12-19",
-      "pinned_by": "Akshita, 17 Dec 2026: make before Christmas even though views are unproven"
     },
     {
       "type": "I",
@@ -371,44 +404,36 @@
   ],
   "pending": [
     {
-      "n": 14,
-      "status": "scheduled",
-      "date": "2026-12-18",
+      "n": 15,
+      "status": "review",
+      "date": "2026-12-19",
       "type": "I",
-      "story": "A rip current drags you out to sea at a Florida beach: swim straight back to shore, or swim sideways along the beach? (NWS / NOAA: relax, don't fight it; swim parallel to shore until out of the pull, then at an angle away from it toward shore; if you can't, float, face the shore and wave for help)",
-      "slug": "rip-current",
-      "danger": "rip current",
-      "scene": "beach/water",
-      "why_views": "View check 18 Dec 2026 (US survival Shorts, last 45 days): 'If a Wave Drags You Under' (SixEqualsThree) 6.1M views; 'If You Can't Swim and Fall Into Deep Water' (SixEqualsThree) 3.16M views",
-      "title": "Caught in a Rip Current: Swim to Shore or Sideways? 🌊😱 #shorts",
-      "description": "A rip current drags you out to sea at a Florida beach: do you swim straight back to shore, or swim sideways along the beach?\nWould YOU choose A or B? Comment below 👇\n#survival #whatwouldyoudo #ripcurrent #beachsafety #florida #shorts",
+      "story": "Your Christmas tree bursts into flames late at night in your Ohio home: grab water and fight it, or get out and shut the door? (NIST: a dry tree bursts into flames in under 7 s and fills a room in under a minute; Ready.gov/Red Cross: about 2 minutes to escape, crawl low under smoke; UL via ABC News: close the door behind you, get out, call 911 from outside)",
+      "slug": "xmas-tree-fire",
+      "danger": "Christmas tree fire (house fire)",
+      "scene": "home",
+      "why_views": "Pinned by Akshita for 19 Dec (pre-Christmas). View check 19 Dec 2026: 'How to Escape a Home Fire' (American Red Cross) 8.42M views; 'Survive House on Fire' (Find Chikuu) 2.93M; 'Woman who lost 6 family members in fire warns about Christmas tree safety' (6abc) 165k",
+      "title": "Your Christmas Tree Is on Fire: Fight It or Get Out? 🎄🔥 #shorts",
+      "description": "Your Christmas tree bursts into flames late at night: do you grab water and fight it, or get out and shut the door?\nWould YOU choose A or B? Comment below 👇\n#survival #whatwouldyoudo #christmastree #firesafety #ohio #shorts",
       "tags": [
-        "rip current",
-        "what to do if caught in a rip current",
-        "how to escape a rip current",
-        "rip current survival",
-        "beach safety",
-        "survival tips",
+        "christmas tree fire",
+        "what to do if your christmas tree catches fire",
+        "house fire",
+        "how to survive a house fire",
+        "fire safety",
+        "christmas safety",
         "what would you do",
-        "florida beach"
+        "survival tips"
       ],
       "files": {
-        "mp4": "videos/2026-12-18-rip-current.mp4",
-        "jpg": "videos/2026-12-18-rip-current.jpg",
-        "srt": "videos/2026-12-18-rip-current_en.srt"
+        "mp4": "videos/2026-12-19-xmas-tree-fire.mp4",
+        "jpg": "videos/2026-12-19-xmas-tree-fire.jpg",
+        "srt": "videos/2026-12-19-xmas-tree-fire_en.srt"
       },
-      "duration_s": 32.9,
-      "choice_starts_s": 4.7,
+      "duration_s": 35.5,
+      "choice_starts_s": 5.0,
       "comments_replied_today": 0,
-      "look": "captions burned in (y 1250), no black first frame",
-      "note": "scene chosen to differ from #13 (trail/wildlife) and the pinned 19 Dec Christmas tree fire (home)",
-      "approval_words": "Upload it",
-      "video_id": "RkJ7p71Cli0",
-      "publish_at": "2026-12-19T05:30:00+05:30",
-      "uploaded": "2026-12-18T21:06:15+05:30",
-      "uploaded_by": "Claude",
-      "thumbnail_set": true,
-      "captions_set": true
+      "look": "captions burned in (y 1250), no black first frame"
     }
   ],
   "views_note": "15 Dec 2026: Akshita says recent Shorts got low views; pick topics with the most PROVEN views, not news trends. Her channel: tornado 1127, blizzard CO 998, Big Sur 598, mountain lion 405, Juliane 302, flash flood 194, Maui 150, train tracks 146 (day 1), avalanche 95. YouTube check (US survival Shorts, last 45 days, by views): nuclear flash 7.7M, fall from plane 4.0M, snake bite 3.6M, can't swim/deep water 3.1M, bear attack 2.7M, elephant charge 1.5M, desert breakdown 1.3M, heart attack alone 1.1M, tornado highway 0.8M; weather guides flop (flash flood house 83k, earthquake 66k). Winners: the instinctive move is wrong, danger to your own body, animals. Queue re-ranked by this.",
@@ -425,6 +450,7 @@
     "car stuck on railroad tracks (train coming)",
     "shark circling you while swimming",
     "live power line on your car",
-    "rattlesnake bite"
+    "rattlesnake bite",
+    "rip current"
   ]
 }
