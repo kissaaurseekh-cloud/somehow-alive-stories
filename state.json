@@ -260,6 +260,47 @@
       "captions_set": true,
       "published": "2026-12-19T05:30:00+05:30",
       "views_at_check": "42 views (19 Dec 2026, 20:40 IST)"
+    },
+    {
+      "n": 15,
+      "status": "done",
+      "date": "2026-12-19",
+      "type": "I",
+      "story": "Your Christmas tree bursts into flames late at night in your Ohio home: grab water and fight it, or get out and shut the door? (NIST: a dry tree bursts into flames in under 7 s and fills a room in under a minute; Ready.gov/Red Cross: about 2 minutes to escape, crawl low under smoke; UL via ABC News: close the door behind you, get out, call 911 from outside)",
+      "slug": "xmas-tree-fire",
+      "danger": "Christmas tree fire (house fire)",
+      "scene": "home",
+      "why_views": "Pinned by Akshita for 19 Dec (pre-Christmas). View check 19 Dec 2026: 'How to Escape a Home Fire' (American Red Cross) 8.42M views; 'Survive House on Fire' (Find Chikuu) 2.93M; 'Woman who lost 6 family members in fire warns about Christmas tree safety' (6abc) 165k",
+      "title": "Your Christmas Tree Is on Fire: Fight It or Get Out? 🎄🔥 #shorts",
+      "description": "Your Christmas tree bursts into flames late at night: do you grab water and fight it, or get out and shut the door?\nWould YOU choose A or B? Comment below 👇\n#survival #whatwouldyoudo #christmastree #firesafety #ohio #shorts",
+      "tags": [
+        "christmas tree fire",
+        "what to do if your christmas tree catches fire",
+        "house fire",
+        "how to survive a house fire",
+        "fire safety",
+        "christmas safety",
+        "what would you do",
+        "survival tips"
+      ],
+      "files": {
+        "mp4": "videos/2026-12-19-xmas-tree-fire.mp4",
+        "jpg": "videos/2026-12-19-xmas-tree-fire.jpg",
+        "srt": "videos/2026-12-19-xmas-tree-fire_en.srt"
+      },
+      "duration_s": 35.5,
+      "choice_starts_s": 5.0,
+      "comments_replied_today": 0,
+      "look": "captions burned in (y 1250), no black first frame",
+      "approval_words": "Upload it",
+      "video_id": "5tG96BcMCls",
+      "publish_at": "2026-12-20T05:30:00+05:30",
+      "uploaded": "2026-12-19T21:41:49+05:30",
+      "uploaded_by": "Claude",
+      "thumbnail_set": true,
+      "captions_set": true,
+      "published": "2026-12-20T05:30:00+05:30",
+      "views_at_check": "1,093 views (20 Dec 2026 check)"
     }
   ],
   "queue": [
@@ -404,43 +445,36 @@
   ],
   "pending": [
     {
-      "n": 15,
-      "status": "scheduled",
-      "date": "2026-12-19",
+      "n": 16,
+      "status": "review",
+      "date": "2026-12-20",
       "type": "I",
-      "story": "Your Christmas tree bursts into flames late at night in your Ohio home: grab water and fight it, or get out and shut the door? (NIST: a dry tree bursts into flames in under 7 s and fills a room in under a minute; Ready.gov/Red Cross: about 2 minutes to escape, crawl low under smoke; UL via ABC News: close the door behind you, get out, call 911 from outside)",
-      "slug": "xmas-tree-fire",
-      "danger": "Christmas tree fire (house fire)",
-      "scene": "home",
-      "why_views": "Pinned by Akshita for 19 Dec (pre-Christmas). View check 19 Dec 2026: 'How to Escape a Home Fire' (American Red Cross) 8.42M views; 'Survive House on Fire' (Find Chikuu) 2.93M; 'Woman who lost 6 family members in fire warns about Christmas tree safety' (6abc) 165k",
-      "title": "Your Christmas Tree Is on Fire: Fight It or Get Out? 🎄🔥 #shorts",
-      "description": "Your Christmas tree bursts into flames late at night: do you grab water and fight it, or get out and shut the door?\nWould YOU choose A or B? Comment below 👇\n#survival #whatwouldyoudo #christmastree #firesafety #ohio #shorts",
+      "story": "You step into quicksand in a southern Utah canyon and start sinking: yank your legs straight out, or lean back and wiggle slowly? (Nature 2005 / National Geographic: you float and can't be pulled all the way under; yanking a foot out takes about the force of lifting a car; wiggle so water loosens the sand. NPS Glen Canyon: stay calm, lean back to spread your weight, move slowly)",
+      "slug": "quicksand",
+      "danger": "quicksand",
+      "scene": "desert/canyon",
+      "why_views": "View check 20 Dec 2026 (US survival Shorts, last 45 days): 'Two Boys Get Trapped In Wet Sand' (Zack D. Films) 7.35M views; 'How To Survive Quicksand' (Law By Mike) 3.45M views. Picked over 'brakes fail' (4.2M) to avoid another car Short",
+      "title": "You're Sinking in Quicksand: Pull Out or Lean Back? 😱⏳ #shorts",
+      "description": "You step into quicksand in a Utah canyon and start sinking: do you yank your legs straight out, or lean back and wiggle slowly?\nWould YOU choose A or B? Comment below 👇\n#survival #whatwouldyoudo #quicksand #hiking #utah #shorts",
       "tags": [
-        "christmas tree fire",
-        "what to do if your christmas tree catches fire",
-        "house fire",
-        "how to survive a house fire",
-        "fire safety",
-        "christmas safety",
+        "quicksand",
+        "how to escape quicksand",
+        "what to do if you fall in quicksand",
+        "quicksand survival",
+        "survival tips",
         "what would you do",
-        "survival tips"
+        "hiking safety",
+        "utah canyon"
       ],
       "files": {
-        "mp4": "videos/2026-12-19-xmas-tree-fire.mp4",
-        "jpg": "videos/2026-12-19-xmas-tree-fire.jpg",
-        "srt": "videos/2026-12-19-xmas-tree-fire_en.srt"
+        "mp4": "videos/2026-12-20-quicksand.mp4",
+        "jpg": "videos/2026-12-20-quicksand.jpg",
+        "srt": "videos/2026-12-20-quicksand_en.srt"
       },
-      "duration_s": 35.5,
-      "choice_starts_s": 5.0,
-      "comments_replied_today": 0,
-      "look": "captions burned in (y 1250), no black first frame",
-      "approval_words": "Upload it",
-      "video_id": "5tG96BcMCls",
-      "publish_at": "2026-12-20T05:30:00+05:30",
-      "uploaded": "2026-12-19T21:41:49+05:30",
-      "uploaded_by": "Claude",
-      "thumbnail_set": true,
-      "captions_set": true
+      "duration_s": 35.1,
+      "choice_starts_s": 5.3,
+      "comments_replied_today": 2,
+      "look": "captions burned in (y 1250), no black first frame"
     }
   ],
   "views_note": "15 Dec 2026: Akshita says recent Shorts got low views; pick topics with the most PROVEN views, not news trends. Her channel: tornado 1127, blizzard CO 998, Big Sur 598, mountain lion 405, Juliane 302, flash flood 194, Maui 150, train tracks 146 (day 1), avalanche 95. YouTube check (US survival Shorts, last 45 days, by views): nuclear flash 7.7M, fall from plane 4.0M, snake bite 3.6M, can't swim/deep water 3.1M, bear attack 2.7M, elephant charge 1.5M, desert breakdown 1.3M, heart attack alone 1.1M, tornado highway 0.8M; weather guides flop (flash flood house 83k, earthquake 66k). Winners: the instinctive move is wrong, danger to your own body, animals. Queue re-ranked by this.",
@@ -458,6 +492,7 @@
     "shark circling you while swimming",
     "live power line on your car",
     "rattlesnake bite",
-    "rip current"
+    "rip current",
+    "Christmas tree fire (house fire)"
   ]
 }
