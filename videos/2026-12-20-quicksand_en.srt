@@ -1,0 +1,43 @@
+1
+00:00:00,300 --> 00:00:01,655
+You're sinking in quicksand!
+
+2
+00:00:01,805 --> 00:00:05,056
+You're hiking a Utah canyon, and the wet sand just grabbed you.
+
+3
+00:00:05,306 --> 00:00:07,966
+So, do you yank your legs out, or lean back and wiggle?
+
+4
+00:00:11,116 --> 00:00:14,176
+If you chose A, the sand locks tighter around your legs.
+
+5
+00:00:14,426 --> 00:00:17,205
+Yanking a foot out takes the force of lifting a car!
+
+6
+00:00:17,655 --> 00:00:21,626
+But if you chose B, slow wiggles let water in, and the sand loosens.
+
+7
+00:00:21,876 --> 00:00:23,935
+Leaning back spreads your weight, and you float.
+
+8
+00:00:24,185 --> 00:00:26,691
+Inch by inch, you roll out onto solid rock.
+
+9
+00:00:26,941 --> 00:00:27,787
+And you live!
+
+10
+00:00:28,237 --> 00:00:31,596
+Park rangers say: stay calm, lean back, and move slowly.
+
+11
+00:00:31,846 --> 00:00:33,480
+So, would you have pulled, or wiggled?
