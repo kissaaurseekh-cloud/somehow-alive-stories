@@ -1,0 +1,47 @@
+1
+00:00:00,300 --> 00:00:01,873
+Your brakes just stopped working!
+
+2
+00:00:02,123 --> 00:00:04,877
+You're flying down a mountain highway in Colorado.
+
+3
+00:00:05,027 --> 00:00:10,305
+So, do you yank the emergency brake hard, or do you shift into low gear and pump the brakes?
+
+4
+00:00:13,455 --> 00:00:15,735
+If you chose A, your back wheels lock up,
+
+5
+00:00:15,735 --> 00:00:18,474
+and the car spins out of control toward the edge.
+
+6
+00:00:18,924 --> 00:00:21,574
+But if you chose B, the engine slows you down,
+
+7
+00:00:21,574 --> 00:00:24,032
+and you steer onto a runaway truck ramp.
+
+8
+00:00:24,282 --> 00:00:27,162
+The deep gravel grabs your tires and stops the car.
+
+9
+00:00:27,512 --> 00:00:30,100
+A state trooper pulls up and calls a tow truck.
+
+10
+00:00:30,350 --> 00:00:31,196
+And you live!
+
+11
+00:00:31,646 --> 00:00:35,618
+Remember: shift down, pump the brakes, and ease the parking brake on slowly.
+
+12
+00:00:35,868 --> 00:00:37,641
+So, would you have yanked the brake too?
