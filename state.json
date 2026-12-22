@@ -259,7 +259,7 @@
       "thumbnail_set": true,
       "captions_set": true,
       "published": "2026-12-19T05:30:00+05:30",
-      "views_at_check": "42 views (19 Dec 2026, 20:40 IST)"
+      "views_at_check": "42 views (19 Dec 2026, 20:40 IST); 149 views (22 Dec 2026)"
     },
     {
       "n": 15,
@@ -300,7 +300,7 @@
       "thumbnail_set": true,
       "captions_set": true,
       "published": "2026-12-20T05:30:00+05:30",
-      "views_at_check": "1,093 views (20 Dec 2026 check); 1,193 views (21 Dec 2026, 20:40 IST)"
+      "views_at_check": "1,093 views (20 Dec 2026 check); 1,193 views (21 Dec 2026, 20:40 IST); 1,197 views (22 Dec 2026)"
     },
     {
       "n": 16,
@@ -341,7 +341,48 @@
       "thumbnail_set": true,
       "captions_set": true,
       "published": "2026-12-21T05:30:00+05:30",
-      "views_at_check": "283 views (21 Dec 2026, 20:40 IST)"
+      "views_at_check": "283 views (21 Dec 2026, 20:40 IST); 379 views (22 Dec 2026, 20:40 IST)"
+    },
+    {
+      "n": 17,
+      "status": "done",
+      "date": "2026-12-21",
+      "type": "I",
+      "story": "Your brakes fail on a steep I-70 mountain grade in the Colorado Rockies: yank the emergency brake hard, or shift into low gear and pump the brakes? (PA DMV: shift to low gear, pump the brakes, slowly apply the parking brake, steer to a safe area; Georgia DDS: escape ramps stop runaway vehicles in deep gravel; CDOT via Denver7: runaway ramps are for any vehicle that loses its brakes, cars included)",
+      "slug": "brakes-fail",
+      "danger": "brakes fail (runaway car downhill)",
+      "scene": "car",
+      "why_views": "View check 21 Dec 2026 (US survival Shorts, last 45 days): 'What to Do If Your Brakes Suddenly Fail!' (聪哥说车) 4.24M views, 873 comments; 'How To Survive A Falling Lift?' (Nitish Rajput Shorts) 3.47M; 'How to Survive a Bear Attack' (One Wild Story) 2.81M. Car allowed: previous Short was desert/canyon",
+      "title": "Your Brakes Just Failed Going Downhill: What Do You Do? 😱🚗 #shorts",
+      "description": "Your brakes fail on a steep Colorado mountain highway: do you yank the emergency brake hard, or shift into low gear and pump the brakes?\nWould YOU choose A or B? Comment below 👇\n#survival #whatwouldyoudo #brakefailure #drivingtips #colorado #shorts",
+      "tags": [
+        "brakes failed",
+        "what to do if your brakes fail",
+        "brake failure",
+        "runaway truck ramp",
+        "driving tips",
+        "survival tips",
+        "what would you do",
+        "colorado mountain driving"
+      ],
+      "files": {
+        "mp4": "videos/2026-12-21-brakes-fail.mp4",
+        "jpg": "videos/2026-12-21-brakes-fail.jpg",
+        "srt": "videos/2026-12-21-brakes-fail_en.srt"
+      },
+      "duration_s": 39.3,
+      "choice_starts_s": 5.0,
+      "comments_replied_today": 0,
+      "look": "captions burned in (y 1250), no black first frame",
+      "approval_words": "Upload it",
+      "video_id": "KY-eVwdBJDU",
+      "publish_at": "2026-12-22T05:30:00+05:30",
+      "uploaded": "2026-12-21T21:59:19+05:30",
+      "uploaded_by": "Claude",
+      "thumbnail_set": true,
+      "captions_set": true,
+      "published": "2026-12-22T05:30:00+05:30",
+      "views_at_check": "430 views (22 Dec 2026, 20:40 IST)"
     }
   ],
   "queue": [
@@ -351,11 +392,6 @@
       "story": "Your car slides off an icy road into a Wisconsin lake and starts sinking: wait and call 911, or seatbelt off, window down and get out now? (seatbelt, window, children, out; don't call 911 first)",
       "why_views": "View check 17 Dec 2026: 'How to escape a sinking car!' 31.3M; 'What To Do If Your Car Sinks?' (Zack D. Films) 22.7M; 'How would you get out of a sinking car?' 12.3M",
       "from": "Akshita's trending list (16 Dec 2026)"
-    },
-    {
-      "type": "I",
-      "story": "You fall off a dock into a deep Florida lake and you can't swim: wave your arms and scream, or lean back and float? (Red Cross / NOAA)",
-      "why_views": "'If You Can't Swim and Fall Into Deep Water' (Nov 2026): 3.1M views"
     },
     {
       "type": "I",
@@ -486,43 +522,36 @@
   ],
   "pending": [
     {
-      "n": 17,
-      "status": "scheduled",
-      "date": "2026-12-21",
+      "n": 18,
+      "status": "review",
+      "date": "2026-12-22",
       "type": "I",
-      "story": "Your brakes fail on a steep I-70 mountain grade in the Colorado Rockies: yank the emergency brake hard, or shift into low gear and pump the brakes? (PA DMV: shift to low gear, pump the brakes, slowly apply the parking brake, steer to a safe area; Georgia DDS: escape ramps stop runaway vehicles in deep gravel; CDOT via Denver7: runaway ramps are for any vehicle that loses its brakes, cars included)",
-      "slug": "brakes-fail",
-      "danger": "brakes fail (runaway car downhill)",
-      "scene": "car",
-      "why_views": "View check 21 Dec 2026 (US survival Shorts, last 45 days): 'What to Do If Your Brakes Suddenly Fail!' (聪哥说车) 4.24M views, 873 comments; 'How To Survive A Falling Lift?' (Nitish Rajput Shorts) 3.47M; 'How to Survive a Bear Attack' (One Wild Story) 2.81M. Car allowed: previous Short was desert/canyon",
-      "title": "Your Brakes Just Failed Going Downhill: What Do You Do? 😱🚗 #shorts",
-      "description": "Your brakes fail on a steep Colorado mountain highway: do you yank the emergency brake hard, or shift into low gear and pump the brakes?\nWould YOU choose A or B? Comment below 👇\n#survival #whatwouldyoudo #brakefailure #drivingtips #colorado #shorts",
+      "story": "You slip off a Florida dock into a deep lake and can't swim: wave your arms and scream, or lean back and float? (RNLI Float to Live: don't swim hard, lean back with arms and legs out until breathing settles, then call for help; Red Cross: float or tread water for a minute after falling in; MN DNR / U.S. Army: panic and gasping are the first danger; Red Cross Reach or Throw, Don't Go)",
+      "slug": "deep-water",
+      "danger": "falling into deep water when you can't swim",
+      "scene": "water (lake/dock)",
+      "why_views": "View check 22 Dec 2026 (US survival Shorts, last 45 days): 'If You Can't Swim and Fall Into Deep Water' (SixEqualsThree) 3.25M views; 'How to Survive a Bear Attack' (One Wild Story) 2.81M; '99% Make This Mistake In The Desert' (BrainboxAnimated) 1.58M. Not car: previous Short was car",
+      "title": "You Fell in Deep Water and Can't Swim: What Do You Do? 🌊😱 #shorts",
+      "description": "You slip off a Florida dock into a deep lake and you can't swim: do you wave your arms and scream, or lean back and float?\nWould YOU choose A or B? Comment below 👇\n#survival #whatwouldyoudo #watersafety #cantswim #florida #shorts",
       "tags": [
-        "brakes failed",
-        "what to do if your brakes fail",
-        "brake failure",
-        "runaway truck ramp",
-        "driving tips",
+        "can't swim",
+        "what to do if you fall into deep water",
+        "how to float",
+        "float to live",
+        "water safety",
+        "drowning prevention",
         "survival tips",
-        "what would you do",
-        "colorado mountain driving"
+        "what would you do"
       ],
       "files": {
-        "mp4": "videos/2026-12-21-brakes-fail.mp4",
-        "jpg": "videos/2026-12-21-brakes-fail.jpg",
-        "srt": "videos/2026-12-21-brakes-fail_en.srt"
+        "mp4": "videos/2026-12-22-deep-water.mp4",
+        "jpg": "videos/2026-12-22-deep-water.jpg",
+        "srt": "videos/2026-12-22-deep-water_en.srt"
       },
-      "duration_s": 39.3,
-      "choice_starts_s": 5.0,
+      "duration_s": 31.6,
+      "choice_starts_s": 4.6,
       "comments_replied_today": 0,
-      "look": "captions burned in (y 1250), no black first frame",
-      "approval_words": "Upload it",
-      "video_id": "KY-eVwdBJDU",
-      "publish_at": "2026-12-22T05:30:00+05:30",
-      "uploaded": "2026-12-21T21:59:19+05:30",
-      "uploaded_by": "Claude",
-      "thumbnail_set": true,
-      "captions_set": true
+      "look": "captions burned in (y 1250), no black first frame"
     }
   ],
   "views_note": "15 Dec 2026: Akshita says recent Shorts got low views; pick topics with the most PROVEN views, not news trends. Her channel: tornado 1127, blizzard CO 998, Big Sur 598, mountain lion 405, Juliane 302, flash flood 194, Maui 150, train tracks 146 (day 1), avalanche 95. YouTube check (US survival Shorts, last 45 days, by views): nuclear flash 7.7M, fall from plane 4.0M, snake bite 3.6M, can't swim/deep water 3.1M, bear attack 2.7M, elephant charge 1.5M, desert breakdown 1.3M, heart attack alone 1.1M, tornado highway 0.8M; weather guides flop (flash flood house 83k, earthquake 66k). Winners: the instinctive move is wrong, danger to your own body, animals. Queue re-ranked by this.",
@@ -542,6 +571,7 @@
     "rattlesnake bite",
     "rip current",
     "Christmas tree fire (house fire)",
-    "quicksand"
+    "quicksand",
+    "brakes fail (runaway car downhill)"
   ]
 }
