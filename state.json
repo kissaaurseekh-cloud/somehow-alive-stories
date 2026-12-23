@@ -395,11 +395,6 @@
     },
     {
       "type": "I",
-      "story": "A black bear walks into your Smoky Mountains campsite: play dead, or fight back? (NPS: black bear = fight back)",
-      "why_views": "'How to Survive a Bear Attack' (Nov 2026): 2.7M views"
-    },
-    {
-      "type": "I",
       "story": "A moose charges you on an Alaska trail: stand your ground, or run and get behind a tree? (Alaska Dept. of Fish and Game)",
       "why_views": "'If an Elephant Charges You' (Dec 2026): 1.5M views"
     },
@@ -550,6 +545,38 @@
       },
       "duration_s": 31.6,
       "choice_starts_s": 4.6,
+      "comments_replied_today": 0,
+      "look": "captions burned in (y 1250), no black first frame"
+    },
+    {
+      "n": 19,
+      "status": "review",
+      "date": "2026-12-23",
+      "type": "I",
+      "story": "A black bear charges at you while you're camping alone in the Great Smoky Mountains: play dead, or fight back? (NPS Staying Safe Around Bears: black bear attack = DO NOT play dead; escape to a car or building, else fight back at the face and muzzle; don't run or climb a tree; look large. Great Smoky Mountains NP: never run, shout and act aggressively, throw rocks; if it attacks, fight back with everything you have)",
+      "slug": "black-bear",
+      "danger": "black bear attack (fight back)",
+      "scene": "trail/wildlife (campsite)",
+      "why_views": "View check 23 Dec 2026 (US survival Shorts, last 45 days): 'How to Survive a Bear Attack' (One Wild Story) 2.81M views, 480 comments; 'If an Elephant Charges You' (Hey Cal) 1.69M. Black bear is a new danger: #2 was a grizzly (play dead), the right move for a black bear is the opposite. Not water: previous Short (#18) was water",
+      "title": "A Black Bear Is Charging at You: What Do You Do? 🐻😱 #shorts",
+      "description": "A black bear charges at you while you're camping alone in the Smoky Mountains: do you play dead, or fight back?\nWould YOU choose A or B? Comment below 👇\n#survival #whatwouldyoudo #bearattack #blackbear #smokymountains #shorts",
+      "tags": [
+        "bear attack",
+        "black bear",
+        "what to do if a bear attacks",
+        "how to survive a bear attack",
+        "play dead or fight back",
+        "smoky mountains",
+        "survival tips",
+        "what would you do"
+      ],
+      "files": {
+        "mp4": "videos/2026-12-23-black-bear.mp4",
+        "jpg": "videos/2026-12-23-black-bear.jpg",
+        "srt": "videos/2026-12-23-black-bear_en.srt"
+      },
+      "duration_s": 33.5,
+      "choice_starts_s": 4.9,
       "comments_replied_today": 0,
       "look": "captions burned in (y 1250), no black first frame"
     }
