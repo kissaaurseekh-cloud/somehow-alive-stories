@@ -1,0 +1,43 @@
+1
+00:00:00,300 --> 00:00:02,156
+Your car just died in Death Valley.
+
+2
+00:00:02,406 --> 00:00:05,331
+It's a hundred and twenty degrees, with no cell signal.
+
+3
+00:00:05,581 --> 00:00:07,931
+So, do you walk for help, or stay with the car?
+
+4
+00:00:11,081 --> 00:00:12,937
+If you chose A, you start walking.
+
+5
+00:00:13,187 --> 00:00:15,979
+Two miles later, heat stroke drops you to the ground.
+
+6
+00:00:16,429 --> 00:00:18,239
+But if you chose B, you stay put,
+
+7
+00:00:18,239 --> 00:00:21,578
+drink your water in the car's shade, and pop the hood for help.
+
+8
+00:00:21,828 --> 00:00:23,784
+Soon, a park ranger spots your car.
+
+9
+00:00:24,034 --> 00:00:24,880
+And you live!
+
+10
+00:00:25,330 --> 00:00:29,424
+Park rangers say: stay with your car, it's much easier to find than you.
+
+11
+00:00:29,674 --> 00:00:31,280
+So, would you have walked, or stayed?
