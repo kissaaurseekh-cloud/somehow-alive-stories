@@ -1,604 +1,637 @@
 {
-  "done": [
-    {
-      "n": 1,
-      "story": "Juliane Koepcke (plane, Amazon)",
-      "uploaded_by": "Akshita"
-    },
-    {
-      "n": 2,
-      "story": "Todd Orr, grizzly attacked twice, Montana 2016",
-      "uploaded_by": "Akshita"
-    },
-    {
-      "n": 3,
-      "story": "Tornado heading for your car on an Oklahoma highway: overpass or ditch?",
-      "slug": "tornado-highway",
-      "video_id": "7hUfdUifk6c",
-      "uploaded": "2026-12-08T05:23:04+05:30",
-      "uploaded_by": "Claude",
-      "note": "custom thumbnail refused by YouTube (channel needs phone verification); English captions added",
-      "scene": "car"
-    },
-    {
-      "n": 4,
-      "story": "Angela Hernandez, 23, car went off a Big Sur cliff on Highway 1 into the ocean, survived 7 days, California, 2018",
-      "slug": "big-sur-cliff",
-      "video_id": "87TP1TfPn80",
-      "uploaded": "2026-12-09T10:27:12+05:30",
-      "uploaded_by": "Claude",
-      "note": "uploaded late after explicit OK; custom thumbnail refused (phone verification needed); English captions added"
-    },
-    {
-      "n": 5,
-      "story": "Mountain lion stares at you on a Colorado trail: run or stand tall? (NPS / CPW)",
-      "slug": "mountain-lion",
-      "video_id": "pax6y9EeG04",
-      "uploaded": "2026-12-10T05:22:53+05:30",
-      "uploaded_by": "Claude",
-      "approval_words": "Upload it",
-      "thumbnail_set": true,
-      "captions_set": true
-    },
-    {
-      "n": 6,
-      "story": "Amanda Eller, lost 17 days in the Maui forest, Hawaii, 2019",
-      "slug": "maui-lost",
-      "video_id": "kWGjZeRgIuU",
-      "uploaded": "2026-12-11T07:15:59+05:30",
-      "uploaded_by": "Claude",
-      "approval_words": "Upload it (retry: Upload again)",
-      "thumbnail_set": true,
-      "captions_set": true,
-      "note": "05:22 IST attempt blocked by session safety check; uploaded late on Akshita's retry request"
-    },
-    {
-      "n": 7,
-      "story": "Snowed in on I-80 in a Wyoming blizzard: walk to the gas station or stay with the car? (NWS)",
-      "slug": "blizzard-car",
-      "video_id": "dkwc8fscuOE",
-      "uploaded": "2026-12-12T00:45:55+05:30",
-      "published": "2026-12-12T05:30:00+05:30",
-      "uploaded_by": "Claude",
-      "approval_words": "Upload it",
-      "thumbnail_set": true,
-      "captions_set": true,
-      "scene": "car"
-    },
-    {
-      "n": 8,
-      "story": "Avalanche roaring at you while skiing in Washington's Cascades: race it downhill or cut to the side?",
-      "slug": "avalanche",
-      "video_id": "H0TmGud4yms",
-      "uploaded": "2026-12-13T03:52:06+05:30",
-      "published": "2026-12-13T05:30:00+05:30",
-      "uploaded_by": "Claude",
-      "approval_words": "Upload it",
-      "thumbnail_set": true,
-      "captions_set": true
-    },
-    {
-      "n": 9,
-      "story": "Floodwater rushing over a Florida road in front of your car: drive through or turn around? (NWS Turn Around Don't Drown; trapped: call 911, window on the downstream side, get on the roof)",
-      "slug": "flash-flood",
-      "video_id": "eg4tzMxA6VM",
-      "uploaded": "2026-12-13T23:42:00+05:30",
-      "published": "2026-12-14T05:30:00+05:30",
-      "uploaded_by": "Claude",
-      "approval_words": "Upload it",
-      "thumbnail_set": true,
-      "captions_set": true,
-      "scene": "car"
-    },
-    {
-      "n": 10,
-      "story": "Your car stalls on a railroad crossing in a small Virginia town with a freight train coming: try to start it and drive away, or get out of the car? (Operation Lifesaver: don't waste seconds restarting; get out, run toward the train at a 45-degree angle, call the number on the blue ENS sign or 911)",
-      "slug": "train-tracks",
-      "video_id": "LvR2DrSaACg",
-      "uploaded": "2026-12-15T03:03:54+05:30",
-      "published": "2026-12-15T05:30:00+05:30",
-      "uploaded_by": "Claude",
-      "approval_words": "Upload it",
-      "thumbnail_set": true,
-      "captions_set": true,
-      "scene": "car"
-    },
-    {
-      "n": 11,
-      "status": "done",
-      "date": "2026-12-15",
-      "type": "I",
-      "story": "A shark is circling you off a Florida beach: swim for the beach as fast as you can, or stay calm and face it? (Florida Museum ISAF: avoid splashing, keep eye contact, slowly move away and exit the water; if it tries to bite, hit the eyes and gills / push the snout)",
-      "slug": "shark-circling",
-      "danger": "shark circling you while swimming",
-      "why_views": "View check 15 Dec 2026 (US survival Shorts, last 45 days): 'If a Shark Circles You' (SixEqualsThree) 9.37M views; 'How to Survive a Circling Shark' (After Mind) 1.93M views",
-      "title": "A Shark Is Circling You: Swim for Shore or Face It? 🦈😱 #shorts",
-      "description": "A shark starts circling you off a Florida beach: do you swim for the beach as fast as you can, or stay calm and face it?\nWould YOU choose A or B? Comment below 👇\n#survival #whatwouldyoudo #shark #sharkattack #florida #shorts",
-      "tags": [
-        "shark attack",
-        "what to do if a shark circles you",
-        "how to survive a shark attack",
-        "shark encounter",
-        "shark circling",
-        "survival tips",
-        "what would you do",
-        "florida shark"
-      ],
-      "files": {
-        "mp4": "videos/2026-12-15-shark-circling.mp4",
-        "jpg": "videos/2026-12-15-shark-circling.jpg",
-        "srt": "videos/2026-12-15-shark-circling_en.srt"
-      },
-      "comments_replied_today": 0,
-      "approval_words": "Upload it",
-      "video_id": "25VfdvzhJ_c",
-      "publish_at": "2026-12-16T05:30:00+05:30",
-      "uploaded": "2026-12-15T20:52:58+05:30",
-      "uploaded_by": "Claude",
-      "thumbnail_set": true,
-      "captions_set": true,
-      "published": "2026-12-16T05:30:00+05:30"
-    },
-    {
-      "n": 12,
-      "status": "done",
-      "date": "2026-12-16",
-      "type": "I",
-      "story": "A storm in a small Texas town drops a live power line on your car: jump out and run, or stay in the car? (ESFI / PG&E / Austin Energy: stay inside, call 911, honk to warn people away, wait until crews say it's safe; if the car catches fire, jump clear with feet together without touching car and ground at once, then shuffle away at least 35 feet)",
-      "slug": "power-line-car",
-      "danger": "live power line on your car",
-      "why_views": "View check 16 Dec 2026 (US survival Shorts, last 45 days): 'If a Power Line Falls Near You, DON'T Run' (Curious Q) 10.2M views; 'If a Shark Circles You' (SixEqualsThree) 9.5M; 'How to Survive a Snake Bite' (After Mind) 3.7M",
-      "title": "A Live Power Line Fell on Your Car: Jump Out or Stay? ⚡😱 #shorts",
-      "description": "A storm drops a live power line on your car in a small Texas town: do you jump out and run, or stay inside the car?\nWould YOU choose A or B? Comment below 👇\n#survival #whatwouldyoudo #powerline #electricalsafety #texas #shorts",
-      "tags": [
-        "power line on car",
-        "what to do if a power line falls on your car",
-        "downed power line",
-        "live wire",
-        "storm safety",
-        "survival tips",
-        "what would you do",
-        "electrical safety"
-      ],
-      "files": {
-        "mp4": "videos/2026-12-16-power-line-car.mp4",
-        "jpg": "videos/2026-12-16-power-line-car.jpg",
-        "srt": "videos/2026-12-16-power-line-car_en.srt"
-      },
-      "comments_replied_today": 0,
-      "look": "captions burned in (y 1250), no black first frame (Akshita 16 Dec)",
-      "approval_words": "Upload it",
-      "video_id": "4OVofC-o1BU",
-      "publish_at": "2026-12-17T05:30:00+05:30",
-      "uploaded": "2026-12-16T21:30:52+05:30",
-      "uploaded_by": "Claude",
-      "thumbnail_set": true,
-      "captions_set": true,
-      "scene": "car",
-      "published": "2026-12-17T05:30:00+05:30",
-      "views_at_check": "33 views (17 Dec 2026, 20:40 IST)"
-    },
-    {
-      "n": 13,
-      "status": "done",
-      "date": "2026-12-17",
-      "type": "I",
-      "story": "A rattlesnake bites your ankle on an Arizona trail, miles from your car: run for the car, or stay calm and call 911? (CDC NIOSH / University of Utah Health: stay calm, movement speeds the venom; back away, sit down, call 911, don't drive yourself; remove watch/rings before swelling; never cut, suck or tourniquet)",
-      "slug": "rattlesnake-bite",
-      "danger": "rattlesnake bite",
-      "scene": "trail/wildlife",
-      "why_views": "View check 17 Dec 2026 (US survival Shorts, last 45 days): 'How to Survive a Snake Bite' (After Mind) 3.68M views; 'How To Survive A Snake Bite' (Nitish Rajput Shorts) 2.69M views",
-      "title": "A Rattlesnake Bit You: Run for Help or Stay Still? 🐍😱 #shorts",
-      "description": "A rattlesnake bites your ankle on an Arizona trail, miles from your car: do you run for the car, or stay calm and call 911?\nWould YOU choose A or B? Comment below 👇\n#survival #whatwouldyoudo #rattlesnake #snakebite #arizona #shorts",
-      "tags": [
-        "rattlesnake bite",
-        "what to do if a snake bites you",
-        "snake bite first aid",
-        "how to survive a snake bite",
-        "rattlesnake",
-        "hiking safety",
-        "what would you do",
-        "arizona hiking"
-      ],
-      "files": {
-        "mp4": "videos/2026-12-17-rattlesnake-bite.mp4",
-        "jpg": "videos/2026-12-17-rattlesnake-bite.jpg",
-        "srt": "videos/2026-12-17-rattlesnake-bite_en.srt"
-      },
-      "duration_s": 33.2,
-      "choice_starts_s": 5.5,
-      "comments_replied_today": 0,
-      "look": "captions burned in (y 1250), no black first frame",
-      "approval_words": "Upload it",
-      "video_id": "uV0Fgvxs854",
-      "publish_at": "2026-12-18T05:30:00+05:30",
-      "uploaded": "2026-12-17T22:41:16+05:30",
-      "uploaded_by": "Claude",
-      "thumbnail_set": true,
-      "captions_set": true,
-      "published": "2026-12-18T05:30:00+05:30",
-      "views_at_check": "1,030 views (18 Dec 2026, 20:40 IST); 1,087 views (19 Dec 2026, 20:40 IST)"
-    },
-    {
-      "n": 14,
-      "status": "done",
-      "date": "2026-12-18",
-      "type": "I",
-      "story": "A rip current drags you out to sea at a Florida beach: swim straight back to shore, or swim sideways along the beach? (NWS / NOAA: relax, don't fight it; swim parallel to shore until out of the pull, then at an angle away from it toward shore; if you can't, float, face the shore and wave for help)",
-      "slug": "rip-current",
-      "danger": "rip current",
-      "scene": "beach/water",
-      "why_views": "View check 18 Dec 2026 (US survival Shorts, last 45 days): 'If a Wave Drags You Under' (SixEqualsThree) 6.1M views; 'If You Can't Swim and Fall Into Deep Water' (SixEqualsThree) 3.16M views",
-      "title": "Caught in a Rip Current: Swim to Shore or Sideways? 🌊😱 #shorts",
-      "description": "A rip current drags you out to sea at a Florida beach: do you swim straight back to shore, or swim sideways along the beach?\nWould YOU choose A or B? Comment below 👇\n#survival #whatwouldyoudo #ripcurrent #beachsafety #florida #shorts",
-      "tags": [
-        "rip current",
-        "what to do if caught in a rip current",
-        "how to escape a rip current",
-        "rip current survival",
-        "beach safety",
-        "survival tips",
-        "what would you do",
-        "florida beach"
-      ],
-      "files": {
-        "mp4": "videos/2026-12-18-rip-current.mp4",
-        "jpg": "videos/2026-12-18-rip-current.jpg",
-        "srt": "videos/2026-12-18-rip-current_en.srt"
-      },
-      "duration_s": 32.9,
-      "choice_starts_s": 4.7,
-      "comments_replied_today": 0,
-      "look": "captions burned in (y 1250), no black first frame",
-      "note": "scene chosen to differ from #13 (trail/wildlife) and the pinned 19 Dec Christmas tree fire (home)",
-      "approval_words": "Upload it",
-      "video_id": "RkJ7p71Cli0",
-      "publish_at": "2026-12-19T05:30:00+05:30",
-      "uploaded": "2026-12-18T21:06:15+05:30",
-      "uploaded_by": "Claude",
-      "thumbnail_set": true,
-      "captions_set": true,
-      "published": "2026-12-19T05:30:00+05:30",
-      "views_at_check": "42 views (19 Dec 2026, 20:40 IST); 149 views (22 Dec 2026)"
-    },
-    {
-      "n": 15,
-      "status": "done",
-      "date": "2026-12-19",
-      "type": "I",
-      "story": "Your Christmas tree bursts into flames late at night in your Ohio home: grab water and fight it, or get out and shut the door? (NIST: a dry tree bursts into flames in under 7 s and fills a room in under a minute; Ready.gov/Red Cross: about 2 minutes to escape, crawl low under smoke; UL via ABC News: close the door behind you, get out, call 911 from outside)",
-      "slug": "xmas-tree-fire",
-      "danger": "Christmas tree fire (house fire)",
-      "scene": "home",
-      "why_views": "Pinned by Akshita for 19 Dec (pre-Christmas). View check 19 Dec 2026: 'How to Escape a Home Fire' (American Red Cross) 8.42M views; 'Survive House on Fire' (Find Chikuu) 2.93M; 'Woman who lost 6 family members in fire warns about Christmas tree safety' (6abc) 165k",
-      "title": "Your Christmas Tree Is on Fire: Fight It or Get Out? 🎄🔥 #shorts",
-      "description": "Your Christmas tree bursts into flames late at night: do you grab water and fight it, or get out and shut the door?\nWould YOU choose A or B? Comment below 👇\n#survival #whatwouldyoudo #christmastree #firesafety #ohio #shorts",
-      "tags": [
-        "christmas tree fire",
-        "what to do if your christmas tree catches fire",
-        "house fire",
-        "how to survive a house fire",
-        "fire safety",
-        "christmas safety",
-        "what would you do",
-        "survival tips"
-      ],
-      "files": {
-        "mp4": "videos/2026-12-19-xmas-tree-fire.mp4",
-        "jpg": "videos/2026-12-19-xmas-tree-fire.jpg",
-        "srt": "videos/2026-12-19-xmas-tree-fire_en.srt"
-      },
-      "duration_s": 35.5,
-      "choice_starts_s": 5.0,
-      "comments_replied_today": 0,
-      "look": "captions burned in (y 1250), no black first frame",
-      "approval_words": "Upload it",
-      "video_id": "5tG96BcMCls",
-      "publish_at": "2026-12-20T05:30:00+05:30",
-      "uploaded": "2026-12-19T21:41:49+05:30",
-      "uploaded_by": "Claude",
-      "thumbnail_set": true,
-      "captions_set": true,
-      "published": "2026-12-20T05:30:00+05:30",
-      "views_at_check": "1,093 views (20 Dec 2026 check); 1,193 views (21 Dec 2026, 20:40 IST); 1,197 views (22 Dec 2026)"
-    },
-    {
-      "n": 16,
-      "status": "done",
-      "date": "2026-12-20",
-      "type": "I",
-      "story": "You step into quicksand in a southern Utah canyon and start sinking: yank your legs straight out, or lean back and wiggle slowly? (Nature 2005 / National Geographic: you float and can't be pulled all the way under; yanking a foot out takes about the force of lifting a car; wiggle so water loosens the sand. NPS Glen Canyon: stay calm, lean back to spread your weight, move slowly)",
-      "slug": "quicksand",
-      "danger": "quicksand",
-      "scene": "desert/canyon",
-      "why_views": "View check 20 Dec 2026 (US survival Shorts, last 45 days): 'Two Boys Get Trapped In Wet Sand' (Zack D. Films) 7.35M views; 'How To Survive Quicksand' (Law By Mike) 3.45M views. Picked over 'brakes fail' (4.2M) to avoid another car Short",
-      "title": "You're Sinking in Quicksand: Pull Out or Lean Back? 😱⏳ #shorts",
-      "description": "You step into quicksand in a Utah canyon and start sinking: do you yank your legs straight out, or lean back and wiggle slowly?\nWould YOU choose A or B? Comment below 👇\n#survival #whatwouldyoudo #quicksand #hiking #utah #shorts",
-      "tags": [
-        "quicksand",
-        "how to escape quicksand",
-        "what to do if you fall in quicksand",
-        "quicksand survival",
-        "survival tips",
-        "what would you do",
-        "hiking safety",
-        "utah canyon"
-      ],
-      "files": {
-        "mp4": "videos/2026-12-20-quicksand.mp4",
-        "jpg": "videos/2026-12-20-quicksand.jpg",
-        "srt": "videos/2026-12-20-quicksand_en.srt"
-      },
-      "duration_s": 35.1,
-      "choice_starts_s": 5.3,
-      "comments_replied_today": 2,
-      "look": "captions burned in (y 1250), no black first frame",
-      "approval_words": "Upload it",
-      "video_id": "iUuq5_j87kY",
-      "publish_at": "2026-12-21T05:30:00+05:30",
-      "uploaded": "2026-12-20T23:30:27+05:30",
-      "uploaded_by": "Claude",
-      "thumbnail_set": true,
-      "captions_set": true,
-      "published": "2026-12-21T05:30:00+05:30",
-      "views_at_check": "283 views (21 Dec 2026, 20:40 IST); 379 views (22 Dec 2026, 20:40 IST)"
-    },
-    {
-      "n": 17,
-      "status": "done",
-      "date": "2026-12-21",
-      "type": "I",
-      "story": "Your brakes fail on a steep I-70 mountain grade in the Colorado Rockies: yank the emergency brake hard, or shift into low gear and pump the brakes? (PA DMV: shift to low gear, pump the brakes, slowly apply the parking brake, steer to a safe area; Georgia DDS: escape ramps stop runaway vehicles in deep gravel; CDOT via Denver7: runaway ramps are for any vehicle that loses its brakes, cars included)",
-      "slug": "brakes-fail",
-      "danger": "brakes fail (runaway car downhill)",
-      "scene": "car",
-      "why_views": "View check 21 Dec 2026 (US survival Shorts, last 45 days): 'What to Do If Your Brakes Suddenly Fail!' (聪哥说车) 4.24M views, 873 comments; 'How To Survive A Falling Lift?' (Nitish Rajput Shorts) 3.47M; 'How to Survive a Bear Attack' (One Wild Story) 2.81M. Car allowed: previous Short was desert/canyon",
-      "title": "Your Brakes Just Failed Going Downhill: What Do You Do? 😱🚗 #shorts",
-      "description": "Your brakes fail on a steep Colorado mountain highway: do you yank the emergency brake hard, or shift into low gear and pump the brakes?\nWould YOU choose A or B? Comment below 👇\n#survival #whatwouldyoudo #brakefailure #drivingtips #colorado #shorts",
-      "tags": [
-        "brakes failed",
-        "what to do if your brakes fail",
-        "brake failure",
-        "runaway truck ramp",
-        "driving tips",
-        "survival tips",
-        "what would you do",
-        "colorado mountain driving"
-      ],
-      "files": {
-        "mp4": "videos/2026-12-21-brakes-fail.mp4",
-        "jpg": "videos/2026-12-21-brakes-fail.jpg",
-        "srt": "videos/2026-12-21-brakes-fail_en.srt"
-      },
-      "duration_s": 39.3,
-      "choice_starts_s": 5.0,
-      "comments_replied_today": 0,
-      "look": "captions burned in (y 1250), no black first frame",
-      "approval_words": "Upload it",
-      "video_id": "KY-eVwdBJDU",
-      "publish_at": "2026-12-22T05:30:00+05:30",
-      "uploaded": "2026-12-21T21:59:19+05:30",
-      "uploaded_by": "Claude",
-      "thumbnail_set": true,
-      "captions_set": true,
-      "published": "2026-12-22T05:30:00+05:30",
-      "views_at_check": "430 views (22 Dec 2026, 20:40 IST)"
-    }
-  ],
-  "queue": [
-    {
-      "type": "I",
-      "scene": "car/water",
-      "story": "Your car slides off an icy road into a Wisconsin lake and starts sinking: wait and call 911, or seatbelt off, window down and get out now? (seatbelt, window, children, out; don't call 911 first)",
-      "why_views": "View check 17 Dec 2026: 'How to escape a sinking car!' 31.3M; 'What To Do If Your Car Sinks?' (Zack D. Films) 22.7M; 'How would you get out of a sinking car?' 12.3M",
-      "from": "Akshita's trending list (16 Dec 2026)"
-    },
-    {
-      "type": "I",
-      "story": "A moose charges you on an Alaska trail: stand your ground, or run and get behind a tree? (Alaska Dept. of Fish and Game)",
-      "why_views": "'If an Elephant Charges You' (Dec 2026): 1.5M views"
-    },
-    {
-      "type": "I",
-      "story": "Your car breaks down in Death Valley at 120°F with no signal: walk for help, or stay with the car? (NPS)",
-      "why_views": "'99% Make This Mistake In The Desert' (Nov 2026): 1.3M views, 1.3k comments"
-    },
-    {
-      "type": "I",
-      "scene": "ice/water",
-      "story": "The ice cracks under you on a frozen Minnesota pond: climb straight out the far side, or turn back the way you came and kick flat onto the ice, then roll away? (Minnesota DNR; 1-10-1 rule)",
-      "why_views": "View check 17 Dec 2026: 'What To Do If You Fall Through Ice?' 489k; 'What to do if you fall through ice!' 207k",
-      "from": "Akshita's trending list (16 Dec 2026)"
-    },
-    {
-      "type": "R",
-      "story": "Dylan McWilliams: bear bite in Colorado, rattlesnake bite in Utah, shark bite in Hawaii, survived all three"
-    },
-    {
-      "type": "I",
-      "story": "Hurricane storm surge heading for your Florida beach town: ride it out or evacuate? (NOAA / Ready.gov)"
-    },
-    {
-      "type": "I",
-      "story": "Wildfire jumps the road ahead of your car in California: drive through the smoke or turn back and shelter? (CAL FIRE / Ready.gov)"
-    },
-    {
-      "type": "I",
-      "story": "Lightning storm catches you above the tree line on a Colorado peak: run for the summit shelter or get down low? (NWS)"
-    },
-    {
-      "type": "I",
-      "story": "An alligator lunges from a Florida golf course pond: run in a zigzag or run straight? (Florida FWC)"
-    },
-    {
-      "type": "I",
-      "scene": "mountain",
-      "story": "Your phone dies on a snowy Colorado 14er and you're lost at dusk: keep hiking down in the dark, or stop and get out of the wind? (inspired by the Mount Elbert hiker, Dec 2026)",
-      "why_views": "not yet checked (news-trend pick)",
-      "from": "Akshita's trending list (16 Dec 2026)"
-    },
-    {
-      "type": "I",
-      "scene": "car",
-      "story": "The highway closes and your GPS sends you down an unplowed Oregon forest road, then you get stuck: walk for help, or stay with the car? (Ukiah, Dec 13, 2026; AAA holiday travel)",
-      "why_views": "not yet checked (news-trend pick)",
-      "from": "Akshita's trending list (16 Dec 2026)"
-    },
-    {
-      "type": "I",
-      "scene": "beach",
-      "story": "A sneaker wave knocks you off your feet on an Oregon beach: swim hard straight back to shore, or float and wave for help? (NWS sneaker wave warnings)",
-      "why_views": "not yet checked (news-trend pick)",
-      "from": "Akshita's trending list (16 Dec 2026)"
-    },
-    {
-      "type": "I",
-      "scene": "mountain",
-      "story": "You fall headfirst into a tree well skiing in Utah: thrash to climb out, or protect your airway and stay calm? (tree well safety)",
-      "why_views": "not yet checked (news-trend pick)",
-      "from": "Akshita's trending list (16 Dec 2026)"
-    },
-    {
-      "type": "I",
-      "scene": "car",
-      "story": "Your car hits black ice on a Vermont interstate and spins: slam the brakes, or ease off the gas and steer gently?",
-      "why_views": "not yet checked (news-trend pick)",
-      "from": "Akshita's trending list (16 Dec 2026)"
-    },
-    {
-      "type": "I",
-      "scene": "home",
-      "story": "The power is out at 15 below in Chicago and the furnace dies: heat with the oven, or close off one small room and layer up? (Arctic blast, early Jan)",
-      "why_views": "not yet checked (news-trend pick)",
-      "from": "Akshita's trending list (16 Dec 2026)"
-    },
-    {
-      "type": "I",
-      "scene": "wildlife",
-      "story": "A bison blocks the icy boardwalk at Old Faithful: step off the boardwalk to go around, or back away and wait? (NPS)",
-      "why_views": "not yet checked (news-trend pick)",
-      "from": "Akshita's trending list (16 Dec 2026)"
-    },
-    {
-      "type": "I",
-      "scene": "mountain",
-      "story": "You lose your snowmobile group in a Yellowstone whiteout: drive on to find them, or stop with your sled and wait? (NPS)",
-      "why_views": "not yet checked (news-trend pick)",
-      "from": "Akshita's trending list (16 Dec 2026)"
-    },
-    {
-      "type": "I",
-      "scene": "ice/water",
-      "story": "The ice you're fishing on breaks off and drifts out on Lake Erie: jump the gap, or call 911 and stay on the thickest ice? (Jan)",
-      "why_views": "not yet checked (news-trend pick)",
-      "from": "Akshita's trending list (16 Dec 2026)"
-    },
-    {
-      "type": "I",
-      "scene": "home",
-      "story": "Smoke alarm at night and your bedroom doorknob is hot: open it and run, or keep it shut and use the window?",
-      "why_views": "not yet checked (news-trend pick)",
-      "from": "Akshita's trending list (16 Dec 2026)"
-    },
-    {
-      "type": "I",
-      "scene": "home",
-      "story": "Snowed in at an old Montana cabin with mouse droppings everywhere: sweep them up, or soak with bleach first? (hantavirus)",
-      "why_views": "not yet checked (news-trend pick)",
-      "from": "Akshita's trending list (16 Dec 2026)"
-    },
-    {
-      "type": "I",
-      "scene": "home",
-      "story": "A mudslide rumbles behind your California house in a huge storm: stay downstairs, or go upstairs away from the hill / evacuate?",
-      "why_views": "not yet checked (news-trend pick)",
-      "from": "Akshita's trending list (16 Dec 2026)"
-    }
-  ],
-  "pending": [
-    {
-      "n": 18,
-      "status": "review",
-      "date": "2026-12-22",
-      "type": "I",
-      "story": "You slip off a Florida dock into a deep lake and can't swim: wave your arms and scream, or lean back and float? (RNLI Float to Live: don't swim hard, lean back with arms and legs out until breathing settles, then call for help; Red Cross: float or tread water for a minute after falling in; MN DNR / U.S. Army: panic and gasping are the first danger; Red Cross Reach or Throw, Don't Go)",
-      "slug": "deep-water",
-      "danger": "falling into deep water when you can't swim",
-      "scene": "water (lake/dock)",
-      "why_views": "View check 22 Dec 2026 (US survival Shorts, last 45 days): 'If You Can't Swim and Fall Into Deep Water' (SixEqualsThree) 3.25M views; 'How to Survive a Bear Attack' (One Wild Story) 2.81M; '99% Make This Mistake In The Desert' (BrainboxAnimated) 1.58M. Not car: previous Short was car",
-      "title": "You Fell in Deep Water and Can't Swim: What Do You Do? 🌊😱 #shorts",
-      "description": "You slip off a Florida dock into a deep lake and you can't swim: do you wave your arms and scream, or lean back and float?\nWould YOU choose A or B? Comment below 👇\n#survival #whatwouldyoudo #watersafety #cantswim #florida #shorts",
-      "tags": [
-        "can't swim",
-        "what to do if you fall into deep water",
-        "how to float",
-        "float to live",
-        "water safety",
-        "drowning prevention",
-        "survival tips",
-        "what would you do"
-      ],
-      "files": {
-        "mp4": "videos/2026-12-22-deep-water.mp4",
-        "jpg": "videos/2026-12-22-deep-water.jpg",
-        "srt": "videos/2026-12-22-deep-water_en.srt"
-      },
-      "duration_s": 31.6,
-      "choice_starts_s": 4.6,
-      "comments_replied_today": 0,
-      "look": "captions burned in (y 1250), no black first frame"
-    },
-    {
-      "n": 19,
-      "status": "review",
-      "date": "2026-12-23",
-      "type": "I",
-      "story": "A black bear charges at you while you're camping alone in the Great Smoky Mountains: play dead, or fight back? (NPS Staying Safe Around Bears: black bear attack = DO NOT play dead; escape to a car or building, else fight back at the face and muzzle; don't run or climb a tree; look large. Great Smoky Mountains NP: never run, shout and act aggressively, throw rocks; if it attacks, fight back with everything you have)",
-      "slug": "black-bear",
-      "danger": "black bear attack (fight back)",
-      "scene": "trail/wildlife (campsite)",
-      "why_views": "View check 23 Dec 2026 (US survival Shorts, last 45 days): 'How to Survive a Bear Attack' (One Wild Story) 2.81M views, 480 comments; 'If an Elephant Charges You' (Hey Cal) 1.69M. Black bear is a new danger: #2 was a grizzly (play dead), the right move for a black bear is the opposite. Not water: previous Short (#18) was water",
-      "title": "A Black Bear Is Charging at You: What Do You Do? 🐻😱 #shorts",
-      "description": "A black bear charges at you while you're camping alone in the Smoky Mountains: do you play dead, or fight back?\nWould YOU choose A or B? Comment below 👇\n#survival #whatwouldyoudo #bearattack #blackbear #smokymountains #shorts",
-      "tags": [
-        "bear attack",
-        "black bear",
-        "what to do if a bear attacks",
-        "how to survive a bear attack",
-        "play dead or fight back",
-        "smoky mountains",
-        "survival tips",
-        "what would you do"
-      ],
-      "files": {
-        "mp4": "videos/2026-12-23-black-bear.mp4",
-        "jpg": "videos/2026-12-23-black-bear.jpg",
-        "srt": "videos/2026-12-23-black-bear_en.srt"
-      },
-      "duration_s": 33.5,
-      "choice_starts_s": 4.9,
-      "comments_replied_today": 0,
-      "look": "captions burned in (y 1250), no black first frame"
-    }
-  ],
-  "views_note": "15 Dec 2026: Akshita says recent Shorts got low views; pick topics with the most PROVEN views, not news trends. Her channel: tornado 1127, blizzard CO 998, Big Sur 598, mountain lion 405, Juliane 302, flash flood 194, Maui 150, train tracks 146 (day 1), avalanche 95. YouTube check (US survival Shorts, last 45 days, by views): nuclear flash 7.7M, fall from plane 4.0M, snake bite 3.6M, can't swim/deep water 3.1M, bear attack 2.7M, elephant charge 1.5M, desert breakdown 1.3M, heart attack alone 1.1M, tornado highway 0.8M; weather guides flop (flash flood house 83k, earthquake 66k). Winners: the instinctive move is wrong, danger to your own body, animals. Queue re-ranked by this.",
-  "dangers_done": [
-    "plane crash",
-    "grizzly bear",
-    "tornado",
-    "car off a cliff",
-    "mountain lion",
-    "lost hiker in the jungle",
-    "stranded in a car in a blizzard",
-    "avalanche",
-    "flash flood (car in floodwater)",
-    "car stuck on railroad tracks (train coming)",
-    "shark circling you while swimming",
-    "live power line on your car",
+ "done": [
+  {
+   "n": 1,
+   "story": "Juliane Koepcke (plane, Amazon)",
+   "uploaded_by": "Akshita"
+  },
+  {
+   "n": 2,
+   "story": "Todd Orr, grizzly attacked twice, Montana 2016",
+   "uploaded_by": "Akshita"
+  },
+  {
+   "n": 3,
+   "story": "Tornado heading for your car on an Oklahoma highway: overpass or ditch?",
+   "slug": "tornado-highway",
+   "video_id": "7hUfdUifk6c",
+   "uploaded": "2026-12-08T05:23:04+05:30",
+   "uploaded_by": "Claude",
+   "note": "custom thumbnail refused by YouTube (channel needs phone verification); English captions added",
+   "scene": "car"
+  },
+  {
+   "n": 4,
+   "story": "Angela Hernandez, 23, car went off a Big Sur cliff on Highway 1 into the ocean, survived 7 days, California, 2018",
+   "slug": "big-sur-cliff",
+   "video_id": "87TP1TfPn80",
+   "uploaded": "2026-12-09T10:27:12+05:30",
+   "uploaded_by": "Claude",
+   "note": "uploaded late after explicit OK; custom thumbnail refused (phone verification needed); English captions added"
+  },
+  {
+   "n": 5,
+   "story": "Mountain lion stares at you on a Colorado trail: run or stand tall? (NPS / CPW)",
+   "slug": "mountain-lion",
+   "video_id": "pax6y9EeG04",
+   "uploaded": "2026-12-10T05:22:53+05:30",
+   "uploaded_by": "Claude",
+   "approval_words": "Upload it",
+   "thumbnail_set": true,
+   "captions_set": true
+  },
+  {
+   "n": 6,
+   "story": "Amanda Eller, lost 17 days in the Maui forest, Hawaii, 2019",
+   "slug": "maui-lost",
+   "video_id": "kWGjZeRgIuU",
+   "uploaded": "2026-12-11T07:15:59+05:30",
+   "uploaded_by": "Claude",
+   "approval_words": "Upload it (retry: Upload again)",
+   "thumbnail_set": true,
+   "captions_set": true,
+   "note": "05:22 IST attempt blocked by session safety check; uploaded late on Akshita's retry request"
+  },
+  {
+   "n": 7,
+   "story": "Snowed in on I-80 in a Wyoming blizzard: walk to the gas station or stay with the car? (NWS)",
+   "slug": "blizzard-car",
+   "video_id": "dkwc8fscuOE",
+   "uploaded": "2026-12-12T00:45:55+05:30",
+   "published": "2026-12-12T05:30:00+05:30",
+   "uploaded_by": "Claude",
+   "approval_words": "Upload it",
+   "thumbnail_set": true,
+   "captions_set": true,
+   "scene": "car"
+  },
+  {
+   "n": 8,
+   "story": "Avalanche roaring at you while skiing in Washington's Cascades: race it downhill or cut to the side?",
+   "slug": "avalanche",
+   "video_id": "H0TmGud4yms",
+   "uploaded": "2026-12-13T03:52:06+05:30",
+   "published": "2026-12-13T05:30:00+05:30",
+   "uploaded_by": "Claude",
+   "approval_words": "Upload it",
+   "thumbnail_set": true,
+   "captions_set": true
+  },
+  {
+   "n": 9,
+   "story": "Floodwater rushing over a Florida road in front of your car: drive through or turn around? (NWS Turn Around Don't Drown; trapped: call 911, window on the downstream side, get on the roof)",
+   "slug": "flash-flood",
+   "video_id": "eg4tzMxA6VM",
+   "uploaded": "2026-12-13T23:42:00+05:30",
+   "published": "2026-12-14T05:30:00+05:30",
+   "uploaded_by": "Claude",
+   "approval_words": "Upload it",
+   "thumbnail_set": true,
+   "captions_set": true,
+   "scene": "car"
+  },
+  {
+   "n": 10,
+   "story": "Your car stalls on a railroad crossing in a small Virginia town with a freight train coming: try to start it and drive away, or get out of the car? (Operation Lifesaver: don't waste seconds restarting; get out, run toward the train at a 45-degree angle, call the number on the blue ENS sign or 911)",
+   "slug": "train-tracks",
+   "video_id": "LvR2DrSaACg",
+   "uploaded": "2026-12-15T03:03:54+05:30",
+   "published": "2026-12-15T05:30:00+05:30",
+   "uploaded_by": "Claude",
+   "approval_words": "Upload it",
+   "thumbnail_set": true,
+   "captions_set": true,
+   "scene": "car"
+  },
+  {
+   "n": 11,
+   "status": "done",
+   "date": "2026-12-15",
+   "type": "I",
+   "story": "A shark is circling you off a Florida beach: swim for the beach as fast as you can, or stay calm and face it? (Florida Museum ISAF: avoid splashing, keep eye contact, slowly move away and exit the water; if it tries to bite, hit the eyes and gills / push the snout)",
+   "slug": "shark-circling",
+   "danger": "shark circling you while swimming",
+   "why_views": "View check 15 Dec 2026 (US survival Shorts, last 45 days): 'If a Shark Circles You' (SixEqualsThree) 9.37M views; 'How to Survive a Circling Shark' (After Mind) 1.93M views",
+   "title": "A Shark Is Circling You: Swim for Shore or Face It? 🦈😱 #shorts",
+   "description": "A shark starts circling you off a Florida beach: do you swim for the beach as fast as you can, or stay calm and face it?\nWould YOU choose A or B? Comment below 👇\n#survival #whatwouldyoudo #shark #sharkattack #florida #shorts",
+   "tags": [
+    "shark attack",
+    "what to do if a shark circles you",
+    "how to survive a shark attack",
+    "shark encounter",
+    "shark circling",
+    "survival tips",
+    "what would you do",
+    "florida shark"
+   ],
+   "files": {
+    "mp4": "videos/2026-12-15-shark-circling.mp4",
+    "jpg": "videos/2026-12-15-shark-circling.jpg",
+    "srt": "videos/2026-12-15-shark-circling_en.srt"
+   },
+   "comments_replied_today": 0,
+   "approval_words": "Upload it",
+   "video_id": "25VfdvzhJ_c",
+   "publish_at": "2026-12-16T05:30:00+05:30",
+   "uploaded": "2026-12-15T20:52:58+05:30",
+   "uploaded_by": "Claude",
+   "thumbnail_set": true,
+   "captions_set": true,
+   "published": "2026-12-16T05:30:00+05:30"
+  },
+  {
+   "n": 12,
+   "status": "done",
+   "date": "2026-12-16",
+   "type": "I",
+   "story": "A storm in a small Texas town drops a live power line on your car: jump out and run, or stay in the car? (ESFI / PG&E / Austin Energy: stay inside, call 911, honk to warn people away, wait until crews say it's safe; if the car catches fire, jump clear with feet together without touching car and ground at once, then shuffle away at least 35 feet)",
+   "slug": "power-line-car",
+   "danger": "live power line on your car",
+   "why_views": "View check 16 Dec 2026 (US survival Shorts, last 45 days): 'If a Power Line Falls Near You, DON'T Run' (Curious Q) 10.2M views; 'If a Shark Circles You' (SixEqualsThree) 9.5M; 'How to Survive a Snake Bite' (After Mind) 3.7M",
+   "title": "A Live Power Line Fell on Your Car: Jump Out or Stay? ⚡😱 #shorts",
+   "description": "A storm drops a live power line on your car in a small Texas town: do you jump out and run, or stay inside the car?\nWould YOU choose A or B? Comment below 👇\n#survival #whatwouldyoudo #powerline #electricalsafety #texas #shorts",
+   "tags": [
+    "power line on car",
+    "what to do if a power line falls on your car",
+    "downed power line",
+    "live wire",
+    "storm safety",
+    "survival tips",
+    "what would you do",
+    "electrical safety"
+   ],
+   "files": {
+    "mp4": "videos/2026-12-16-power-line-car.mp4",
+    "jpg": "videos/2026-12-16-power-line-car.jpg",
+    "srt": "videos/2026-12-16-power-line-car_en.srt"
+   },
+   "comments_replied_today": 0,
+   "look": "captions burned in (y 1250), no black first frame (Akshita 16 Dec)",
+   "approval_words": "Upload it",
+   "video_id": "4OVofC-o1BU",
+   "publish_at": "2026-12-17T05:30:00+05:30",
+   "uploaded": "2026-12-16T21:30:52+05:30",
+   "uploaded_by": "Claude",
+   "thumbnail_set": true,
+   "captions_set": true,
+   "scene": "car",
+   "published": "2026-12-17T05:30:00+05:30",
+   "views_at_check": "33 views (17 Dec 2026, 20:40 IST)"
+  },
+  {
+   "n": 13,
+   "status": "done",
+   "date": "2026-12-17",
+   "type": "I",
+   "story": "A rattlesnake bites your ankle on an Arizona trail, miles from your car: run for the car, or stay calm and call 911? (CDC NIOSH / University of Utah Health: stay calm, movement speeds the venom; back away, sit down, call 911, don't drive yourself; remove watch/rings before swelling; never cut, suck or tourniquet)",
+   "slug": "rattlesnake-bite",
+   "danger": "rattlesnake bite",
+   "scene": "trail/wildlife",
+   "why_views": "View check 17 Dec 2026 (US survival Shorts, last 45 days): 'How to Survive a Snake Bite' (After Mind) 3.68M views; 'How To Survive A Snake Bite' (Nitish Rajput Shorts) 2.69M views",
+   "title": "A Rattlesnake Bit You: Run for Help or Stay Still? 🐍😱 #shorts",
+   "description": "A rattlesnake bites your ankle on an Arizona trail, miles from your car: do you run for the car, or stay calm and call 911?\nWould YOU choose A or B? Comment below 👇\n#survival #whatwouldyoudo #rattlesnake #snakebite #arizona #shorts",
+   "tags": [
     "rattlesnake bite",
+    "what to do if a snake bites you",
+    "snake bite first aid",
+    "how to survive a snake bite",
+    "rattlesnake",
+    "hiking safety",
+    "what would you do",
+    "arizona hiking"
+   ],
+   "files": {
+    "mp4": "videos/2026-12-17-rattlesnake-bite.mp4",
+    "jpg": "videos/2026-12-17-rattlesnake-bite.jpg",
+    "srt": "videos/2026-12-17-rattlesnake-bite_en.srt"
+   },
+   "duration_s": 33.2,
+   "choice_starts_s": 5.5,
+   "comments_replied_today": 0,
+   "look": "captions burned in (y 1250), no black first frame",
+   "approval_words": "Upload it",
+   "video_id": "uV0Fgvxs854",
+   "publish_at": "2026-12-18T05:30:00+05:30",
+   "uploaded": "2026-12-17T22:41:16+05:30",
+   "uploaded_by": "Claude",
+   "thumbnail_set": true,
+   "captions_set": true,
+   "published": "2026-12-18T05:30:00+05:30",
+   "views_at_check": "1,030 views (18 Dec 2026, 20:40 IST); 1,087 views (19 Dec 2026, 20:40 IST)"
+  },
+  {
+   "n": 14,
+   "status": "done",
+   "date": "2026-12-18",
+   "type": "I",
+   "story": "A rip current drags you out to sea at a Florida beach: swim straight back to shore, or swim sideways along the beach? (NWS / NOAA: relax, don't fight it; swim parallel to shore until out of the pull, then at an angle away from it toward shore; if you can't, float, face the shore and wave for help)",
+   "slug": "rip-current",
+   "danger": "rip current",
+   "scene": "beach/water",
+   "why_views": "View check 18 Dec 2026 (US survival Shorts, last 45 days): 'If a Wave Drags You Under' (SixEqualsThree) 6.1M views; 'If You Can't Swim and Fall Into Deep Water' (SixEqualsThree) 3.16M views",
+   "title": "Caught in a Rip Current: Swim to Shore or Sideways? 🌊😱 #shorts",
+   "description": "A rip current drags you out to sea at a Florida beach: do you swim straight back to shore, or swim sideways along the beach?\nWould YOU choose A or B? Comment below 👇\n#survival #whatwouldyoudo #ripcurrent #beachsafety #florida #shorts",
+   "tags": [
     "rip current",
-    "Christmas tree fire (house fire)",
+    "what to do if caught in a rip current",
+    "how to escape a rip current",
+    "rip current survival",
+    "beach safety",
+    "survival tips",
+    "what would you do",
+    "florida beach"
+   ],
+   "files": {
+    "mp4": "videos/2026-12-18-rip-current.mp4",
+    "jpg": "videos/2026-12-18-rip-current.jpg",
+    "srt": "videos/2026-12-18-rip-current_en.srt"
+   },
+   "duration_s": 32.9,
+   "choice_starts_s": 4.7,
+   "comments_replied_today": 0,
+   "look": "captions burned in (y 1250), no black first frame",
+   "note": "scene chosen to differ from #13 (trail/wildlife) and the pinned 19 Dec Christmas tree fire (home)",
+   "approval_words": "Upload it",
+   "video_id": "RkJ7p71Cli0",
+   "publish_at": "2026-12-19T05:30:00+05:30",
+   "uploaded": "2026-12-18T21:06:15+05:30",
+   "uploaded_by": "Claude",
+   "thumbnail_set": true,
+   "captions_set": true,
+   "published": "2026-12-19T05:30:00+05:30",
+   "views_at_check": "42 views (19 Dec 2026, 20:40 IST); 149 views (22 Dec 2026)"
+  },
+  {
+   "n": 15,
+   "status": "done",
+   "date": "2026-12-19",
+   "type": "I",
+   "story": "Your Christmas tree bursts into flames late at night in your Ohio home: grab water and fight it, or get out and shut the door? (NIST: a dry tree bursts into flames in under 7 s and fills a room in under a minute; Ready.gov/Red Cross: about 2 minutes to escape, crawl low under smoke; UL via ABC News: close the door behind you, get out, call 911 from outside)",
+   "slug": "xmas-tree-fire",
+   "danger": "Christmas tree fire (house fire)",
+   "scene": "home",
+   "why_views": "Pinned by Akshita for 19 Dec (pre-Christmas). View check 19 Dec 2026: 'How to Escape a Home Fire' (American Red Cross) 8.42M views; 'Survive House on Fire' (Find Chikuu) 2.93M; 'Woman who lost 6 family members in fire warns about Christmas tree safety' (6abc) 165k",
+   "title": "Your Christmas Tree Is on Fire: Fight It or Get Out? 🎄🔥 #shorts",
+   "description": "Your Christmas tree bursts into flames late at night: do you grab water and fight it, or get out and shut the door?\nWould YOU choose A or B? Comment below 👇\n#survival #whatwouldyoudo #christmastree #firesafety #ohio #shorts",
+   "tags": [
+    "christmas tree fire",
+    "what to do if your christmas tree catches fire",
+    "house fire",
+    "how to survive a house fire",
+    "fire safety",
+    "christmas safety",
+    "what would you do",
+    "survival tips"
+   ],
+   "files": {
+    "mp4": "videos/2026-12-19-xmas-tree-fire.mp4",
+    "jpg": "videos/2026-12-19-xmas-tree-fire.jpg",
+    "srt": "videos/2026-12-19-xmas-tree-fire_en.srt"
+   },
+   "duration_s": 35.5,
+   "choice_starts_s": 5.0,
+   "comments_replied_today": 0,
+   "look": "captions burned in (y 1250), no black first frame",
+   "approval_words": "Upload it",
+   "video_id": "5tG96BcMCls",
+   "publish_at": "2026-12-20T05:30:00+05:30",
+   "uploaded": "2026-12-19T21:41:49+05:30",
+   "uploaded_by": "Claude",
+   "thumbnail_set": true,
+   "captions_set": true,
+   "published": "2026-12-20T05:30:00+05:30",
+   "views_at_check": "1,093 views (20 Dec 2026 check); 1,193 views (21 Dec 2026, 20:40 IST); 1,197 views (22 Dec 2026)"
+  },
+  {
+   "n": 16,
+   "status": "done",
+   "date": "2026-12-20",
+   "type": "I",
+   "story": "You step into quicksand in a southern Utah canyon and start sinking: yank your legs straight out, or lean back and wiggle slowly? (Nature 2005 / National Geographic: you float and can't be pulled all the way under; yanking a foot out takes about the force of lifting a car; wiggle so water loosens the sand. NPS Glen Canyon: stay calm, lean back to spread your weight, move slowly)",
+   "slug": "quicksand",
+   "danger": "quicksand",
+   "scene": "desert/canyon",
+   "why_views": "View check 20 Dec 2026 (US survival Shorts, last 45 days): 'Two Boys Get Trapped In Wet Sand' (Zack D. Films) 7.35M views; 'How To Survive Quicksand' (Law By Mike) 3.45M views. Picked over 'brakes fail' (4.2M) to avoid another car Short",
+   "title": "You're Sinking in Quicksand: Pull Out or Lean Back? 😱⏳ #shorts",
+   "description": "You step into quicksand in a Utah canyon and start sinking: do you yank your legs straight out, or lean back and wiggle slowly?\nWould YOU choose A or B? Comment below 👇\n#survival #whatwouldyoudo #quicksand #hiking #utah #shorts",
+   "tags": [
     "quicksand",
-    "brakes fail (runaway car downhill)"
-  ]
+    "how to escape quicksand",
+    "what to do if you fall in quicksand",
+    "quicksand survival",
+    "survival tips",
+    "what would you do",
+    "hiking safety",
+    "utah canyon"
+   ],
+   "files": {
+    "mp4": "videos/2026-12-20-quicksand.mp4",
+    "jpg": "videos/2026-12-20-quicksand.jpg",
+    "srt": "videos/2026-12-20-quicksand_en.srt"
+   },
+   "duration_s": 35.1,
+   "choice_starts_s": 5.3,
+   "comments_replied_today": 2,
+   "look": "captions burned in (y 1250), no black first frame",
+   "approval_words": "Upload it",
+   "video_id": "iUuq5_j87kY",
+   "publish_at": "2026-12-21T05:30:00+05:30",
+   "uploaded": "2026-12-20T23:30:27+05:30",
+   "uploaded_by": "Claude",
+   "thumbnail_set": true,
+   "captions_set": true,
+   "published": "2026-12-21T05:30:00+05:30",
+   "views_at_check": "283 views (21 Dec 2026, 20:40 IST); 379 views (22 Dec 2026, 20:40 IST)"
+  },
+  {
+   "n": 17,
+   "status": "done",
+   "date": "2026-12-21",
+   "type": "I",
+   "story": "Your brakes fail on a steep I-70 mountain grade in the Colorado Rockies: yank the emergency brake hard, or shift into low gear and pump the brakes? (PA DMV: shift to low gear, pump the brakes, slowly apply the parking brake, steer to a safe area; Georgia DDS: escape ramps stop runaway vehicles in deep gravel; CDOT via Denver7: runaway ramps are for any vehicle that loses its brakes, cars included)",
+   "slug": "brakes-fail",
+   "danger": "brakes fail (runaway car downhill)",
+   "scene": "car",
+   "why_views": "View check 21 Dec 2026 (US survival Shorts, last 45 days): 'What to Do If Your Brakes Suddenly Fail!' (聪哥说车) 4.24M views, 873 comments; 'How To Survive A Falling Lift?' (Nitish Rajput Shorts) 3.47M; 'How to Survive a Bear Attack' (One Wild Story) 2.81M. Car allowed: previous Short was desert/canyon",
+   "title": "Your Brakes Just Failed Going Downhill: What Do You Do? 😱🚗 #shorts",
+   "description": "Your brakes fail on a steep Colorado mountain highway: do you yank the emergency brake hard, or shift into low gear and pump the brakes?\nWould YOU choose A or B? Comment below 👇\n#survival #whatwouldyoudo #brakefailure #drivingtips #colorado #shorts",
+   "tags": [
+    "brakes failed",
+    "what to do if your brakes fail",
+    "brake failure",
+    "runaway truck ramp",
+    "driving tips",
+    "survival tips",
+    "what would you do",
+    "colorado mountain driving"
+   ],
+   "files": {
+    "mp4": "videos/2026-12-21-brakes-fail.mp4",
+    "jpg": "videos/2026-12-21-brakes-fail.jpg",
+    "srt": "videos/2026-12-21-brakes-fail_en.srt"
+   },
+   "duration_s": 39.3,
+   "choice_starts_s": 5.0,
+   "comments_replied_today": 0,
+   "look": "captions burned in (y 1250), no black first frame",
+   "approval_words": "Upload it",
+   "video_id": "KY-eVwdBJDU",
+   "publish_at": "2026-12-22T05:30:00+05:30",
+   "uploaded": "2026-12-21T21:59:19+05:30",
+   "uploaded_by": "Claude",
+   "thumbnail_set": true,
+   "captions_set": true,
+   "published": "2026-12-22T05:30:00+05:30",
+   "views_at_check": "430 views (22 Dec 2026, 20:40 IST)"
+  }
+ ],
+ "queue": [
+  {
+   "type": "I",
+   "scene": "car/water",
+   "story": "Your car slides off an icy road into a Wisconsin lake and starts sinking: wait and call 911, or seatbelt off, window down and get out now? (seatbelt, window, children, out; don't call 911 first)",
+   "why_views": "View check 17 Dec 2026: 'How to escape a sinking car!' 31.3M; 'What To Do If Your Car Sinks?' (Zack D. Films) 22.7M; 'How would you get out of a sinking car?' 12.3M",
+   "from": "Akshita's trending list (16 Dec 2026)"
+  },
+  {
+   "type": "I",
+   "story": "A moose charges you on an Alaska trail: stand your ground, or run and get behind a tree? (Alaska Dept. of Fish and Game)",
+   "why_views": "'If an Elephant Charges You' (Dec 2026): 1.5M views"
+  },
+  {
+   "type": "I",
+   "scene": "ice/water",
+   "story": "The ice cracks under you on a frozen Minnesota pond: climb straight out the far side, or turn back the way you came and kick flat onto the ice, then roll away? (Minnesota DNR; 1-10-1 rule)",
+   "why_views": "View check 17 Dec 2026: 'What To Do If You Fall Through Ice?' 489k; 'What to do if you fall through ice!' 207k",
+   "from": "Akshita's trending list (16 Dec 2026)"
+  },
+  {
+   "type": "R",
+   "story": "Dylan McWilliams: bear bite in Colorado, rattlesnake bite in Utah, shark bite in Hawaii, survived all three"
+  },
+  {
+   "type": "I",
+   "story": "Hurricane storm surge heading for your Florida beach town: ride it out or evacuate? (NOAA / Ready.gov)"
+  },
+  {
+   "type": "I",
+   "story": "Wildfire jumps the road ahead of your car in California: drive through the smoke or turn back and shelter? (CAL FIRE / Ready.gov)"
+  },
+  {
+   "type": "I",
+   "story": "Lightning storm catches you above the tree line on a Colorado peak: run for the summit shelter or get down low? (NWS)"
+  },
+  {
+   "type": "I",
+   "story": "An alligator lunges from a Florida golf course pond: run in a zigzag or run straight? (Florida FWC)"
+  },
+  {
+   "type": "I",
+   "scene": "mountain",
+   "story": "Your phone dies on a snowy Colorado 14er and you're lost at dusk: keep hiking down in the dark, or stop and get out of the wind? (inspired by the Mount Elbert hiker, Dec 2026)",
+   "why_views": "not yet checked (news-trend pick)",
+   "from": "Akshita's trending list (16 Dec 2026)"
+  },
+  {
+   "type": "I",
+   "scene": "car",
+   "story": "The highway closes and your GPS sends you down an unplowed Oregon forest road, then you get stuck: walk for help, or stay with the car? (Ukiah, Dec 13, 2026; AAA holiday travel)",
+   "why_views": "not yet checked (news-trend pick)",
+   "from": "Akshita's trending list (16 Dec 2026)"
+  },
+  {
+   "type": "I",
+   "scene": "beach",
+   "story": "A sneaker wave knocks you off your feet on an Oregon beach: swim hard straight back to shore, or float and wave for help? (NWS sneaker wave warnings)",
+   "why_views": "not yet checked (news-trend pick)",
+   "from": "Akshita's trending list (16 Dec 2026)"
+  },
+  {
+   "type": "I",
+   "scene": "mountain",
+   "story": "You fall headfirst into a tree well skiing in Utah: thrash to climb out, or protect your airway and stay calm? (tree well safety)",
+   "why_views": "not yet checked (news-trend pick)",
+   "from": "Akshita's trending list (16 Dec 2026)"
+  },
+  {
+   "type": "I",
+   "scene": "car",
+   "story": "Your car hits black ice on a Vermont interstate and spins: slam the brakes, or ease off the gas and steer gently?",
+   "why_views": "not yet checked (news-trend pick)",
+   "from": "Akshita's trending list (16 Dec 2026)"
+  },
+  {
+   "type": "I",
+   "scene": "home",
+   "story": "The power is out at 15 below in Chicago and the furnace dies: heat with the oven, or close off one small room and layer up? (Arctic blast, early Jan)",
+   "why_views": "not yet checked (news-trend pick)",
+   "from": "Akshita's trending list (16 Dec 2026)"
+  },
+  {
+   "type": "I",
+   "scene": "wildlife",
+   "story": "A bison blocks the icy boardwalk at Old Faithful: step off the boardwalk to go around, or back away and wait? (NPS)",
+   "why_views": "not yet checked (news-trend pick)",
+   "from": "Akshita's trending list (16 Dec 2026)"
+  },
+  {
+   "type": "I",
+   "scene": "mountain",
+   "story": "You lose your snowmobile group in a Yellowstone whiteout: drive on to find them, or stop with your sled and wait? (NPS)",
+   "why_views": "not yet checked (news-trend pick)",
+   "from": "Akshita's trending list (16 Dec 2026)"
+  },
+  {
+   "type": "I",
+   "scene": "ice/water",
+   "story": "The ice you're fishing on breaks off and drifts out on Lake Erie: jump the gap, or call 911 and stay on the thickest ice? (Jan)",
+   "why_views": "not yet checked (news-trend pick)",
+   "from": "Akshita's trending list (16 Dec 2026)"
+  },
+  {
+   "type": "I",
+   "scene": "home",
+   "story": "Smoke alarm at night and your bedroom doorknob is hot: open it and run, or keep it shut and use the window?",
+   "why_views": "not yet checked (news-trend pick)",
+   "from": "Akshita's trending list (16 Dec 2026)"
+  },
+  {
+   "type": "I",
+   "scene": "home",
+   "story": "Snowed in at an old Montana cabin with mouse droppings everywhere: sweep them up, or soak with bleach first? (hantavirus)",
+   "why_views": "not yet checked (news-trend pick)",
+   "from": "Akshita's trending list (16 Dec 2026)"
+  },
+  {
+   "type": "I",
+   "scene": "home",
+   "story": "A mudslide rumbles behind your California house in a huge storm: stay downstairs, or go upstairs away from the hill / evacuate?",
+   "why_views": "not yet checked (news-trend pick)",
+   "from": "Akshita's trending list (16 Dec 2026)"
+  },
+  {
+   "type": "I",
+   "scene": "beach",
+   "story": "The ocean suddenly pulls far back on a Hawaii beach and people walk out to grab shells: go look, or run to high ground now? (NOAA / NWS tsunami safety)",
+   "why_views": "View check 24 Dec 2026: 'If a Tsunami Is Coming' (SixEqualsThree) 10.9M views; disaster-type, so only if she wants it"
+  }
+ ],
+ "pending": [
+  {
+   "n": 18,
+   "status": "review",
+   "date": "2026-12-22",
+   "type": "I",
+   "story": "You slip off a Florida dock into a deep lake and can't swim: wave your arms and scream, or lean back and float? (RNLI Float to Live: don't swim hard, lean back with arms and legs out until breathing settles, then call for help; Red Cross: float or tread water for a minute after falling in; MN DNR / U.S. Army: panic and gasping are the first danger; Red Cross Reach or Throw, Don't Go)",
+   "slug": "deep-water",
+   "danger": "falling into deep water when you can't swim",
+   "scene": "water (lake/dock)",
+   "why_views": "View check 22 Dec 2026 (US survival Shorts, last 45 days): 'If You Can't Swim and Fall Into Deep Water' (SixEqualsThree) 3.25M views; 'How to Survive a Bear Attack' (One Wild Story) 2.81M; '99% Make This Mistake In The Desert' (BrainboxAnimated) 1.58M. Not car: previous Short was car",
+   "title": "You Fell in Deep Water and Can't Swim: What Do You Do? 🌊😱 #shorts",
+   "description": "You slip off a Florida dock into a deep lake and you can't swim: do you wave your arms and scream, or lean back and float?\nWould YOU choose A or B? Comment below 👇\n#survival #whatwouldyoudo #watersafety #cantswim #florida #shorts",
+   "tags": [
+    "can't swim",
+    "what to do if you fall into deep water",
+    "how to float",
+    "float to live",
+    "water safety",
+    "drowning prevention",
+    "survival tips",
+    "what would you do"
+   ],
+   "files": {
+    "mp4": "videos/2026-12-22-deep-water.mp4",
+    "jpg": "videos/2026-12-22-deep-water.jpg",
+    "srt": "videos/2026-12-22-deep-water_en.srt"
+   },
+   "duration_s": 31.6,
+   "choice_starts_s": 4.6,
+   "comments_replied_today": 0,
+   "look": "captions burned in (y 1250), no black first frame"
+  },
+  {
+   "n": 19,
+   "status": "review",
+   "date": "2026-12-23",
+   "type": "I",
+   "story": "A black bear charges at you while you're camping alone in the Great Smoky Mountains: play dead, or fight back? (NPS Staying Safe Around Bears: black bear attack = DO NOT play dead; escape to a car or building, else fight back at the face and muzzle; don't run or climb a tree; look large. Great Smoky Mountains NP: never run, shout and act aggressively, throw rocks; if it attacks, fight back with everything you have)",
+   "slug": "black-bear",
+   "danger": "black bear attack (fight back)",
+   "scene": "trail/wildlife (campsite)",
+   "why_views": "View check 23 Dec 2026 (US survival Shorts, last 45 days): 'How to Survive a Bear Attack' (One Wild Story) 2.81M views, 480 comments; 'If an Elephant Charges You' (Hey Cal) 1.69M. Black bear is a new danger: #2 was a grizzly (play dead), the right move for a black bear is the opposite. Not water: previous Short (#18) was water",
+   "title": "A Black Bear Is Charging at You: What Do You Do? 🐻😱 #shorts",
+   "description": "A black bear charges at you while you're camping alone in the Smoky Mountains: do you play dead, or fight back?\nWould YOU choose A or B? Comment below 👇\n#survival #whatwouldyoudo #bearattack #blackbear #smokymountains #shorts",
+   "tags": [
+    "bear attack",
+    "black bear",
+    "what to do if a bear attacks",
+    "how to survive a bear attack",
+    "play dead or fight back",
+    "smoky mountains",
+    "survival tips",
+    "what would you do"
+   ],
+   "files": {
+    "mp4": "videos/2026-12-23-black-bear.mp4",
+    "jpg": "videos/2026-12-23-black-bear.jpg",
+    "srt": "videos/2026-12-23-black-bear_en.srt"
+   },
+   "duration_s": 33.5,
+   "choice_starts_s": 4.9,
+   "comments_replied_today": 0,
+   "look": "captions burned in (y 1250), no black first frame"
+  },
+  {
+   "n": 20,
+   "status": "review",
+   "date": "2026-12-24",
+   "type": "I",
+   "story": "Your car dies in Death Valley at 120°F with no cell signal: walk for help, or stay with the car? (NPS Death Valley: 'Stay with your vehicle; don't attempt to walk. You can use the vehicle for shade and you will be found more easily'; Phoenix Fire Dept: stay with your vehicle, stay in the shade, extra water; Yucca Valley: raise the hood as a distress signal)",
+   "slug": "desert-car",
+   "danger": "car breakdown in desert heat (walk or stay)",
+   "scene": "desert (car breakdown)",
+   "why_views": "View check 24 Dec 2026 (US survival Shorts, last 45 days): '99% Make This Mistake In The Desert' (BrainboxAnimated) 1.65M views, 1.8k comments; 'How YOU Survive a Sinking Car' (unzipped) 1.48M; top result 'If a Tsunami Is Coming' (SixEqualsThree) 10.9M skipped as a disaster guide (her 15 Dec rule). Not wildlife: previous Short (#19) was wildlife",
+   "title": "Your Car Broke Down in Death Valley: Walk or Stay? 🏜️😱 #shorts",
+   "description": "Your car dies in Death Valley at 120°F with no cell signal: do you walk for help, or stay with the car?\nWould YOU choose A or B? Comment below 👇\n#survival #whatwouldyoudo #deathvalley #desertsurvival #california #shorts",
+   "tags": [
+    "death valley",
+    "stranded in the desert",
+    "what to do if your car breaks down",
+    "desert survival",
+    "heat stroke",
+    "survival tips",
+    "what would you do",
+    "road trip safety"
+   ],
+   "files": {
+    "mp4": "videos/2026-12-24-desert-car.mp4",
+    "jpg": "videos/2026-12-24-desert-car.jpg",
+    "srt": "videos/2026-12-24-desert-car_en.srt"
+   },
+   "duration_s": 32.9,
+   "choice_starts_s": 5.6,
+   "comments_replied_today": 0,
+   "look": "captions burned in (y 1250), no black first frame"
+  }
+ ],
+ "views_note": "15 Dec 2026: Akshita says recent Shorts got low views; pick topics with the most PROVEN views, not news trends. Her channel: tornado 1127, blizzard CO 998, Big Sur 598, mountain lion 405, Juliane 302, flash flood 194, Maui 150, train tracks 146 (day 1), avalanche 95. YouTube check (US survival Shorts, last 45 days, by views): nuclear flash 7.7M, fall from plane 4.0M, snake bite 3.6M, can't swim/deep water 3.1M, bear attack 2.7M, elephant charge 1.5M, desert breakdown 1.3M, heart attack alone 1.1M, tornado highway 0.8M; weather guides flop (flash flood house 83k, earthquake 66k). Winners: the instinctive move is wrong, danger to your own body, animals. Queue re-ranked by this.",
+ "dangers_done": [
+  "plane crash",
+  "grizzly bear",
+  "tornado",
+  "car off a cliff",
+  "mountain lion",
+  "lost hiker in the jungle",
+  "stranded in a car in a blizzard",
+  "avalanche",
+  "flash flood (car in floodwater)",
+  "car stuck on railroad tracks (train coming)",
+  "shark circling you while swimming",
+  "live power line on your car",
+  "rattlesnake bite",
+  "rip current",
+  "Christmas tree fire (house fire)",
+  "quicksand",
+  "brakes fail (runaway car downhill)"
+ ]
 }
