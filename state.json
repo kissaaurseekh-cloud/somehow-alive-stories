@@ -616,6 +616,38 @@
    "approved_at": "2026-12-25T01:15+05:30",
    "upload_attempts": "2 attempts at about 01:16 and 01:18 IST, 25 Dec: YouTube Upload Video returned 429 Too Many Requests both times; checked the channel uploads list after each, nothing was uploaded",
    "note": "Files are pushed to videos/ (raw URLs return 200). Upload only in the same turn as a fresh live \"Upload it\" reply from her."
+  },
+  {
+   "n": 21,
+   "status": "review",
+   "date": "2026-12-25",
+   "type": "I",
+   "story": "A jellyfish stings your arm while you're swimming at Waikiki, Hawaii: rub it off with your towel, or rinse it with seawater, then hot water? (Mayo Clinic: rubbing with a towel and rinsing with cold fresh water are unhelpful; soak in hot water 110-113 F. Red Cross: get out, remove tentacles with a stick or gloved hand, flush with seawater, hot water at least 20 min, don't rub; call 911 for trouble breathing. Univ. of Hawaii: hot water works, ice is worse)",
+   "slug": "jellyfish",
+   "danger": "jellyfish sting",
+   "scene": "beach/water (Hawaii)",
+   "why_views": "View check 25 Dec 2026 (US survival Shorts, last 45 days): 'if you get stung by a jellyfish' (Toy Fan TV, SixEqualsThree script) 8.31M views, 1.1k comments; 'How to Survive a Snake Bite' (After Mind) 3.75M; top 'If Someone Follows You (3D)' 10.8M skipped (crime, not rule 5). Not desert: previous Short (#20) was desert",
+   "title": "A Jellyfish Stung You: What Do You Do? 🪼😱 #shorts",
+   "description": "A jellyfish stings your arm while you're swimming in Hawaii: do you rub it off with your towel, or rinse it with seawater, then hot water?\nWould YOU choose A or B? Comment below 👇\n#survival #whatwouldyoudo #jellyfish #jellyfishsting #hawaii #shorts",
+   "tags": [
+    "jellyfish sting",
+    "what to do if a jellyfish stings you",
+    "jellyfish sting treatment",
+    "does peeing on a jellyfish sting work",
+    "beach safety",
+    "hawaii",
+    "survival tips",
+    "what would you do"
+   ],
+   "files": {
+    "mp4": "videos/2026-12-25-jellyfish.mp4",
+    "jpg": "videos/2026-12-25-jellyfish.jpg",
+    "srt": "videos/2026-12-25-jellyfish_en.srt"
+   },
+   "duration_s": 39.7,
+   "choice_starts_s": 4.9,
+   "comments_replied_today": 0,
+   "look": "captions burned in (y 1250), no black first frame"
   }
  ],
  "views_note": "15 Dec 2026: Akshita says recent Shorts got low views; pick topics with the most PROVEN views, not news trends. Her channel: tornado 1127, blizzard CO 998, Big Sur 598, mountain lion 405, Juliane 302, flash flood 194, Maui 150, train tracks 146 (day 1), avalanche 95. YouTube check (US survival Shorts, last 45 days, by views): nuclear flash 7.7M, fall from plane 4.0M, snake bite 3.6M, can't swim/deep water 3.1M, bear attack 2.7M, elephant charge 1.5M, desert breakdown 1.3M, heart attack alone 1.1M, tornado highway 0.8M; weather guides flop (flash flood house 83k, earthquake 66k). Winners: the instinctive move is wrong, danger to your own body, animals. Queue re-ranked by this.",
