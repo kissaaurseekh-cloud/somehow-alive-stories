@@ -1,0 +1,51 @@
+1
+00:00:00,300 --> 00:00:02,038
+A moose is charging straight at you.
+
+2
+00:00:02,288 --> 00:00:04,700
+You came too close on a snowy Alaska trail.
+
+3
+00:00:04,950 --> 00:00:07,954
+So, do you stand your ground, or do you run behind a tree?
+
+4
+00:00:11,104 --> 00:00:13,167
+If you chose A, the moose doesn't stop.
+
+5
+00:00:13,417 --> 00:00:14,906
+It knocks you flat and kicks.
+
+6
+00:00:15,156 --> 00:00:17,359
+If that happens, curl up and cover your head.
+
+7
+00:00:17,809 --> 00:00:20,471
+But if you chose B, you run behind a big tree.
+
+8
+00:00:20,721 --> 00:00:23,019
+You can run around a tree faster than a moose.
+
+9
+00:00:23,269 --> 00:00:24,701
+It snorts and walks away.
+
+10
+00:00:25,051 --> 00:00:26,536
+You make it back to your car.
+
+11
+00:00:26,786 --> 00:00:27,632
+And you live!
+
+12
+00:00:28,082 --> 00:00:30,877
+Remember: never run from a bear, but run from a moose.
+
+13
+00:00:31,127 --> 00:00:32,233
+So, would you have run?
