@@ -1,0 +1,47 @@
+1
+00:00:00,300 --> 00:00:02,289
+Your car is sinking into an icy lake.
+
+2
+00:00:02,539 --> 00:00:04,920
+You just slid off a snowy road in Wisconsin.
+
+3
+00:00:05,170 --> 00:00:09,723
+So, do you call nine one one and wait, or do you roll down the window and get out?
+
+4
+00:00:12,873 --> 00:00:16,023
+If you chose A, the water rises past the windows,
+
+5
+00:00:16,023 --> 00:00:18,682
+and now the water pressure holds the doors shut.
+
+6
+00:00:19,131 --> 00:00:22,033
+But if you chose B, you unbuckle your seatbelt fast.
+
+7
+00:00:22,283 --> 00:00:24,993
+The window slides down while the power still works,
+
+8
+00:00:24,993 --> 00:00:26,616
+and you climb out onto the roof.
+
+9
+00:00:26,966 --> 00:00:29,745
+You swim to shore, and a driver calls nine one one.
+
+10
+00:00:29,994 --> 00:00:30,840
+And you live!
+
+11
+00:00:31,290 --> 00:00:34,585
+Remember: seatbelt, window, out. Call for help once you're out.
+
+12
+00:00:34,835 --> 00:00:37,084
+So, would you have called nine one one first?
