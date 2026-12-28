@@ -451,10 +451,6 @@
   },
   {
    "type": "I",
-   "story": "An alligator lunges from a Florida golf course pond: run in a zigzag or run straight? (Florida FWC)"
-  },
-  {
-   "type": "I",
    "scene": "mountain",
    "story": "Your phone dies on a snowy Colorado 14er and you're lost at dusk: keep hiking down in the dark, or stop and get out of the wind? (inspired by the Mount Elbert hiker, Dec 2026)",
    "why_views": "not yet checked (news-trend pick)",
@@ -720,6 +716,39 @@
    "uploaded_by": "Claude",
    "thumbnail_set": true,
    "captions_set": true
+  },
+  {
+   "n": 24,
+   "status": "review",
+   "date": "2026-12-28",
+   "type": "I",
+   "story": "An alligator grabs your leg while you're getting your golf ball from a Florida golf course pond: play dead, or fight back? (CBS/CNN: fight for your life, poke the eyes or hit the skull/jaw, run in a straight line not zigzag, get to land, call 911; GMA/ABC: 'fight like hell' (UF's Frank Mazziotti), 'pop them on the snout', poke the eyes (Zoo Miami's Ron Magill); UF/IFAS UW393: fight back, hit the snout, get medical care for any bite)",
+   "slug": "gator-bite",
+   "danger": "alligator bite (fight back, don't play dead)",
+   "scene": "trail/wildlife (Florida golf course pond)",
+   "why_views": "View check 28 Dec 2026 (US survival Shorts, last 45 days): 'If an Alligator Grabs You' (SixEqualsThree) 1.08M views, 303 comments; 'The Only Trick That Makes an Alligator Let Go' (AnimalWatchFlix) 583k. Instinct-is-wrong: play dead works for a grizzly, not a gator. Not car/water: previous Short (#23) was car/water",
+   "title": "An Alligator Grabbed Your Leg: Play Dead or Fight Back? 🐊😱 #shorts",
+   "description": "An alligator grabs your leg at a Florida golf course pond: do you play dead, or fight back?\nWould YOU choose A or B? Comment below 👇\n#survival #whatwouldyoudo #alligatorattack #alligator #florida #shorts",
+   "tags": [
+    "alligator attack",
+    "what to do if an alligator attacks",
+    "how to survive an alligator attack",
+    "alligator",
+    "florida",
+    "play dead or fight back",
+    "survival tips",
+    "what would you do"
+   ],
+   "files": {
+    "mp4": "videos/2026-12-28-gator-bite.mp4",
+    "jpg": "videos/2026-12-28-gator-bite.jpg",
+    "srt": "videos/2026-12-28-gator-bite_en.srt"
+   },
+   "duration_s": 35.1,
+   "choice_starts_s": 5.3,
+   "comments_replied_today": 0,
+   "look": "captions burned in (y 1250), no black first frame",
+   "render_dir": "/root/faceless-shorts/gator-bite (this session only)"
   }
  ],
  "views_note": "15 Dec 2026: Akshita says recent Shorts got low views; pick topics with the most PROVEN views, not news trends. Her channel: tornado 1127, blizzard CO 998, Big Sur 598, mountain lion 405, Juliane 302, flash flood 194, Maui 150, train tracks 146 (day 1), avalanche 95. YouTube check (US survival Shorts, last 45 days, by views): nuclear flash 7.7M, fall from plane 4.0M, snake bite 3.6M, can't swim/deep water 3.1M, bear attack 2.7M, elephant charge 1.5M, desert breakdown 1.3M, heart attack alone 1.1M, tornado highway 0.8M; weather guides flop (flash flood house 83k, earthquake 66k). Winners: the instinctive move is wrong, danger to your own body, animals. Queue re-ranked by this.",
