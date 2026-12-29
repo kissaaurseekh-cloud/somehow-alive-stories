@@ -1,0 +1,43 @@
+1
+00:00:00,300 --> 00:00:01,817
+You just fell off a cruise ship!
+
+2
+00:00:02,067 --> 00:00:04,615
+You leaned over the rail, off the coast of Florida.
+
+3
+00:00:04,865 --> 00:00:08,547
+So, do you swim after the ship, or do you float on your back and wave?
+
+4
+00:00:11,697 --> 00:00:14,354
+If you chose A, that ship is way faster than you.
+
+5
+00:00:14,604 --> 00:00:17,226
+You burn all your energy, and you get tired fast.
+
+6
+00:00:17,676 --> 00:00:20,927
+But if you chose B, you lean back, float, and wave your arms.
+
+7
+00:00:21,177 --> 00:00:24,107
+You stay near where you fell, so rescuers can find you.
+
+8
+00:00:24,357 --> 00:00:27,568
+The crew sounds the alarm, and a rescue boat pulls you out.
+
+9
+00:00:27,818 --> 00:00:28,663
+And you live!
+
+10
+00:00:29,113 --> 00:00:32,889
+Remember: never chase the ship. Float, wave, and stay where you fell.
+
+11
+00:00:33,139 --> 00:00:34,864
+So, would you have swum after the ship?
