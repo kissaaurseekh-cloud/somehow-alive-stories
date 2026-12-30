@@ -464,6 +464,46 @@
    "thumbnail_set": true,
    "captions_set": true,
    "published": "2026-12-29T05:30:00+05:30"
+  },
+  {
+   "n": 25,
+   "status": "done",
+   "date": "2026-12-29",
+   "type": "I",
+   "story": "You fall off a cruise ship off the coast of Florida: swim after the ship, or lean back, float and wave? (Fodor's: stay calm, panic leads to exhaustion; lie back and float to conserve energy; yell and wave your arms; stay near where you fell; the ship sounds an alarm and sends rescue teams. Business Insider / survival expert Cat Bigney: don't panic, constant treading is exhausting, alternate floating and treading; USCG rescued James Michael Grimes after ~20 h in the Gulf of Mexico, 2022)",
+   "slug": "overboard",
+   "danger": "falling off a cruise ship (overboard at sea)",
+   "scene": "water (open ocean, cruise ship)",
+   "why_views": "View check 29 Dec 2026 (US survival Shorts, last 45 days): 'If You Fall Off a Cruise Ship at Night' (Oddframe Studios) 2.25M views, 1,225 comments; 'How to Survive a Snake Bite' (After Mind) 3.76M (snake bite already done). Higher results skipped: 'If Someone Follows You' 28M (not a rule-5 topic), 'If You See This Flash While Driving' 13.7M (nuclear). Not wildlife: previous Short #24 was trail/wildlife",
+   "title": "You Fell Off a Cruise Ship: Swim After It or Float? 🚢😱 #shorts",
+   "description": "You fall off a cruise ship off the coast of Florida: do you swim after the ship, or float on your back and wave?\nWould YOU choose A or B? Comment below 👇\n#survival #whatwouldyoudo #cruiseship #manoverboard #florida #shorts",
+   "tags": [
+    "fell off a cruise ship",
+    "man overboard",
+    "what to do if you fall off a cruise ship",
+    "how to survive overboard",
+    "cruise ship overboard",
+    "survival tips",
+    "what would you do",
+    "ocean survival"
+   ],
+   "category_id": "24",
+   "files": {
+    "mp4": "videos/2026-12-29-overboard.mp4",
+    "jpg": "videos/2026-12-29-overboard.jpg",
+    "srt": "videos/2026-12-29-overboard_en.srt"
+   },
+   "duration_s": 36.5,
+   "choice_starts_s": 4.87,
+   "comments_replied_today": 0,
+   "approval_words": "Upload it",
+   "video_id": "AdUYmAZNnzg",
+   "publish_at": "2026-12-30T05:30:00+05:30",
+   "uploaded": "2026-12-30T01:30:04+05:30",
+   "uploaded_by": "Claude",
+   "thumbnail_set": true,
+   "captions_set": true,
+   "published": "2026-12-30T05:30:00+05:30"
   }
  ],
  "queue": [
@@ -752,43 +792,36 @@
    "render_dir": "/root/faceless-shorts/gator-bite (this session only)"
   },
   {
-   "n": 25,
-   "status": "scheduled",
-   "date": "2026-12-29",
+   "n": 26,
+   "status": "review",
+   "date": "2026-12-30",
    "type": "I",
-   "story": "You fall off a cruise ship off the coast of Florida: swim after the ship, or lean back, float and wave? (Fodor's: stay calm, panic leads to exhaustion; lie back and float to conserve energy; yell and wave your arms; stay near where you fell; the ship sounds an alarm and sends rescue teams. Business Insider / survival expert Cat Bigney: don't panic, constant treading is exhausting, alternate floating and treading; USCG rescued James Michael Grimes after ~20 h in the Gulf of Mexico, 2022)",
-   "slug": "overboard",
-   "danger": "falling off a cruise ship (overboard at sea)",
-   "scene": "water (open ocean, cruise ship)",
-   "why_views": "View check 29 Dec 2026 (US survival Shorts, last 45 days): 'If You Fall Off a Cruise Ship at Night' (Oddframe Studios) 2.25M views, 1,225 comments; 'How to Survive a Snake Bite' (After Mind) 3.76M (snake bite already done). Higher results skipped: 'If Someone Follows You' 28M (not a rule-5 topic), 'If You See This Flash While Driving' 13.7M (nuclear). Not wildlife: previous Short #24 was trail/wildlife",
-   "title": "You Fell Off a Cruise Ship: Swim After It or Float? 🚢😱 #shorts",
-   "description": "You fall off a cruise ship off the coast of Florida: do you swim after the ship, or float on your back and wave?\nWould YOU choose A or B? Comment below 👇\n#survival #whatwouldyoudo #cruiseship #manoverboard #florida #shorts",
+   "story": "A polar bear walks straight at you in a small Alaska town: run, or stand your ground? (USFWS Polar Bear Interaction Guidelines: don't run; get into a vehicle or building if you can; if it approaches, stand your ground and use deterrents such as bear pepper spray; if it makes contact, fight back at the nose and face, don't play dead. NPS: bears run faster than humans; predatory attack = do not play dead)",
+   "slug": "polar-bear",
+   "danger": "polar bear approaching you (stand your ground, never run)",
+   "scene": "trail/wildlife (Alaska Arctic town, snow)",
+   "why_views": "View check 30 Dec 2026 (US survival Shorts, last 45 days): 'How to Survive a Polar Bear in a Blizzard?' (clips_by_leo) 3.39M views; 'How to Survive a Bear Attack: Fight or Lie Down?' (Assuming You Survive) 4.64M. Polar bear is unused. Not water: previous Short (#25) was water",
+   "title": "A Polar Bear Is Walking at You: Run or Stand? 🐻😱 #shorts",
+   "description": "A polar bear walks straight at you in a small Alaska town: do you run, or stand your ground?\nWould YOU choose A or B? Comment below 👇\n#survival #whatwouldyoudo #polarbear #bearattack #alaska #shorts",
    "tags": [
-    "fell off a cruise ship",
-    "man overboard",
-    "what to do if you fall off a cruise ship",
-    "how to survive overboard",
-    "cruise ship overboard",
+    "polar bear",
+    "polar bear attack",
+    "what to do if you see a polar bear",
+    "bear attack",
+    "how to survive a bear attack",
+    "alaska",
     "survival tips",
-    "what would you do",
-    "ocean survival"
+    "what would you do"
    ],
-   "category_id": "24",
    "files": {
-    "mp4": "videos/2026-12-29-overboard.mp4",
-    "jpg": "videos/2026-12-29-overboard.jpg",
-    "srt": "videos/2026-12-29-overboard_en.srt"
+    "mp4": "videos/2026-12-30-polar-bear.mp4",
+    "jpg": "videos/2026-12-30-polar-bear.jpg",
+    "srt": "videos/2026-12-30-polar-bear_en.srt"
    },
-   "duration_s": 36.5,
-   "choice_starts_s": 4.87,
+   "duration_s": 31.1,
+   "choice_starts_s": 5.1,
    "comments_replied_today": 0,
-   "approval_words": "Upload it",
-   "video_id": "AdUYmAZNnzg",
-   "publish_at": "2026-12-30T05:30:00+05:30",
-   "uploaded": "2026-12-30T01:30:04+05:30",
-   "uploaded_by": "Claude",
-   "thumbnail_set": true,
-   "captions_set": true
+   "look": "captions burned in (y 1250), no black first frame"
   }
  ],
  "views_note": "15 Dec 2026: Akshita says recent Shorts got low views; pick topics with the most PROVEN views, not news trends. Her channel: tornado 1127, blizzard CO 998, Big Sur 598, mountain lion 405, Juliane 302, flash flood 194, Maui 150, train tracks 146 (day 1), avalanche 95. YouTube check (US survival Shorts, last 45 days, by views): nuclear flash 7.7M, fall from plane 4.0M, snake bite 3.6M, can't swim/deep water 3.1M, bear attack 2.7M, elephant charge 1.5M, desert breakdown 1.3M, heart attack alone 1.1M, tornado highway 0.8M; weather guides flop (flash flood house 83k, earthquake 66k). Winners: the instinctive move is wrong, danger to your own body, animals. Queue re-ranked by this.",
@@ -811,6 +844,7 @@
   "quicksand",
   "brakes fail (runaway car downhill)",
   "jellyfish sting",
-  "car sinking in a lake (escape)"
+  "car sinking in a lake (escape)",
+  "falling off a cruise ship (overboard at sea)"
  ]
 }
