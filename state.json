@@ -851,6 +851,41 @@
         "srt": "videos/2026-12-31-heart-attack-snow_en.srt"
       },
       "note": "Files stay outside the repo until she replies \"Upload it\"."
+    },
+    {
+      "n": 28,
+      "status": "review",
+      "date": "2027-01-01",
+      "type": "I",
+      "story": "A big angry dog charges at you on your morning jog in Austin, Texas: run for it, or stand still like a tree? (NY State DOH: do not run from a dog or scream, stand still with hands at your sides, back away slowly once it loses interest; OSU Extension citing AVMA/CDC: 'be still like a tree', if knocked over roll into a ball and be still; Somerville Animal Control: don't look it in the eyes; if you fall, curl into a ball, hands behind your neck)",
+      "slug": "dog-attack",
+      "danger": "angry dog charging at you (stand still, never run)",
+      "scene": "street (suburban sidewalk, Austin TX)",
+      "why_views": "View check 1 Jan 2027 (US survival Shorts, last 45 days): 'How You Survive German Shepherds Attack?' (3D Filter) 240k views in 4 days. Higher-view picks skipped as used dangers: 'If Electric Wire Snap Near You' (Curio Saga) 7.16M (power line, #12), 'What to do if you fall out of a plane without a parachute?' 5.15M (plane, #1); 'Never scream if you're buried alive' 5.6M not rule 5; 'Stuck on a Ski Lift at Night? DON'T Jump!' 270k (similar views; dog chosen: animals + instinct-is-wrong). Not home: previous Short (#27) was home.",
+      "title": "An Angry Dog Is Charging at You: Run or Stand Still? 🐕😱 #shorts",
+      "description": "A big angry dog charges at you on your morning jog in Austin, Texas: do you run for it, or stand still like a tree?\nWould YOU choose A or B? Comment below 👇\n#survival #whatwouldyoudo #dogattack #dogbite #texas #shorts",
+      "tags": [
+        "dog attack",
+        "what to do if a dog attacks you",
+        "how to survive a dog attack",
+        "dog chasing you",
+        "dog bite prevention",
+        "survival tips",
+        "what would you do",
+        "angry dog"
+      ],
+      "category_id": "24",
+      "files": {
+        "mp4": "videos/2027-01-01-dog-attack.mp4",
+        "jpg": "videos/2027-01-01-dog-attack.jpg",
+        "srt": "videos/2027-01-01-dog-attack_en.srt"
+      },
+      "render_dir": "/root/faceless-shorts/dog-attack/renders (this session only)",
+      "duration_s": 34.9,
+      "choice_starts_s": 5.08,
+      "comments_replied_today": 0,
+      "look": "captions burned in (y 1250), no black first frame",
+      "note": "Files stay outside the repo until she replies \"Upload it\"."
     }
   ],
   "views_note": "15 Dec 2026: Akshita says recent Shorts got low views; pick topics with the most PROVEN views, not news trends. Her channel: tornado 1127, blizzard CO 998, Big Sur 598, mountain lion 405, Juliane 302, flash flood 194, Maui 150, train tracks 146 (day 1), avalanche 95. YouTube check (US survival Shorts, last 45 days, by views): nuclear flash 7.7M, fall from plane 4.0M, snake bite 3.6M, can't swim/deep water 3.1M, bear attack 2.7M, elephant charge 1.5M, desert breakdown 1.3M, heart attack alone 1.1M, tornado highway 0.8M; weather guides flop (flash flood house 83k, earthquake 66k). Winners: the instinctive move is wrong, danger to your own body, animals. Queue re-ranked by this.",
