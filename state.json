@@ -509,6 +509,12 @@
   "queue": [
     {
       "type": "I",
+      "scene": "campsite/home",
+      "story": "A spark from the campfire sets your sleeve on fire at a Colorado campsite: run to the lake, or stop, drop and roll? (NFPA / Red Cross)",
+      "why_views": "View check 2 Jan 2027: 'Si se te prende la ropa, lo peor que puedes hacer es echarte a correr' (Numeronauta) 1.34M; 'If Your Clothes Catch Fire' (SixEqualsThree) 418k"
+    },
+    {
+      "type": "I",
       "scene": "ice/water",
       "story": "The ice cracks under you on a frozen Minnesota pond: climb straight out the far side, or turn back the way you came and kick flat onto the ice, then roll away? (Minnesota DNR; 1-10-1 rule)",
       "why_views": "View check 17 Dec 2026: 'What To Do If You Fall Through Ice?' 489k; 'What to do if you fall through ice!' 207k",
@@ -883,6 +889,39 @@
       "render_dir": "/root/faceless-shorts/dog-attack/renders (this session only)",
       "duration_s": 34.9,
       "choice_starts_s": 5.08,
+      "comments_replied_today": 0,
+      "look": "captions burned in (y 1250), no black first frame",
+      "note": "Files stay outside the repo until she replies \"Upload it\"."
+    },
+    {
+      "n": 29,
+      "status": "review",
+      "date": "2027-01-02",
+      "type": "I",
+      "story": "You're choking on steak, home alone in a Chicago apartment: gulp down water, or push your belly onto a chair? (Mayo Clinic: alone, call 911, then abdominal thrusts, fist above the navel, bend over a countertop or chair, shove in and up; Johns Hopkins: thrust your upper abdomen against the back of a chair; Red Cross: alone, call 9-1-1, the open line brings help even if you can't speak; Keck Medicine of USC: don't drink, water can go into the windpipe)",
+      "slug": "choking-alone",
+      "danger": "choking alone (self-Heimlich over a chair, don't drink water)",
+      "scene": "home (kitchen, Chicago apartment)",
+      "why_views": "View check 2 Jan 2027 (US survival Shorts, last 45 days): 'CHOKING ALONE? NEVER DRINK WATER' (The Why's Factory) 5.74M views, 3.9k comments; 'Why a Chair Could Save Your Life If You're Choking Alone' (Sw00sh) 964k. Higher-view picks skipped: 'Something Is Moving in Your Child's Ear' 15.3M (not survival), tsunami 11.1M (disaster guide), jellyfish 10.0M / bear 5.1M / snake bite 3.8M (used), buried alive 5.6M (no solid official advice). Clothes on fire (stop, drop, roll) 1.34M kept as a next idea. Not street: previous Short (#28) was street.",
+      "title": "You're Choking and Home Alone: What Do You Do? 😱🆘 #shorts",
+      "description": "You're choking on steak, home alone in Chicago: do you gulp down water, or push your belly onto a chair?\nWould YOU choose A or B? Comment below 👇\n#survival #whatwouldyoudo #choking #firstaid #chicago #shorts",
+      "tags": [
+        "choking",
+        "what to do if you are choking alone",
+        "how to save yourself from choking",
+        "heimlich maneuver on yourself",
+        "choking first aid",
+        "survival tips",
+        "what would you do",
+        "home alone emergency"
+      ],
+      "files": {
+        "mp4": "videos/2027-01-02-choking-alone.mp4",
+        "jpg": "videos/2027-01-02-choking-alone.jpg",
+        "srt": "videos/2027-01-02-choking-alone_en.srt"
+      },
+      "duration_s": 36.6,
+      "choice_starts_s": 4.85,
       "comments_replied_today": 0,
       "look": "captions burned in (y 1250), no black first frame",
       "note": "Files stay outside the repo until she replies \"Upload it\"."
